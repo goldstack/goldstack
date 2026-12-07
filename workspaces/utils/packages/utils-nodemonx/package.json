@@ -1,6 +1,6 @@
 {
   "name": "@goldstack/nodemonx",
-  "version": "0.4.52",
+  "version": "0.4.53",
   "description": "Enhanced utility for watching for changes in directories",
   "keywords": [
     "goldstack",
@@ -39,7 +39,7 @@
   },
   "dependencies": {
     "@goldstack/utils-log": "0.3.43",
-    "@goldstack/utils-sh": "0.5.50",
+    "@goldstack/utils-sh": "0.5.51",
     "minimatch": "^11.0.10",
     "node-watch": "^0.6.4"
   },
