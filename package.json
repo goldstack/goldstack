@@ -39,7 +39,9 @@
   },
   "resolutions": {
     "generic-names": "4.0.0",
-    "node-gyp": "13.0.1"
+    "morgan": "1.12.1",
+    "node-gyp": "13.0.1",
+    "underscore": "1.13.8"
   },
   "devDependencies": {
     "@biomejs/biome": "2.3.5",
