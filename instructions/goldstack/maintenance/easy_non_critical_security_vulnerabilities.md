@@ -12,6 +12,7 @@ Security tasks are exempt from version gating and always run.
    - Otherwise, try `yarn up <package>` to update within the current semver range
    - If resolved, move to the next vulnerability
    - If `yarn up` does not resolve it (major version jump required, or no fix available), skip — only easy fixes
+   - Do not add or change entries in the root `package.json` `resolutions` block. Prefer a manifest bump, `yarn up`, or `yarn up -R` to re-resolve transitive copies. If a finding can only be fixed with a `resolutions` pin, skip it and record it along with the other skipped findings
 
 3. Run the verification gate (see `instructions/goldstack/patching.md`):
    ```
