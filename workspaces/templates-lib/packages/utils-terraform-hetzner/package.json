@@ -1,6 +1,6 @@
 {
   "name": "@goldstack/utils-terraform-hetzner",
-  "version": "0.1.88",
+  "version": "0.1.89",
   "description": "Easily deploy Terraform IaC with npm package scripts for Hetzner Cloud Services",
   "keywords": [
     "goldstack",
@@ -35,13 +35,13 @@
     "patch-when-changed": "git diff --quiet HEAD^...HEAD -- . && git diff --quiet -- . && git diff --quiet --staged -- .  || yarn version patch"
   },
   "dependencies": {
-    "@goldstack/infra-hetzner": "0.1.51",
-    "@goldstack/utils-config": "0.4.52",
+    "@goldstack/infra-hetzner": "0.1.52",
+    "@goldstack/utils-config": "0.4.53",
     "@goldstack/utils-log": "0.3.43",
-    "@goldstack/utils-package": "0.4.54",
-    "@goldstack/utils-sh": "0.5.50",
-    "@goldstack/utils-terraform": "0.4.104",
-    "@goldstack/utils-terraform-aws": "0.4.109"
+    "@goldstack/utils-package": "0.4.55",
+    "@goldstack/utils-sh": "0.5.51",
+    "@goldstack/utils-terraform": "0.4.105",
+    "@goldstack/utils-terraform-aws": "0.4.110"
   },
   "devDependencies": {
     "@swc/core": "^1.16.13",
