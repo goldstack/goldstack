@@ -1874,7 +1874,7 @@ __metadata:
   dependencies:
     "@goldstack/template-nextjs": "npm:0.5.132"
     "@goldstack/utils-sh": "npm:0.5.51"
-    "@swc/core": "npm:^1.16.13"
+    "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
     "@testing-library/dom": "npm:^10.4.2"
     "@testing-library/jest-dom": "npm:^6.10.0"
@@ -1909,7 +1909,7 @@ __metadata:
   dependencies:
     "@goldstack/template-nextjs": "npm:0.5.132"
     "@goldstack/utils-sh": "npm:0.5.51"
-    "@swc/core": "npm:^1.16.13"
+    "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
     "@testing-library/dom": "npm:^10.4.2"
     "@testing-library/jest-dom": "npm:^6.10.0"
@@ -1945,7 +1945,7 @@ __metadata:
   dependencies:
     "@goldstack/template-nextjs": "npm:0.5.132"
     "@goldstack/utils-sh": "npm:0.5.51"
-    "@swc/core": "npm:^1.16.13"
+    "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
     "@testing-library/dom": "npm:^10.4.2"
     "@testing-library/jest-dom": "npm:^6.10.0"
@@ -1981,7 +1981,7 @@ __metadata:
     "@goldstack/utils-project": "npm:0.4.54"
     "@goldstack/utils-sh": "npm:0.5.51"
     "@goldstack/utils-template": "npm:0.4.54"
-    "@swc/core": "npm:^1.16.13"
+    "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
     "@types/archiver": "npm:^6.0.3"
     "@types/jest": "npm:^30.0.0"
@@ -2003,7 +2003,7 @@ __metadata:
   dependencies:
     "@goldstack/template-backup-central": "npm:0.1.29"
     "@goldstack/template-backup-central-cli": "npm:0.1.29"
-    "@swc/core": "npm:^1.16.13"
+    "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
     "@types/jest": "npm:^30.0.0"
     "@types/node": "npm:^25.0.3"
@@ -2022,7 +2022,7 @@ __metadata:
   dependencies:
     "@goldstack/template-backup": "npm:0.1.28"
     "@goldstack/template-backup-cli": "npm:0.1.28"
-    "@swc/core": "npm:^1.16.13"
+    "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
     "@types/jest": "npm:^30.0.0"
     "@types/node": "npm:^25.0.3"
@@ -2039,7 +2039,7 @@ __metadata:
   dependencies:
     "@goldstack/template-static-website-aws": "npm:0.5.117"
     "@goldstack/utils-sh": "npm:0.5.51"
-    "@swc/core": "npm:^1.16.13"
+    "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
     "@types/jest": "npm:^30.0.0"
     "@types/node": "npm:^25.0.3"
@@ -2060,7 +2060,7 @@ __metadata:
     "@goldstack/template-docker-image-aws": "npm:0.5.114"
     "@goldstack/utils-git": "npm:0.2.32"
     "@goldstack/utils-sh": "npm:0.5.51"
-    "@swc/core": "npm:^1.16.13"
+    "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
     "@types/jest": "npm:^30.0.0"
     "@types/node": "npm:^25.0.3"
@@ -2083,7 +2083,7 @@ __metadata:
     "@goldstack/toc-generator": "npm:0.1.2"
     "@goldstack/utils-sh": "npm:0.5.51"
     "@goldstack/utils-track": "npm:0.2.41"
-    "@swc/core": "npm:^1.16.13"
+    "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
     "@testing-library/dom": "npm:^10.4.2"
     "@testing-library/jest-dom": "npm:^6.10.0"
@@ -2127,7 +2127,7 @@ __metadata:
     "@goldstack/template-dynamodb": "npm:0.4.40"
     "@goldstack/template-dynamodb-cli": "npm:0.6.114"
     "@goldstack/utils-log": "npm:0.3.43"
-    "@swc/core": "npm:^1.16.13"
+    "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
     "@types/ejs": "npm:^3.1.5"
     "@types/jest": "npm:^30.0.0"
@@ -2153,7 +2153,7 @@ __metadata:
     "@goldstack/template-email-send": "npm:0.4.116"
     "@goldstack/template-email-send-cli": "npm:0.5.116"
     "@goldstack/utils-sh": "npm:0.5.51"
-    "@swc/core": "npm:^1.16.13"
+    "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
     "@types/jest": "npm:^30.0.0"
     "@types/node": "npm:^25.0.3"
@@ -2191,7 +2191,7 @@ __metadata:
     "@goldstack/utils-template": "npm:0.4.54"
     "@goldstack/utils-template-test": "npm:0.1.2"
     "@jest-mock/express": "npm:^1.4.5"
-    "@swc/core": "npm:^1.16.13"
+    "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
     "@types/aws-serverless-express": "npm:^3.3.10"
     "@types/cookie-parser": "npm:^1.4.8"
@@ -2237,7 +2237,7 @@ __metadata:
     "@goldstack/template-email-send": "npm:0.4.116"
     "@goldstack/template-email-send-cli": "npm:0.5.116"
     "@goldstack/utils-sh": "npm:0.5.51"
-    "@swc/core": "npm:^1.16.13"
+    "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
     "@types/jest": "npm:^30.0.0"
     "@types/node": "npm:^25.0.3"
@@ -2268,7 +2268,7 @@ __metadata:
     "@rjsf/bootstrap-4": "npm:^2.4.0"
     "@rjsf/core": "npm:2.4.2"
     "@stripe/stripe-js": "npm:^1.10.0"
-    "@swc/core": "npm:^1.16.13"
+    "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
     "@testing-library/dom": "npm:^10.4.2"
     "@testing-library/jest-dom": "npm:^6.10.0"
@@ -2310,7 +2310,7 @@ __metadata:
     "@goldstack/template-hetzner-vps": "npm:0.1.92"
     "@goldstack/template-hetzner-vps-cli": "npm:0.1.100"
     "@goldstack/utils-sh": "npm:0.5.51"
-    "@swc/core": "npm:^1.16.13"
+    "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
     "@types/jest": "npm:^30.0.0"
     "@types/node": "npm:^25.0.3"
@@ -2333,7 +2333,7 @@ __metadata:
     "@goldstack/utils-log": "npm:0.3.43"
     "@goldstack/utils-package": "npm:0.4.55"
     "@goldstack/utils-sh": "npm:0.5.51"
-    "@swc/core": "npm:^1.16.13"
+    "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
     "@types/jest": "npm:^30.0.0"
     "@types/node": "npm:^25.0.3"
@@ -2356,7 +2356,7 @@ __metadata:
     "@goldstack/utils-log": "npm:0.3.43"
     "@goldstack/utils-package": "npm:0.4.55"
     "@goldstack/utils-sh": "npm:0.5.51"
-    "@swc/core": "npm:^1.16.13"
+    "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
     "@types/jest": "npm:^30.0.0"
     "@types/node": "npm:^25.0.3"
@@ -2377,7 +2377,7 @@ __metadata:
     "@goldstack/utils-config": "npm:0.4.53"
     "@goldstack/utils-log": "npm:0.3.43"
     "@goldstack/utils-sh": "npm:0.5.51"
-    "@swc/core": "npm:^1.16.13"
+    "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
     "@types/jest": "npm:^30.0.0"
     "@types/node": "npm:^25.0.3"
@@ -2396,7 +2396,7 @@ __metadata:
     "@goldstack/template-lambda-http-cli": "npm:0.5.126"
     "@goldstack/utils-esbuild": "npm:0.5.33"
     "@jest-mock/express": "npm:^1.4.5"
-    "@swc/core": "npm:^1.16.13"
+    "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
     "@types/aws-lambda": "npm:^8.10.159"
     "@types/aws-serverless-express": "npm:^3.3.10"
@@ -2431,7 +2431,7 @@ __metadata:
     "@goldstack/template-sqs": "npm:0.1.88"
     "@goldstack/utils-log": "npm:0.3.43"
     "@goldstack/utils-sh": "npm:0.5.51"
-    "@swc/core": "npm:^1.16.13"
+    "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
     "@types/aws-lambda": "npm:^8.10.159"
     "@types/jest": "npm:^30.0.0"
@@ -2454,7 +2454,7 @@ __metadata:
     "@goldstack/template-lambda-trigger-cli": "npm:0.1.101"
     "@goldstack/utils-log": "npm:0.3.43"
     "@goldstack/utils-sh": "npm:0.5.51"
-    "@swc/core": "npm:^1.16.13"
+    "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
     "@types/jest": "npm:^30.0.0"
     "@types/node": "npm:^25.0.3"
@@ -2469,7 +2469,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "@goldstack/library@workspace:workspaces/templates/packages/library"
   dependencies:
-    "@swc/core": "npm:^1.16.13"
+    "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
     "@types/jest": "npm:^30.0.0"
     "@types/node": "npm:^25.0.3"
@@ -2486,7 +2486,7 @@ __metadata:
     "@goldstack/utils-cli": "npm:0.3.40"
     "@goldstack/utils-docs": "npm:0.4.52"
     "@goldstack/utils-sh": "npm:0.5.51"
-    "@swc/core": "npm:^1.16.13"
+    "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
     "@types/jest": "npm:^30.0.0"
     "@types/node": "npm:^25.0.3"
@@ -2508,7 +2508,7 @@ __metadata:
     "@goldstack/module-template-utils": "npm:0.1.9"
     "@goldstack/utils-docs-cli": "npm:0.3.27"
     "@goldstack/utils-sh": "npm:0.5.51"
-    "@swc/core": "npm:^1.16.13"
+    "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
     "@types/jest": "npm:^30.0.0"
     "@types/node": "npm:^25.0.3"
@@ -2524,7 +2524,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "@goldstack/module-template-utils@workspace:workspaces/templates/packages/module-template-utils"
   dependencies:
-    "@swc/core": "npm:^1.16.13"
+    "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
     "@types/jest": "npm:^30.0.0"
     "@types/node": "npm:^25.0.3"
@@ -2540,7 +2540,7 @@ __metadata:
   dependencies:
     "@goldstack/utils-log": "npm:0.3.43"
     "@goldstack/utils-sh": "npm:0.5.51"
-    "@swc/core": "npm:^1.16.13"
+    "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
     "@types/jest": "npm:^30.0.0"
     "@types/minimatch": "npm:^5.1.2"
@@ -2564,7 +2564,7 @@ __metadata:
     "@goldstack/utils-package": "npm:0.4.55"
     "@goldstack/utils-sh": "npm:0.5.51"
     "@goldstack/utils-template": "npm:0.4.54"
-    "@swc/core": "npm:^1.16.13"
+    "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
     "@types/jest": "npm:^30.0.0"
     "@types/jsonpath": "npm:^0.2.4"
@@ -2589,7 +2589,7 @@ __metadata:
     "@goldstack/utils-package-config-generate": "npm:0.3.35"
     "@goldstack/utils-sh": "npm:0.5.51"
     "@goldstack/utils-template": "npm:0.4.54"
-    "@swc/core": "npm:^1.16.13"
+    "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
     "@types/jest": "npm:^30.0.0"
     "@types/node": "npm:^25.0.3"
@@ -2613,7 +2613,7 @@ __metadata:
     "@goldstack/utils-project": "npm:0.4.54"
     "@goldstack/utils-sh": "npm:0.5.51"
     "@goldstack/utils-template-test": "npm:0.1.2"
-    "@swc/core": "npm:^1.16.13"
+    "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
     "@types/jest": "npm:^30.0.0"
     "@types/node": "npm:^25.0.3"
@@ -2633,7 +2633,7 @@ __metadata:
     "@goldstack/utils-project": "npm:0.4.54"
     "@goldstack/utils-sh": "npm:0.5.51"
     "@goldstack/utils-template": "npm:0.4.54"
-    "@swc/core": "npm:^1.16.13"
+    "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
     "@types/jest": "npm:^30.0.0"
     "@types/node": "npm:^25.0.3"
@@ -2659,7 +2659,7 @@ __metadata:
     "@goldstack/utils-sh": "npm:0.5.51"
     "@goldstack/utils-template-test": "npm:0.1.2"
     "@goldstack/utils-yarn": "npm:0.4.55"
-    "@swc/core": "npm:^1.16.13"
+    "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
     "@types/jest": "npm:^30.0.0"
     "@types/node": "npm:^25.0.3"
@@ -2681,7 +2681,7 @@ __metadata:
     "@goldstack/utils-sh": "npm:0.5.51"
     "@smithy/smithy-client": "npm:^4.15.2"
     "@smithy/types": "npm:^4.20.0"
-    "@swc/core": "npm:^1.16.13"
+    "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
     "@types/jest": "npm:^30.0.0"
     "@types/node": "npm:^25.0.3"
@@ -2703,7 +2703,7 @@ __metadata:
     "@goldstack/utils-sh": "npm:0.5.51"
     "@smithy/smithy-client": "npm:^4.15.2"
     "@smithy/types": "npm:^4.20.0"
-    "@swc/core": "npm:^1.16.13"
+    "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
     "@types/jest": "npm:^30.0.0"
     "@types/node": "npm:^25.0.3"
@@ -2729,7 +2729,7 @@ __metadata:
     "@goldstack/utils-s3": "npm:0.4.49"
     "@goldstack/utils-sh": "npm:0.5.51"
     "@goldstack/utils-template": "npm:0.4.54"
-    "@swc/core": "npm:^1.16.13"
+    "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
     "@types/archiver": "npm:^6.0.3"
     "@types/jest": "npm:^30.0.0"
@@ -2754,7 +2754,7 @@ __metadata:
     "@goldstack/template-s3-cli": "npm:0.6.125"
     "@smithy/smithy-client": "npm:^4.15.2"
     "@smithy/types": "npm:^4.20.0"
-    "@swc/core": "npm:^1.16.13"
+    "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
     "@types/jest": "npm:^30.0.0"
     "@types/node": "npm:^25.0.3"
@@ -2770,7 +2770,7 @@ __metadata:
   resolution: "@goldstack/server-go@workspace:workspaces/templates/packages/lambda-go-gin"
   dependencies:
     "@goldstack/template-lambda-http-cli": "npm:0.5.126"
-    "@swc/core": "npm:^1.16.13"
+    "@swc/core": "npm:^1.16.30"
     "@types/jest": "npm:^30.0.0"
     "@types/node": "npm:^25.0.3"
     nodemon: "npm:^3.1.14"
@@ -2790,7 +2790,7 @@ __metadata:
     "@jest-mock/express": "npm:^1.4.5"
     "@jest/transform": "npm:^29.3.1"
     "@swc-node/register": "npm:^1.10.9"
-    "@swc/core": "npm:^1.16.13"
+    "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
     "@testing-library/dom": "npm:^10.4.2"
     "@testing-library/jest-dom": "npm:^6.10.0"
@@ -2835,7 +2835,7 @@ __metadata:
     "@goldstack/utils-aws-http-api-local": "npm:0.3.108"
     "@goldstack/utils-esbuild": "npm:0.5.33"
     "@jest-mock/express": "npm:^1.4.5"
-    "@swc/core": "npm:^1.16.13"
+    "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
     "@types/aws-lambda": "npm:^8.10.159"
     "@types/aws-serverless-express": "npm:^3.3.10"
@@ -2867,7 +2867,7 @@ __metadata:
     "@goldstack/utils-sh": "npm:0.5.51"
     "@smithy/smithy-client": "npm:^4.15.2"
     "@smithy/types": "npm:^4.20.0"
-    "@swc/core": "npm:^1.16.13"
+    "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
     "@types/jest": "npm:^30.0.0"
     "@types/node": "npm:^25.0.3"
@@ -2888,7 +2888,7 @@ __metadata:
     "@goldstack/session-repository-bucket": "npm:0.1.1"
     "@goldstack/utils-s3": "npm:0.4.49"
     "@goldstack/utils-sh": "npm:0.5.51"
-    "@swc/core": "npm:^1.16.13"
+    "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
     "@types/archiver": "npm:^6.0.3"
     "@types/jest": "npm:^30.0.0"
@@ -2910,7 +2910,7 @@ __metadata:
   resolution: "@goldstack/static-website-aws@workspace:workspaces/templates/packages/static-website-aws"
   dependencies:
     "@goldstack/template-static-website-aws": "npm:0.5.117"
-    "@swc/core": "npm:^1.16.13"
+    "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
     "@types/gulp": "npm:^4.0.17"
     "@types/gulp-changed": "npm:^0.0.39"
@@ -2944,7 +2944,7 @@ __metadata:
     "@goldstack/utils-sh": "npm:0.5.51"
     "@goldstack/utils-terraform": "npm:0.4.105"
     "@goldstack/utils-terraform-aws": "npm:0.4.110"
-    "@swc/core": "npm:^1.16.13"
+    "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
     "@types/jest": "npm:^30.0.0"
     "@types/node": "npm:^25.0.3"
@@ -2969,7 +2969,7 @@ __metadata:
     "@goldstack/utils-package": "npm:0.4.55"
     "@goldstack/utils-package-config-generate": "npm:0.3.35"
     "@goldstack/utils-terraform": "npm:0.4.105"
-    "@swc/core": "npm:^1.16.13"
+    "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
     "@types/jest": "npm:^30.0.0"
     "@types/node": "npm:^25.0.3"
@@ -2995,7 +2995,7 @@ __metadata:
     "@goldstack/utils-sh": "npm:0.5.51"
     "@goldstack/utils-terraform": "npm:0.4.105"
     "@goldstack/utils-terraform-aws": "npm:0.4.110"
-    "@swc/core": "npm:^1.16.13"
+    "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
     "@types/jest": "npm:^30.0.0"
     "@types/node": "npm:^25.0.3"
@@ -3020,7 +3020,7 @@ __metadata:
     "@goldstack/utils-package": "npm:0.4.55"
     "@goldstack/utils-package-config-generate": "npm:0.3.35"
     "@goldstack/utils-terraform": "npm:0.4.105"
-    "@swc/core": "npm:^1.16.13"
+    "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
     "@types/jest": "npm:^30.0.0"
     "@types/node": "npm:^25.0.3"
@@ -3050,7 +3050,7 @@ __metadata:
     "@goldstack/utils-sh": "npm:0.5.51"
     "@goldstack/utils-template": "npm:0.4.54"
     "@goldstack/utils-template-test": "npm:0.1.2"
-    "@swc/core": "npm:^1.16.13"
+    "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
     "@types/jest": "npm:^30.0.0"
     "@types/node": "npm:^25.0.3"
@@ -3072,7 +3072,7 @@ __metadata:
     "@goldstack/utils-log": "npm:0.3.43"
     "@goldstack/utils-sh": "npm:0.5.51"
     "@goldstack/utils-template": "npm:0.4.54"
-    "@swc/core": "npm:^1.16.13"
+    "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
     "@types/archiver": "npm:^6.0.3"
     "@types/jest": "npm:^30.0.0"
@@ -3103,7 +3103,7 @@ __metadata:
     "@goldstack/utils-template": "npm:0.4.54"
     "@goldstack/utils-terraform": "npm:0.4.105"
     "@goldstack/utils-terraform-aws": "npm:0.4.110"
-    "@swc/core": "npm:^1.16.13"
+    "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
     "@types/jest": "npm:^30.0.0"
     "@types/node": "npm:^25.0.3"
@@ -3136,7 +3136,7 @@ __metadata:
     "@goldstack/utils-sh": "npm:0.5.51"
     "@goldstack/utils-terraform": "npm:0.4.105"
     "@goldstack/utils-terraform-aws": "npm:0.4.110"
-    "@swc/core": "npm:^1.16.13"
+    "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
     "@types/jest": "npm:^30.0.0"
     "@types/node": "npm:^25.0.3"
@@ -3171,7 +3171,7 @@ __metadata:
     "@goldstack/utils-package-config-generate": "npm:0.3.35"
     "@goldstack/utils-sh": "npm:0.5.51"
     "@goldstack/utils-terraform": "npm:0.4.105"
-    "@swc/core": "npm:^1.16.13"
+    "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
     "@types/jest": "npm:^30.0.0"
     "@types/node": "npm:^25.0.3"
@@ -3200,7 +3200,7 @@ __metadata:
     "@goldstack/utils-package-config-generate": "npm:0.3.35"
     "@goldstack/utils-terraform": "npm:0.4.105"
     "@goldstack/utils-terraform-aws": "npm:0.4.110"
-    "@swc/core": "npm:^1.16.13"
+    "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
     "@types/jest": "npm:^30.0.0"
     "@types/node": "npm:^25.0.3"
@@ -3233,7 +3233,7 @@ __metadata:
     "@goldstack/utils-package-config-generate": "npm:0.3.35"
     "@goldstack/utils-terraform": "npm:0.4.105"
     "@goldstack/utils-terraform-aws": "npm:0.4.110"
-    "@swc/core": "npm:^1.16.13"
+    "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
     "@types/jest": "npm:^30.0.0"
     "@types/mock-aws-s3": "npm:^2.6.3"
@@ -3267,7 +3267,7 @@ __metadata:
     "@goldstack/utils-terraform": "npm:0.4.105"
     "@goldstack/utils-terraform-aws": "npm:0.4.110"
     "@goldstack/utils-terraform-hetzner": "npm:0.1.89"
-    "@swc/core": "npm:^1.16.13"
+    "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
     "@types/jest": "npm:^30.0.0"
     "@types/node": "npm:^25.0.3"
@@ -3300,7 +3300,7 @@ __metadata:
     "@goldstack/utils-package-config-generate": "npm:0.3.35"
     "@goldstack/utils-terraform": "npm:0.4.105"
     "@goldstack/utils-terraform-aws": "npm:0.4.110"
-    "@swc/core": "npm:^1.16.13"
+    "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
     "@types/jest": "npm:^30.0.0"
     "@types/node": "npm:^25.0.3"
@@ -3333,7 +3333,7 @@ __metadata:
     "@goldstack/utils-template": "npm:0.4.54"
     "@goldstack/utils-terraform": "npm:0.4.105"
     "@goldstack/utils-terraform-aws": "npm:0.4.110"
-    "@swc/core": "npm:^1.16.13"
+    "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
     "@types/aws-lambda": "npm:^8.10.159"
     "@types/jest": "npm:^30.0.0"
@@ -3364,7 +3364,7 @@ __metadata:
     "@goldstack/utils-package": "npm:0.4.55"
     "@goldstack/utils-package-config-generate": "npm:0.3.35"
     "@goldstack/utils-terraform": "npm:0.4.105"
-    "@swc/core": "npm:^1.16.13"
+    "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
     "@types/aws-lambda": "npm:^8.10.159"
     "@types/jest": "npm:^30.0.0"
@@ -3396,7 +3396,7 @@ __metadata:
     "@goldstack/utils-template": "npm:0.4.54"
     "@goldstack/utils-terraform": "npm:0.4.105"
     "@goldstack/utils-terraform-aws": "npm:0.4.110"
-    "@swc/core": "npm:^1.16.13"
+    "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
     "@types/jest": "npm:^30.0.0"
     "@types/node": "npm:^25.0.3"
@@ -3431,7 +3431,7 @@ __metadata:
     "@goldstack/utils-template": "npm:0.4.54"
     "@goldstack/utils-terraform": "npm:0.4.105"
     "@goldstack/utils-terraform-aws": "npm:0.4.110"
-    "@swc/core": "npm:^1.16.13"
+    "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
     "@types/jest": "npm:^30.0.0"
     "@types/node": "npm:^25.0.3"
@@ -3467,7 +3467,7 @@ __metadata:
     "@goldstack/utils-template": "npm:0.4.54"
     "@goldstack/utils-terraform": "npm:0.4.105"
     "@goldstack/utils-terraform-aws": "npm:0.4.110"
-    "@swc/core": "npm:^1.16.13"
+    "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
     "@types/jest": "npm:^30.0.0"
     "@types/node": "npm:^25.0.3"
@@ -3508,7 +3508,7 @@ __metadata:
     "@goldstack/utils-package": "npm:0.4.55"
     "@goldstack/utils-project": "npm:0.4.54"
     "@goldstack/utils-sh": "npm:0.5.51"
-    "@swc/core": "npm:^1.16.13"
+    "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
     "@types/jest": "npm:^30.0.0"
     "@types/node": "npm:^25.0.3"
@@ -3532,7 +3532,7 @@ __metadata:
   dependencies:
     "@goldstack/template-build-set": "npm:0.1.2"
     "@goldstack/utils-project": "npm:0.4.54"
-    "@swc/core": "npm:^1.16.13"
+    "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
     "@types/jest": "npm:^30.0.0"
     "@types/node": "npm:^25.0.3"
@@ -3561,7 +3561,7 @@ __metadata:
     "@goldstack/utils-sh": "npm:0.5.51"
     "@goldstack/utils-template": "npm:0.4.54"
     "@goldstack/utils-terraform": "npm:0.4.105"
-    "@swc/core": "npm:^1.16.13"
+    "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
     "@types/glob": "npm:^8.1.0"
     "@types/jest": "npm:^30.0.0"
@@ -3592,7 +3592,7 @@ __metadata:
     "@goldstack/utils-sh": "npm:0.5.51"
     "@smithy/smithy-client": "npm:^4.15.2"
     "@smithy/types": "npm:^4.20.0"
-    "@swc/core": "npm:^1.16.13"
+    "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
     "@types/jest": "npm:^30.0.0"
     "@types/node": "npm:^25.0.3"
@@ -3614,7 +3614,7 @@ __metadata:
     "@goldstack/utils-s3": "npm:0.4.49"
     "@goldstack/utils-sh": "npm:0.5.51"
     "@goldstack/utils-template": "npm:0.4.54"
-    "@swc/core": "npm:^1.16.13"
+    "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
     "@types/archiver": "npm:^6.0.3"
     "@types/fs-extra": "npm:^11.0.4"
@@ -3645,7 +3645,7 @@ __metadata:
     "@goldstack/utils-template": "npm:0.4.54"
     "@goldstack/utils-terraform": "npm:0.4.105"
     "@goldstack/utils-terraform-aws": "npm:0.4.110"
-    "@swc/core": "npm:^1.16.13"
+    "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
     "@types/jest": "npm:^30.0.0"
     "@types/node": "npm:^25.0.3"
@@ -3681,7 +3681,7 @@ __metadata:
     "@goldstack/utils-terraform": "npm:0.4.105"
     "@smithy/smithy-client": "npm:^4.15.2"
     "@smithy/types": "npm:^4.20.0"
-    "@swc/core": "npm:^1.16.13"
+    "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
     "@types/jest": "npm:^30.0.0"
     "@types/node": "npm:^25.0.3"
@@ -3712,7 +3712,7 @@ __metadata:
     "@goldstack/utils-package-config-generate": "npm:0.3.35"
     "@goldstack/utils-terraform": "npm:0.4.105"
     "@goldstack/utils-terraform-aws": "npm:0.4.110"
-    "@swc/core": "npm:^1.16.13"
+    "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
     "@types/jest": "npm:^30.0.0"
     "@types/mock-aws-s3": "npm:^2.6.3"
@@ -3748,7 +3748,7 @@ __metadata:
     "@goldstack/utils-template": "npm:0.4.54"
     "@goldstack/utils-terraform": "npm:0.4.105"
     "@goldstack/utils-terraform-aws": "npm:0.4.110"
-    "@swc/core": "npm:^1.16.13"
+    "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
     "@types/jest": "npm:^30.0.0"
     "@types/node": "npm:^25.0.3"
@@ -3778,7 +3778,7 @@ __metadata:
     "@goldstack/utils-sh": "npm:0.5.51"
     "@goldstack/utils-template": "npm:0.4.54"
     "@goldstack/utils-terraform": "npm:0.4.105"
-    "@swc/core": "npm:^1.16.13"
+    "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
     "@types/aws-lambda": "npm:^8.10.159"
     "@types/jest": "npm:^30.0.0"
@@ -3814,7 +3814,7 @@ __metadata:
     "@goldstack/utils-sh": "npm:0.5.51"
     "@goldstack/utils-template": "npm:0.4.54"
     "@goldstack/utils-terraform": "npm:0.4.105"
-    "@swc/core": "npm:^1.16.13"
+    "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
     "@types/aws-lambda": "npm:^8.10.159"
     "@types/jest": "npm:^30.0.0"
@@ -3848,7 +3848,7 @@ __metadata:
     "@goldstack/utils-package-config-generate": "npm:0.3.35"
     "@goldstack/utils-template": "npm:0.4.54"
     "@goldstack/utils-terraform": "npm:0.4.105"
-    "@swc/core": "npm:^1.16.13"
+    "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
     "@types/aws-lambda": "npm:^8.10.159"
     "@types/jest": "npm:^30.0.0"
@@ -3884,7 +3884,7 @@ __metadata:
     "@goldstack/utils-template": "npm:0.4.54"
     "@goldstack/utils-terraform": "npm:0.4.105"
     "@goldstack/utils-terraform-aws": "npm:0.4.110"
-    "@swc/core": "npm:^1.16.13"
+    "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
     "@types/jest": "npm:^30.0.0"
     "@types/node": "npm:^25.0.3"
@@ -3915,7 +3915,7 @@ __metadata:
     "@goldstack/utils-project": "npm:0.4.54"
     "@goldstack/utils-sh": "npm:0.5.51"
     "@goldstack/utils-template-test": "npm:0.1.2"
-    "@swc/core": "npm:^1.16.13"
+    "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
     "@types/jest": "npm:^30.0.0"
     "@types/node": "npm:^25.0.3"
@@ -3943,7 +3943,7 @@ __metadata:
     "@goldstack/utils-template": "npm:0.4.54"
     "@goldstack/utils-terraform": "npm:0.4.105"
     "@goldstack/utils-terraform-aws": "npm:0.4.110"
-    "@swc/core": "npm:^1.16.13"
+    "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
     "@types/jest": "npm:^30.0.0"
     "@types/node": "npm:^25.0.3"
@@ -3973,7 +3973,7 @@ __metadata:
     "@goldstack/utils-package-config-generate": "npm:0.3.35"
     "@goldstack/utils-template": "npm:0.4.54"
     "@goldstack/utils-terraform": "npm:0.4.105"
-    "@swc/core": "npm:^1.16.13"
+    "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
     "@types/jest": "npm:^30.0.0"
     "@types/node": "npm:^25.0.3"
@@ -3991,7 +3991,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "@goldstack/toc-generator@workspace:workspaces/docs/packages/toc-generator"
   dependencies:
-    "@swc/core": "npm:^1.16.13"
+    "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
     "@types/cheerio": "npm:^0.22.35"
     "@types/jest": "npm:^30.0.0"
@@ -4011,7 +4011,7 @@ __metadata:
     "@goldstack/template-user-management": "npm:0.2.25"
     "@goldstack/template-user-management-cli": "npm:0.1.131"
     "@goldstack/utils-log": "npm:0.3.43"
-    "@swc/core": "npm:^1.16.13"
+    "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
     "@types/aws-lambda": "npm:^8.10.159"
     "@types/jest": "npm:^30.0.0"
@@ -4036,7 +4036,7 @@ __metadata:
     "@goldstack/utils-docker": "npm:0.4.53"
     "@goldstack/utils-log": "npm:0.3.43"
     "@goldstack/utils-sh": "npm:0.5.51"
-    "@swc/core": "npm:^1.16.13"
+    "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
     "@types/jest": "npm:^30.0.0"
     "@types/node": "npm:^25.0.3"
@@ -4051,7 +4051,7 @@ __metadata:
   resolution: "@goldstack/utils-aws-http-api-local@workspace:workspaces/templates-lib/packages/utils-aws-http-api-local"
   dependencies:
     "@goldstack/utils-aws-lambda": "npm:0.3.98"
-    "@swc/core": "npm:^1.16.13"
+    "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
     "@types/aws-lambda": "npm:^8.10.159"
     "@types/cookie": "npm:^1.0.0"
@@ -4079,7 +4079,7 @@ __metadata:
     "@goldstack/utils-aws-cli": "npm:0.4.85"
     "@goldstack/utils-log": "npm:0.3.43"
     "@goldstack/utils-sh": "npm:0.5.51"
-    "@swc/core": "npm:^1.16.13"
+    "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
     "@types/aws-lambda": "npm:^8.10.159"
     "@types/jest": "npm:^30.0.0"
@@ -4098,7 +4098,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "@goldstack/utils-cli@workspace:workspaces/utils/packages/utils-cli"
   dependencies:
-    "@swc/core": "npm:^1.16.13"
+    "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
     "@types/jest": "npm:^30.0.0"
     "@types/node": "npm:^25.0.3"
@@ -4116,7 +4116,7 @@ __metadata:
   dependencies:
     "@goldstack/utils-log": "npm:0.3.43"
     "@goldstack/utils-sh": "npm:0.5.51"
-    "@swc/core": "npm:^1.16.13"
+    "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
     "@types/jest": "npm:^30.0.0"
     "@types/node": "npm:^25.0.3"
@@ -4134,7 +4134,7 @@ __metadata:
   dependencies:
     "@goldstack/utils-log": "npm:0.3.43"
     "@goldstack/utils-sh": "npm:0.5.51"
-    "@swc/core": "npm:^1.16.13"
+    "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
     "@types/jest": "npm:^30.0.0"
     "@types/node": "npm:^25.0.3"
@@ -4151,7 +4151,7 @@ __metadata:
     "@goldstack/utils-cli": "npm:0.3.40"
     "@goldstack/utils-docs": "npm:0.4.52"
     "@goldstack/utils-sh": "npm:0.5.51"
-    "@swc/core": "npm:^1.16.13"
+    "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
     "@types/jest": "npm:^30.0.0"
     "@types/node": "npm:^25.0.3"
@@ -4172,7 +4172,7 @@ __metadata:
   dependencies:
     "@goldstack/utils-sh": "npm:0.5.51"
     "@mapbox/rehype-prism": "npm:0.3.1"
-    "@swc/core": "npm:^1.16.13"
+    "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
     "@types/jest": "npm:^30.0.0"
     "@types/node": "npm:^25.0.3"
@@ -4199,7 +4199,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "@goldstack/utils-esbuild@workspace:workspaces/utils/packages/utils-esbuild"
   dependencies:
-    "@swc/core": "npm:^1.16.13"
+    "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
     "@types/jest": "npm:^30.0.0"
     "@types/node": "npm:^25.0.3"
@@ -4213,7 +4213,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "@goldstack/utils-git@workspace:workspaces/utils/packages/utils-git"
   dependencies:
-    "@swc/core": "npm:^1.16.13"
+    "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
     "@types/command-exists": "npm:^1.2.3"
     "@types/jest": "npm:^30.0.0"
@@ -4234,7 +4234,7 @@ __metadata:
   dependencies:
     "@goldstack/utils-log": "npm:0.3.43"
     "@goldstack/utils-sh": "npm:0.5.51"
-    "@swc/core": "npm:^1.16.13"
+    "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
     "@types/jest": "npm:^30.0.0"
     "@types/node": "npm:^25.0.3"
@@ -4254,7 +4254,7 @@ __metadata:
   resolution: "@goldstack/utils-log@workspace:workspaces/utils/packages/utils-log"
   dependencies:
     "@goldstack/utils-cli": "npm:0.3.40"
-    "@swc/core": "npm:^1.16.13"
+    "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
     "@types/jest": "npm:^30.0.0"
     "@types/node": "npm:^25.0.3"
@@ -4271,7 +4271,7 @@ __metadata:
     "@goldstack/infra": "npm:0.4.53"
     "@goldstack/utils-config": "npm:0.4.53"
     "@goldstack/utils-package": "npm:0.4.55"
-    "@swc/core": "npm:^1.16.13"
+    "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
     "@types/jest": "npm:^30.0.0"
     "@types/node": "npm:^25.0.3"
@@ -4285,7 +4285,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "@goldstack/utils-package-config-generate@workspace:workspaces/templates-lib/packages/utils-package-config-generate"
   dependencies:
-    "@swc/core": "npm:^1.16.13"
+    "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
     "@types/jest": "npm:^30.0.0"
     "@types/node": "npm:^25.0.3"
@@ -4309,7 +4309,7 @@ __metadata:
     "@goldstack/utils-config": "npm:0.4.53"
     "@goldstack/utils-package": "npm:0.4.55"
     "@goldstack/utils-sh": "npm:0.5.51"
-    "@swc/core": "npm:^1.16.13"
+    "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
     "@types/jest": "npm:^30.0.0"
     "@types/node": "npm:^25.0.3"
@@ -4326,7 +4326,7 @@ __metadata:
     "@goldstack/utils-log": "npm:0.3.43"
     "@goldstack/utils-sh": "npm:0.5.51"
     "@goldstack/utils-template": "npm:0.4.54"
-    "@swc/core": "npm:^1.16.13"
+    "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
     "@types/jest": "npm:^30.0.0"
     "@types/node": "npm:^25.0.3"
@@ -4343,7 +4343,7 @@ __metadata:
     "@goldstack/infra": "npm:0.4.53"
     "@goldstack/utils-config": "npm:0.4.53"
     "@goldstack/utils-sh": "npm:0.5.51"
-    "@swc/core": "npm:^1.16.13"
+    "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
     "@types/jest": "npm:^30.0.0"
     "@types/node": "npm:^25.0.3"
@@ -4364,7 +4364,7 @@ __metadata:
     "@goldstack/utils-config": "npm:0.4.53"
     "@goldstack/utils-json-to-ts": "npm:0.4.51"
     "@goldstack/utils-sh": "npm:0.5.51"
-    "@swc/core": "npm:^1.16.13"
+    "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
     "@types/jest": "npm:^30.0.0"
     "@types/node": "npm:^25.0.3"
@@ -4385,7 +4385,7 @@ __metadata:
     "@goldstack/utils-cli": "npm:0.3.40"
     "@goldstack/utils-docker": "npm:0.4.53"
     "@goldstack/utils-sh": "npm:0.5.51"
-    "@swc/core": "npm:^1.16.13"
+    "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
     "@types/jest": "npm:^30.0.0"
     "@types/node": "npm:^25.0.3"
@@ -4402,7 +4402,7 @@ __metadata:
     "@aws-sdk/client-s3": "npm:^3.1175.0"
     "@goldstack/utils-log": "npm:0.3.43"
     "@smithy/types": "npm:^4.20.0"
-    "@swc/core": "npm:^1.16.13"
+    "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
     "@types/jest": "npm:^30.0.0"
     "@types/node": "npm:^25.0.3"
@@ -4418,7 +4418,7 @@ __metadata:
   resolution: "@goldstack/utils-sh@workspace:workspaces/utils/packages/utils-sh"
   dependencies:
     "@goldstack/utils-log": "npm:0.3.43"
-    "@swc/core": "npm:^1.16.13"
+    "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
     "@types/archiver": "npm:^6.0.3"
     "@types/command-exists": "npm:^1.2.3"
@@ -4455,7 +4455,7 @@ __metadata:
     "@goldstack/utils-sh": "npm:0.5.51"
     "@goldstack/utils-template": "npm:0.4.54"
     "@goldstack/utils-yarn": "npm:0.4.55"
-    "@swc/core": "npm:^1.16.13"
+    "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
     "@types/jest": "npm:^30.0.0"
     "@types/node": "npm:^25.0.3"
@@ -4476,7 +4476,7 @@ __metadata:
     "@goldstack/utils-config": "npm:0.4.53"
     "@goldstack/utils-json-to-ts": "npm:0.4.51"
     "@goldstack/utils-sh": "npm:0.5.51"
-    "@swc/core": "npm:^1.16.13"
+    "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
     "@types/jest": "npm:^30.0.0"
     "@types/node": "npm:^25.0.3"
@@ -4500,7 +4500,7 @@ __metadata:
     "@goldstack/utils-package": "npm:0.4.55"
     "@goldstack/utils-sh": "npm:0.5.51"
     "@goldstack/utils-terraform": "npm:0.4.105"
-    "@swc/core": "npm:^1.16.13"
+    "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
     "@types/jest": "npm:^30.0.0"
     "@types/node": "npm:^25.0.3"
@@ -4521,7 +4521,7 @@ __metadata:
     "@goldstack/utils-sh": "npm:0.5.51"
     "@goldstack/utils-terraform": "npm:0.4.105"
     "@goldstack/utils-terraform-aws": "npm:0.4.110"
-    "@swc/core": "npm:^1.16.13"
+    "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
     "@types/jest": "npm:^30.0.0"
     "@types/node": "npm:^25.0.3"
@@ -4542,7 +4542,7 @@ __metadata:
     "@goldstack/utils-log": "npm:0.3.43"
     "@goldstack/utils-package": "npm:0.4.55"
     "@goldstack/utils-sh": "npm:0.5.51"
-    "@swc/core": "npm:^1.16.13"
+    "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
     "@types/jest": "npm:^30.0.0"
     "@types/json-stable-stringify": "npm:^1.1.0"
@@ -4562,7 +4562,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "@goldstack/utils-track@workspace:workspaces/utils/packages/utils-track"
   dependencies:
-    "@swc/core": "npm:^1.16.13"
+    "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
     "@types/jest": "npm:^30.0.0"
     "@types/node": "npm:^25.0.3"
@@ -4579,7 +4579,7 @@ __metadata:
   resolution: "@goldstack/utils-typescript-references@workspace:workspaces/utils/packages/utils-typescript-references"
   dependencies:
     "@goldstack/utils-log": "npm:0.3.43"
-    "@swc/core": "npm:^1.16.13"
+    "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
     "@types/jest": "npm:^30.0.0"
     "@types/node": "npm:^25.0.3"
@@ -4602,7 +4602,7 @@ __metadata:
     "@goldstack/utils-docker": "npm:0.4.53"
     "@goldstack/utils-log": "npm:0.3.43"
     "@goldstack/utils-sh": "npm:0.5.51"
-    "@swc/core": "npm:^1.16.13"
+    "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
     "@types/jest": "npm:^30.0.0"
     "@types/node": "npm:^25.0.3"
@@ -6394,106 +6394,106 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@swc/core-darwin-arm64@npm:1.16.13":
-  version: 1.16.13
-  resolution: "@swc/core-darwin-arm64@npm:1.16.13"
+"@swc/core-darwin-arm64@npm:1.16.30":
+  version: 1.16.30
+  resolution: "@swc/core-darwin-arm64@npm:1.16.30"
   conditions: os=darwin & cpu=arm64
   languageName: node
   linkType: hard
 
-"@swc/core-darwin-x64@npm:1.16.13":
-  version: 1.16.13
-  resolution: "@swc/core-darwin-x64@npm:1.16.13"
+"@swc/core-darwin-x64@npm:1.16.30":
+  version: 1.16.30
+  resolution: "@swc/core-darwin-x64@npm:1.16.30"
   conditions: os=darwin & cpu=x64
   languageName: node
   linkType: hard
 
-"@swc/core-linux-arm-gnueabihf@npm:1.16.13":
-  version: 1.16.13
-  resolution: "@swc/core-linux-arm-gnueabihf@npm:1.16.13"
+"@swc/core-linux-arm-gnueabihf@npm:1.16.30":
+  version: 1.16.30
+  resolution: "@swc/core-linux-arm-gnueabihf@npm:1.16.30"
   conditions: os=linux & cpu=arm
   languageName: node
   linkType: hard
 
-"@swc/core-linux-arm64-gnu@npm:1.16.13":
-  version: 1.16.13
-  resolution: "@swc/core-linux-arm64-gnu@npm:1.16.13"
+"@swc/core-linux-arm64-gnu@npm:1.16.30":
+  version: 1.16.30
+  resolution: "@swc/core-linux-arm64-gnu@npm:1.16.30"
   conditions: os=linux & cpu=arm64 & libc=glibc
   languageName: node
   linkType: hard
 
-"@swc/core-linux-arm64-musl@npm:1.16.13":
-  version: 1.16.13
-  resolution: "@swc/core-linux-arm64-musl@npm:1.16.13"
+"@swc/core-linux-arm64-musl@npm:1.16.30":
+  version: 1.16.30
+  resolution: "@swc/core-linux-arm64-musl@npm:1.16.30"
   conditions: os=linux & cpu=arm64 & libc=musl
   languageName: node
   linkType: hard
 
-"@swc/core-linux-ppc64-gnu@npm:1.16.13":
-  version: 1.16.13
-  resolution: "@swc/core-linux-ppc64-gnu@npm:1.16.13"
+"@swc/core-linux-ppc64-gnu@npm:1.16.30":
+  version: 1.16.30
+  resolution: "@swc/core-linux-ppc64-gnu@npm:1.16.30"
   conditions: os=linux & cpu=ppc64 & libc=glibc
   languageName: node
   linkType: hard
 
-"@swc/core-linux-s390x-gnu@npm:1.16.13":
-  version: 1.16.13
-  resolution: "@swc/core-linux-s390x-gnu@npm:1.16.13"
+"@swc/core-linux-s390x-gnu@npm:1.16.30":
+  version: 1.16.30
+  resolution: "@swc/core-linux-s390x-gnu@npm:1.16.30"
   conditions: os=linux & cpu=s390x & libc=glibc
   languageName: node
   linkType: hard
 
-"@swc/core-linux-x64-gnu@npm:1.16.13":
-  version: 1.16.13
-  resolution: "@swc/core-linux-x64-gnu@npm:1.16.13"
+"@swc/core-linux-x64-gnu@npm:1.16.30":
+  version: 1.16.30
+  resolution: "@swc/core-linux-x64-gnu@npm:1.16.30"
   conditions: os=linux & cpu=x64 & libc=glibc
   languageName: node
   linkType: hard
 
-"@swc/core-linux-x64-musl@npm:1.16.13":
-  version: 1.16.13
-  resolution: "@swc/core-linux-x64-musl@npm:1.16.13"
+"@swc/core-linux-x64-musl@npm:1.16.30":
+  version: 1.16.30
+  resolution: "@swc/core-linux-x64-musl@npm:1.16.30"
   conditions: os=linux & cpu=x64 & libc=musl
   languageName: node
   linkType: hard
 
-"@swc/core-win32-arm64-msvc@npm:1.16.13":
-  version: 1.16.13
-  resolution: "@swc/core-win32-arm64-msvc@npm:1.16.13"
+"@swc/core-win32-arm64-msvc@npm:1.16.30":
+  version: 1.16.30
+  resolution: "@swc/core-win32-arm64-msvc@npm:1.16.30"
   conditions: os=win32 & cpu=arm64
   languageName: node
   linkType: hard
 
-"@swc/core-win32-ia32-msvc@npm:1.16.13":
-  version: 1.16.13
-  resolution: "@swc/core-win32-ia32-msvc@npm:1.16.13"
+"@swc/core-win32-ia32-msvc@npm:1.16.30":
+  version: 1.16.30
+  resolution: "@swc/core-win32-ia32-msvc@npm:1.16.30"
   conditions: os=win32 & cpu=ia32
   languageName: node
   linkType: hard
 
-"@swc/core-win32-x64-msvc@npm:1.16.13":
-  version: 1.16.13
-  resolution: "@swc/core-win32-x64-msvc@npm:1.16.13"
+"@swc/core-win32-x64-msvc@npm:1.16.30":
+  version: 1.16.30
+  resolution: "@swc/core-win32-x64-msvc@npm:1.16.30"
   conditions: os=win32 & cpu=x64
   languageName: node
   linkType: hard
 
-"@swc/core@npm:^1.16.13":
-  version: 1.16.13
-  resolution: "@swc/core@npm:1.16.13"
+"@swc/core@npm:^1.16.30":
+  version: 1.16.30
+  resolution: "@swc/core@npm:1.16.30"
   dependencies:
-    "@swc/core-darwin-arm64": "npm:1.16.13"
-    "@swc/core-darwin-x64": "npm:1.16.13"
-    "@swc/core-linux-arm-gnueabihf": "npm:1.16.13"
-    "@swc/core-linux-arm64-gnu": "npm:1.16.13"
-    "@swc/core-linux-arm64-musl": "npm:1.16.13"
-    "@swc/core-linux-ppc64-gnu": "npm:1.16.13"
-    "@swc/core-linux-s390x-gnu": "npm:1.16.13"
-    "@swc/core-linux-x64-gnu": "npm:1.16.13"
-    "@swc/core-linux-x64-musl": "npm:1.16.13"
-    "@swc/core-win32-arm64-msvc": "npm:1.16.13"
-    "@swc/core-win32-ia32-msvc": "npm:1.16.13"
-    "@swc/core-win32-x64-msvc": "npm:1.16.13"
+    "@swc/core-darwin-arm64": "npm:1.16.30"
+    "@swc/core-darwin-x64": "npm:1.16.30"
+    "@swc/core-linux-arm-gnueabihf": "npm:1.16.30"
+    "@swc/core-linux-arm64-gnu": "npm:1.16.30"
+    "@swc/core-linux-arm64-musl": "npm:1.16.30"
+    "@swc/core-linux-ppc64-gnu": "npm:1.16.30"
+    "@swc/core-linux-s390x-gnu": "npm:1.16.30"
+    "@swc/core-linux-x64-gnu": "npm:1.16.30"
+    "@swc/core-linux-x64-musl": "npm:1.16.30"
+    "@swc/core-win32-arm64-msvc": "npm:1.16.30"
+    "@swc/core-win32-ia32-msvc": "npm:1.16.30"
+    "@swc/core-win32-x64-msvc": "npm:1.16.30"
     "@swc/counter": "npm:^0.1.3"
     "@swc/types": "npm:^0.1.28"
   peerDependencies:
@@ -6526,7 +6526,7 @@ __metadata:
   peerDependenciesMeta:
     "@swc/helpers":
       optional: true
-  checksum: 10/f90e98685ffa43be9a49ea17b02482dab6f1455e0cb9aacbacae47b829cc9aaeaeaa70c23d32dd7a6d179e02890b6ad52ec78ce81ef5c14fa2025b6225066ae0
+  checksum: 10/89812068f25ab86904a1f385885f7e4ac2be169c01e12697dfa3f3e708db37a77b4bc142064b2b646b58569a40de73c4a94085a71e6c9afed76bac59a476699b
   languageName: node
   linkType: hard
 
@@ -10620,7 +10620,7 @@ __metadata:
   dependencies:
     "@aws-sdk/client-dynamodb": "npm:^3.1175.0"
     "@goldstack/dynamodb": "npm:0.1.1"
-    "@swc/core": "npm:^1.16.13"
+    "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
     "@types/jest": "npm:^30.0.0"
     "@types/node": "npm:^25.0.3"
@@ -10965,7 +10965,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "esbuild-ignore-with-comments-plugin@workspace:workspaces/utils/packages/esbuild-ignore-with-comments-plugin"
   dependencies:
-    "@swc/core": "npm:^1.16.13"
+    "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
     "@types/jest": "npm:^30.0.0"
     "@types/node": "npm:^25.0.3"
@@ -10982,7 +10982,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "esbuild-ssr-css-modules-plugin@workspace:workspaces/utils/packages/esbuild-ssr-css-modules-plugin"
   dependencies:
-    "@swc/core": "npm:^1.16.13"
+    "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
     "@types/jest": "npm:^30.0.0"
     "@types/node": "npm:^25.0.3"
@@ -11003,7 +11003,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "esbuild-tailwind-ssr-plugin@workspace:workspaces/utils/packages/esbuild-tailwind-ssr-plugin"
   dependencies:
-    "@swc/core": "npm:^1.16.13"
+    "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
     "@types/jest": "npm:^30.0.0"
     "@types/node": "npm:^25.0.3"
@@ -14809,7 +14809,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "lambda-compression@workspace:workspaces/utils/packages/lambda-compression"
   dependencies:
-    "@swc/core": "npm:^1.16.13"
+    "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
     "@types/aws-lambda": "npm:^8.10.159"
     "@types/jest": "npm:^30.0.0"
@@ -15587,7 +15587,7 @@ __metadata:
   dependencies:
     "@aws-sdk/client-s3": "npm:^3.1175.0"
     "@smithy/types": "npm:^4.20.0"
-    "@swc/core": "npm:^1.16.13"
+    "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
     "@types/jest": "npm:^30.0.0"
     "@types/mock-aws-s3": "npm:^2.6.3"
@@ -15850,7 +15850,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "node-css-require@workspace:workspaces/utils/packages/node-css-require"
   dependencies:
-    "@swc/core": "npm:^1.16.13"
+    "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
     "@types/jest": "npm:^30.0.0"
     "@types/node": "npm:^25.0.3"
@@ -18867,7 +18867,7 @@ __metadata:
   resolution: "static-file-mapper-build@workspace:workspaces/utils/packages/static-file-mapper-build"
   dependencies:
     "@goldstack/utils-sh": "npm:0.5.51"
-    "@swc/core": "npm:^1.16.13"
+    "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
     "@types/aws-lambda": "npm:^8.10.159"
     "@types/jest": "npm:^30.0.0"
@@ -18883,7 +18883,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "static-file-mapper@workspace:workspaces/utils/packages/static-file-mapper"
   dependencies:
-    "@swc/core": "npm:^1.16.13"
+    "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
     "@types/aws-lambda": "npm:^8.10.159"
     "@types/jest": "npm:^30.0.0"
