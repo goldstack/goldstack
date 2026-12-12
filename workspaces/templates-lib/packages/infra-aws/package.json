@@ -1,6 +1,6 @@
 {
   "name": "@goldstack/infra-aws",
-  "version": "0.4.82",
+  "version": "0.4.83",
   "description": "Utilities to work with AWS infrastructure via the cli.",
   "keywords": [
     "goldstack",
@@ -42,11 +42,11 @@
     "@aws-sdk/client-sts": "^3.1175.0",
     "@aws-sdk/credential-providers": "^3.1175.0",
     "@aws-sdk/types": "^3.975.1",
-    "@goldstack/infra": "0.4.52",
-    "@goldstack/utils-config": "0.4.52",
+    "@goldstack/infra": "0.4.53",
+    "@goldstack/utils-config": "0.4.53",
     "@goldstack/utils-log": "0.3.43",
-    "@goldstack/utils-package": "0.4.54",
-    "@goldstack/utils-sh": "0.5.50",
+    "@goldstack/utils-package": "0.4.55",
+    "@goldstack/utils-sh": "0.5.51",
     "axios": "^1.20.0",
     "handlebars": "4.7.10"
   },

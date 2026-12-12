@@ -1,6 +1,6 @@
 {
   "name": "@goldstack/utils-sh",
-  "version": "0.5.50",
+  "version": "0.5.51",
   "description": "Utilities for working with files and folders in a bash like manner",
   "keywords": [
     "goldstack",
@@ -37,9 +37,9 @@
   "dependencies": {
     "@goldstack/utils-log": "0.3.43",
     "archiver": "^5.3.1",
-    "cross-spawn": "^7.0.6",
+    "cross-spawn": "^7.1.2",
     "fs-extra": "^11.2.0",
-    "glob": "14.0.2",
+    "glob": "^14.0.8",
     "rimraf": "^6.1.2",
     "which": "^2.0.2",
     "yauzl": "^2.10.0"
