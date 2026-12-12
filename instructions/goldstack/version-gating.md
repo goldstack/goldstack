@@ -27,7 +27,7 @@ Before performing any version bump, determine whether the update is due.
    PKG="<package-name>"
 
    RANGE=""
-   for f in package.json packages/*/package.json; do
+   for f in package.json packages/*/package.json workspaces/*/package.json workspaces/*/packages/*/package.json; do
      [ -f "$f" ] || continue
      v=$(jq -r --arg p "$PKG" '(.dependencies[$p] // .devDependencies[$p]) // empty' "$f" 2>/dev/null)
      [ -n "$v" ] && RANGE="$v" && break
@@ -41,6 +41,12 @@ Before performing any version bump, determine whether the update is due.
      echo "$PKG ($RANGE): $DAYS_AGO days since last version bump"
    fi
    ```
+
+   The globs cover both layouts this task runs in: client repositories declare
+   dependencies under `packages/*`, while the Goldstack monorepo declares them
+   under `workspaces/*/packages/*`. Without the workspace globs the gate reports
+   a dependency that only appears in a workspace manifest as "not declared" and
+   always proceeds.
 
 3. If `DAYS_AGO < 60` → treat this task as a **no-op** (do not commit, do not open a PR).
 4. If `DAYS_AGO >= 60`, or the package is not declared, or the command returns `0` (the range has never changed since it was first committed) → proceed with the update.
