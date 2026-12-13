@@ -32,7 +32,7 @@
   "dependencies": {
     "@fullstory/browser": "^1.4.5",
     "@goldstack/toc-generator": "0.1.2",
-    "@goldstack/utils-track": "0.2.41",
+    "@goldstack/utils-track": "0.2.42",
     "cheerio": "1.0.0-rc.10",
     "next": "^16.4.6",
     "react": "^19.2.8",
@@ -44,8 +44,8 @@
   },
   "devDependencies": {
     "@goldstack/markdown-docs": "0.1.2",
-    "@goldstack/template-nextjs": "0.5.132",
-    "@goldstack/utils-sh": "0.5.51",
+    "@goldstack/template-nextjs": "0.5.133",
+    "@goldstack/utils-sh": "0.5.52",
     "@swc/core": "^1.16.30",
     "@swc/jest": "^0.2.39",
     "@testing-library/dom": "^10.4.2",

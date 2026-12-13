@@ -1,6 +1,6 @@
 {
   "name": "@goldstack/utils-package-create",
-  "version": "0.4.54",
+  "version": "0.4.55",
   "description": "Utilities for creating new Goldstack packages.",
   "keywords": [
     "goldstack",
@@ -33,9 +33,9 @@
     "patch-when-changed": "git diff --quiet HEAD^...HEAD -- . && git diff --quiet -- . && git diff --quiet --staged -- .  || yarn version patch"
   },
   "dependencies": {
-    "@goldstack/utils-log": "0.3.43",
-    "@goldstack/utils-sh": "0.5.51",
-    "@goldstack/utils-template": "0.4.54"
+    "@goldstack/utils-log": "0.3.44",
+    "@goldstack/utils-sh": "0.5.52",
+    "@goldstack/utils-template": "0.4.55"
   },
   "devDependencies": {
     "@swc/core": "^1.16.30",

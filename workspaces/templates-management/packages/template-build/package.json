@@ -23,9 +23,9 @@
     "@goldstack/prepare-template": "0.1.2",
     "@goldstack/prepare-yarn-pnp-monorepo": "0.1.3",
     "@goldstack/template-repository": "0.1.2",
-    "@goldstack/utils-log": "0.3.43",
-    "@goldstack/utils-sh": "0.5.51",
-    "@goldstack/utils-template": "0.4.54"
+    "@goldstack/utils-log": "0.3.44",
+    "@goldstack/utils-sh": "0.5.52",
+    "@goldstack/utils-template": "0.4.55"
   },
   "devDependencies": {
     "@swc/core": "^1.16.30",
