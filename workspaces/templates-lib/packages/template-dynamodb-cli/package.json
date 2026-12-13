@@ -1,6 +1,6 @@
 {
   "name": "@goldstack/template-dynamodb-cli",
-  "version": "0.6.114",
+  "version": "0.6.115",
   "description": "Utilities for building modules for DynamoDB access.",
   "keywords": [
     "goldstack",
@@ -42,20 +42,20 @@
   },
   "dependencies": {
     "@aws-sdk/client-dynamodb": "^3.1175.0",
-    "@goldstack/template-dynamodb": "0.4.40",
-    "@goldstack/utils-cli": "0.3.40",
-    "@goldstack/utils-log": "0.3.43",
-    "@goldstack/utils-package": "0.4.55",
-    "@goldstack/utils-package-config": "0.4.55",
-    "@goldstack/utils-sh": "0.5.51",
-    "@goldstack/utils-terraform": "0.4.105",
-    "@goldstack/utils-terraform-aws": "0.4.110",
+    "@goldstack/template-dynamodb": "0.4.41",
+    "@goldstack/utils-cli": "0.3.41",
+    "@goldstack/utils-log": "0.3.44",
+    "@goldstack/utils-package": "0.4.56",
+    "@goldstack/utils-package-config": "0.4.56",
+    "@goldstack/utils-sh": "0.5.52",
+    "@goldstack/utils-terraform": "0.4.106",
+    "@goldstack/utils-terraform-aws": "0.4.111",
     "source-map-support": "^0.5.21",
     "umzug": "^3.8.2",
     "yargs": "^17"
   },
   "devDependencies": {
-    "@goldstack/utils-package-config-generate": "0.3.35",
+    "@goldstack/utils-package-config-generate": "0.3.36",
     "@swc/core": "^1.16.30",
     "@swc/jest": "^0.2.39",
     "@types/jest": "^30.0.0",

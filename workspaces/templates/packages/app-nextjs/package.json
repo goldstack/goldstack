@@ -35,8 +35,8 @@
     "swr": "^0.4.0"
   },
   "devDependencies": {
-    "@goldstack/template-nextjs": "0.5.132",
-    "@goldstack/utils-sh": "0.5.51",
+    "@goldstack/template-nextjs": "0.5.133",
+    "@goldstack/utils-sh": "0.5.52",
     "@swc/core": "^1.16.30",
     "@swc/jest": "^0.2.39",
     "@testing-library/dom": "^10.4.2",

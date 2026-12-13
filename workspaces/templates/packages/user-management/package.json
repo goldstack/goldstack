@@ -24,14 +24,14 @@
     "test": "GOLDSTACK_DEPLOYMENT=local jest --passWithNoTests --config=./jest.config.js --runInBand"
   },
   "dependencies": {
-    "@goldstack/template-user-management": "0.2.25",
+    "@goldstack/template-user-management": "0.2.26",
     "source-map-support": "^0.5.21",
     "uuid": "11"
   },
   "devDependencies": {
     "@aws-sdk/client-cognito-identity-provider": "^3.1175.0",
-    "@goldstack/template-user-management-cli": "0.1.131",
-    "@goldstack/utils-log": "0.3.43",
+    "@goldstack/template-user-management-cli": "0.1.132",
+    "@goldstack/utils-log": "0.3.44",
     "@swc/core": "^1.16.30",
     "@swc/jest": "^0.2.39",
     "@types/aws-lambda": "^8.10.159",
