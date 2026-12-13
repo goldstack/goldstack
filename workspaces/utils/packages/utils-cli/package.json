@@ -1,6 +1,6 @@
 {
   "name": "@goldstack/utils-cli",
-  "version": "0.3.40",
+  "version": "0.3.41",
   "description": "Utilities for building command line interfaces.",
   "keywords": [
     "goldstack",

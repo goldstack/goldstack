@@ -20,11 +20,11 @@
     "test-watch": "jest --config=./jest.config.js --watch"
   },
   "dependencies": {
-    "@goldstack/utils-config": "0.4.53",
-    "@goldstack/utils-package": "0.4.55",
-    "@goldstack/utils-project": "0.4.54",
-    "@goldstack/utils-sh": "0.5.51",
-    "@goldstack/utils-template": "0.4.54"
+    "@goldstack/utils-config": "0.4.54",
+    "@goldstack/utils-package": "0.4.56",
+    "@goldstack/utils-project": "0.4.55",
+    "@goldstack/utils-sh": "0.5.52",
+    "@goldstack/utils-template": "0.4.55"
   },
   "devDependencies": {
     "@swc/core": "^1.16.30",

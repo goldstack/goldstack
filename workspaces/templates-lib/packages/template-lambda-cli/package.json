@@ -1,6 +1,6 @@
 {
   "name": "@goldstack/template-lambda-cli",
-  "version": "0.1.96",
+  "version": "0.1.97",
   "description": "Utilities for templates that deploy an AWS Lambda function",
   "keywords": [
     "goldstack",
@@ -41,22 +41,22 @@
     "patch-when-changed": "git diff --quiet HEAD^...HEAD -- . && git diff --quiet -- . && git diff --quiet --staged -- .  || yarn version patch"
   },
   "dependencies": {
-    "@goldstack/infra": "0.4.53",
-    "@goldstack/infra-aws": "0.4.83",
-    "@goldstack/utils-aws-lambda": "0.3.98",
-    "@goldstack/utils-cli": "0.3.40",
-    "@goldstack/utils-config": "0.4.53",
-    "@goldstack/utils-log": "0.3.43",
-    "@goldstack/utils-package": "0.4.55",
-    "@goldstack/utils-package-config": "0.4.55",
-    "@goldstack/utils-template": "0.4.54",
-    "@goldstack/utils-terraform": "0.4.105",
-    "@goldstack/utils-terraform-aws": "0.4.110",
+    "@goldstack/infra": "0.4.54",
+    "@goldstack/infra-aws": "0.4.84",
+    "@goldstack/utils-aws-lambda": "0.3.99",
+    "@goldstack/utils-cli": "0.3.41",
+    "@goldstack/utils-config": "0.4.54",
+    "@goldstack/utils-log": "0.3.44",
+    "@goldstack/utils-package": "0.4.56",
+    "@goldstack/utils-package-config": "0.4.56",
+    "@goldstack/utils-template": "0.4.55",
+    "@goldstack/utils-terraform": "0.4.106",
+    "@goldstack/utils-terraform-aws": "0.4.111",
     "source-map-support": "^0.5.21",
     "yargs": "^17"
   },
   "devDependencies": {
-    "@goldstack/utils-package-config-generate": "0.3.35",
+    "@goldstack/utils-package-config-generate": "0.3.36",
     "@swc/core": "^1.16.30",
     "@swc/jest": "^0.2.39",
     "@types/jest": "^30.0.0",

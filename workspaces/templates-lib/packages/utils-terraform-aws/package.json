@@ -1,6 +1,6 @@
 {
   "name": "@goldstack/utils-terraform-aws",
-  "version": "0.4.110",
+  "version": "0.4.111",
   "description": "Easily deploy Terraform IaC with npm package scripts",
   "keywords": [
     "goldstack",
@@ -38,13 +38,13 @@
     "@aws-sdk/client-dynamodb": "^3.1175.0",
     "@aws-sdk/client-s3": "^3.1175.0",
     "@aws-sdk/types": "^3.975.1",
-    "@goldstack/infra-aws": "0.4.83",
-    "@goldstack/utils-cli": "0.3.40",
-    "@goldstack/utils-config": "0.4.53",
-    "@goldstack/utils-log": "0.3.43",
-    "@goldstack/utils-package": "0.4.55",
-    "@goldstack/utils-sh": "0.5.51",
-    "@goldstack/utils-terraform": "0.4.105"
+    "@goldstack/infra-aws": "0.4.84",
+    "@goldstack/utils-cli": "0.3.41",
+    "@goldstack/utils-config": "0.4.54",
+    "@goldstack/utils-log": "0.3.44",
+    "@goldstack/utils-package": "0.4.56",
+    "@goldstack/utils-sh": "0.5.52",
+    "@goldstack/utils-terraform": "0.4.106"
   },
   "devDependencies": {
     "@swc/core": "^1.16.30",
