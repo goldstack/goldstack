@@ -22,17 +22,17 @@
   },
   "dependencies": {
     "@goldstack/project-repository-bucket": "0.1.1",
-    "@goldstack/utils-package": "0.4.54",
-    "@goldstack/utils-project": "0.4.53",
-    "@goldstack/utils-sh": "0.5.50",
-    "@goldstack/utils-template": "0.4.53",
+    "@goldstack/utils-package": "0.4.56",
+    "@goldstack/utils-project": "0.4.55",
+    "@goldstack/utils-sh": "0.5.52",
+    "@goldstack/utils-template": "0.4.55",
     "archiver": "^5.3.1",
     "fs-extra": "^11.2.0",
     "semver": "^7.6.3",
     "uuid": "11"
   },
   "devDependencies": {
-    "@swc/core": "^1.16.13",
+    "@swc/core": "^1.16.30",
     "@swc/jest": "^0.2.39",
     "@types/archiver": "^6.0.3",
     "@types/jest": "^30.0.0",

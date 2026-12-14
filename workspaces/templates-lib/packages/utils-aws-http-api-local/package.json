@@ -1,6 +1,6 @@
 {
   "name": "@goldstack/utils-aws-http-api-local",
-  "version": "0.3.107",
+  "version": "0.3.109",
   "description": "Starts a local AWS HTTP API for testing",
   "keywords": [
     "goldstack",
@@ -44,14 +44,14 @@
     "patch-when-changed": "git diff --quiet HEAD^...HEAD -- . && git diff --quiet -- . && git diff --quiet --staged -- .  || yarn version patch"
   },
   "dependencies": {
-    "@goldstack/utils-aws-lambda": "0.3.97",
+    "@goldstack/utils-aws-lambda": "0.3.99",
     "@types/aws-lambda": "^8.10.159",
     "cookie": "^1.0.2",
     "cors": "^2.8.5",
     "express": "^4.22.3"
   },
   "devDependencies": {
-    "@swc/core": "^1.16.13",
+    "@swc/core": "^1.16.30",
     "@swc/jest": "^0.2.39",
     "@types/cookie": "^1.0.0",
     "@types/express": "^5.0.0",

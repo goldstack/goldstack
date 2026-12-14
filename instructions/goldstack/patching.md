@@ -29,7 +29,7 @@ For a major-version bump, pass the intended major explicitly, e.g. `yarn up <pac
 
 ### 3. Run the Verification Gate
 
-Run all four before committing. Every task file that says "run the standard checks" means this block.
+Run all of these before committing. Every task file that says "run the standard checks" means this block.
 
 ```
 yarn ensure-no-package-mismatches \

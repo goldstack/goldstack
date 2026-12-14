@@ -1,6 +1,6 @@
 {
   "name": "@goldstack/utils-template",
-  "version": "0.4.53",
+  "version": "0.4.55",
   "description": "Utilities to work with Goldstack templates",
   "keywords": [
     "goldstack",
@@ -34,12 +34,12 @@
     "patch-when-changed": "git diff --quiet HEAD^...HEAD -- . && git diff --quiet -- . && git diff --quiet --staged -- .  || yarn version patch"
   },
   "dependencies": {
-    "@goldstack/utils-config": "0.4.52",
-    "@goldstack/utils-sh": "0.5.50"
+    "@goldstack/utils-config": "0.4.54",
+    "@goldstack/utils-sh": "0.5.52"
   },
   "devDependencies": {
-    "@goldstack/utils-json-to-ts": "0.4.50",
-    "@swc/core": "^1.16.13",
+    "@goldstack/utils-json-to-ts": "0.4.52",
+    "@swc/core": "^1.16.30",
     "@swc/jest": "^0.2.39",
     "@types/jest": "^30.0.0",
     "@types/node": "^25.0.3",

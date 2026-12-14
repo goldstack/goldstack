@@ -1,6 +1,6 @@
 {
   "name": "@goldstack/nodemonx",
-  "version": "0.4.52",
+  "version": "0.4.54",
   "description": "Enhanced utility for watching for changes in directories",
   "keywords": [
     "goldstack",
@@ -38,13 +38,13 @@
     "patch-when-changed": "git diff --quiet HEAD^...HEAD -- . && git diff --quiet -- . && git diff --quiet --staged -- .  || yarn version patch"
   },
   "dependencies": {
-    "@goldstack/utils-log": "0.3.43",
-    "@goldstack/utils-sh": "0.5.50",
-    "minimatch": "^11.0.3",
+    "@goldstack/utils-log": "0.3.44",
+    "@goldstack/utils-sh": "0.5.52",
+    "minimatch": "^11.0.10",
     "node-watch": "^0.6.4"
   },
   "devDependencies": {
-    "@swc/core": "^1.16.13",
+    "@swc/core": "^1.16.30",
     "@swc/jest": "^0.2.39",
     "@types/jest": "^30.0.0",
     "@types/minimatch": "^5.1.2",

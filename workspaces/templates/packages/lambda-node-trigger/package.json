@@ -23,14 +23,14 @@
   },
   "dependencies": {
     "@aws-sdk/client-sqs": "^3.1175.0",
-    "@goldstack/template-lambda-trigger-cli": "0.1.100",
-    "@goldstack/template-sqs": "0.1.87",
-    "@goldstack/utils-log": "0.3.43",
-    "@goldstack/utils-sh": "0.5.50",
+    "@goldstack/template-lambda-trigger-cli": "0.1.102",
+    "@goldstack/template-sqs": "0.1.89",
+    "@goldstack/utils-log": "0.3.44",
+    "@goldstack/utils-sh": "0.5.52",
     "source-map-support": "^0.5.21"
   },
   "devDependencies": {
-    "@swc/core": "^1.16.13",
+    "@swc/core": "^1.16.30",
     "@swc/jest": "^0.2.39",
     "@types/aws-lambda": "^8.10.159",
     "@types/jest": "^30.0.0",

@@ -1,6 +1,6 @@
 {
   "name": "mock-aws-s3-v3",
-  "version": "6.1.23",
+  "version": "6.1.24",
   "description": "Local file-based mock for AWS S3 for unit and local testing for AWS JavaScript SDK v3+.",
   "keywords": [
     "node",
@@ -41,7 +41,7 @@
     "mock-aws-s3": "^4.0.2"
   },
   "devDependencies": {
-    "@swc/core": "^1.16.13",
+    "@swc/core": "^1.16.30",
     "@swc/jest": "^0.2.39",
     "@types/jest": "^30.0.0",
     "@types/mock-aws-s3": "^2.6.3",

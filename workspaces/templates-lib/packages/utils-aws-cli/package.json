@@ -1,6 +1,6 @@
 {
   "name": "@goldstack/utils-aws-cli",
-  "version": "0.4.84",
+  "version": "0.4.86",
   "description": "Wrapper to help with running commands with the AWS cli",
   "keywords": [
     "goldstack",
@@ -40,13 +40,13 @@
   },
   "dependencies": {
     "@aws-sdk/types": "^3.975.1",
-    "@goldstack/infra-aws": "0.4.82",
-    "@goldstack/utils-docker": "0.4.52",
-    "@goldstack/utils-log": "0.3.43",
-    "@goldstack/utils-sh": "0.5.50"
+    "@goldstack/infra-aws": "0.4.84",
+    "@goldstack/utils-docker": "0.4.54",
+    "@goldstack/utils-log": "0.3.44",
+    "@goldstack/utils-sh": "0.5.52"
   },
   "devDependencies": {
-    "@swc/core": "^1.16.13",
+    "@swc/core": "^1.16.30",
     "@swc/jest": "^0.2.39",
     "@types/jest": "^30.0.0",
     "@types/node": "^25.0.3",

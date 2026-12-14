@@ -21,12 +21,12 @@
     "test-watch": "jest --config=./jest.config.js --watch"
   },
   "dependencies": {
-    "@goldstack/infra-aws": "0.4.82",
-    "@goldstack/utils-config": "0.4.52",
-    "@goldstack/utils-log": "0.3.43",
-    "@goldstack/utils-project": "0.4.53",
-    "@goldstack/utils-sh": "0.5.50",
-    "@goldstack/utils-yarn": "0.4.54"
+    "@goldstack/infra-aws": "0.4.84",
+    "@goldstack/utils-config": "0.4.54",
+    "@goldstack/utils-log": "0.3.44",
+    "@goldstack/utils-project": "0.4.55",
+    "@goldstack/utils-sh": "0.5.52",
+    "@goldstack/utils-yarn": "0.4.56"
   },
   "devDependencies": {
     "@goldstack/project-build": "0.1.2",
@@ -34,7 +34,7 @@
     "@goldstack/template-build": "0.1.2",
     "@goldstack/template-repository": "0.1.2",
     "@goldstack/utils-template-test": "0.1.2",
-    "@swc/core": "^1.16.13",
+    "@swc/core": "^1.16.30",
     "@swc/jest": "^0.2.39",
     "@types/jest": "^30.0.0",
     "@types/node": "^25.0.3",
