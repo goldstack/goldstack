@@ -14,6 +14,21 @@
 [[pre-start]]
 env = "for f in {{ primary_worktree_path }}/.env*; do [ -f \"$f\" ] && cp -n \"$f\" \"{{ worktree_path }}/\"; done; true"
 
+# Copy opencode's local plugin deps from the primary checkout. Without these,
+# opencode runs an in-process npm install in each worktree and bootstrap can
+# hang waiting for it.
+[[pre-start]]
+opencode-deps = '''
+mkdir -p "{{ worktree_path }}/.opencode"
+if [ -f "{{ primary_worktree_path }}/.opencode/package.json" ] && [ ! -e "{{ worktree_path }}/.opencode/package.json" ]; then
+  cp "{{ primary_worktree_path }}/.opencode/package.json" "{{ worktree_path }}/.opencode/package.json"
+fi
+if [ -d "{{ primary_worktree_path }}/.opencode/node_modules" ] && [ ! -d "{{ worktree_path }}/.opencode/node_modules" ]; then
+  cp -a "{{ primary_worktree_path }}/.opencode/node_modules" "{{ worktree_path }}/.opencode/"
+fi
+true
+'''
+
 # Configure the commit identity, so commits in new worktrees are not rejected.
 [[pre-start]]
 env = "git config user.email \"1448524+mxro@users.noreply.github.com\" && git config user.name \"Max Rohde\""
