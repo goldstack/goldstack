@@ -3,6 +3,7 @@
   "version": "0.1.2",
   "scripts": {
     "build": "GOARCH=amd64 GOOS=linux GIN_MODE=release go build -ldflags=\"-s -w\" -tags lambda.norpc -o distLambda/bootstrap",
+    "clean": "rimraf dist/ distLambda/",
     "clean-terraform": "rimraf ./infra/aws/.terraform",
     "compile": "yarn build",
     "deploy": "yarn build && yarn template-ts deploy \"$@\"",

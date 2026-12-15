@@ -10626,6 +10626,7 @@ __metadata:
     "@types/node": "npm:^25.0.3"
     "@types/yargs": "npm:^17.0.33"
     jest: "npm:^30.5.2"
+    rimraf: "npm:^6.1.2"
     ts-node: "npm:^10.9.2"
     typescript: "npm:^6.0.3"
   languageName: unknown
