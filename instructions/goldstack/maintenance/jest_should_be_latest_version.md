@@ -26,7 +26,7 @@ Before proceeding, check the version gating (see `instructions/goldstack/version
 
 5. Remove the deprecated type packages. `@testing-library/jest-dom` and `@testing-library/react` now ship their own TypeScript types, so the DefinitelyTyped stub packages may no longer be needed. Check first, and only remove what is actually declared:
    ```bash
-   git grep -n '"@types/testing-library' -- 'packages/*/package.json' package.json
+   git grep -n '"@types/testing-library' -- 'packages/*/package.json' 'workspaces/*/package.json' 'workspaces/*/packages/*/package.json' package.json
    ```
 
    For each package found:

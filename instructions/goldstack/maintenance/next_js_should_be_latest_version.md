@@ -14,7 +14,12 @@ Before proceeding, check the version gating (see `instructions/goldstack/version
 
    Only update `@types/react-dom` if it is actually declared as a dependency. Check first:
    ```bash
-   git grep -n '"@types/react-dom"' -- 'packages/*/package.json' package.json
+   git grep -n '"@types/react-dom"' -- 'packages/*/package.json' 'workspaces/*/package.json' 'workspaces/*/packages/*/package.json' package.json
+   ```
+
+   If it is declared, update it:
+   ```bash
+   yarn up @types/react-dom
    ```
 
    A React minor bump is the single most likely change in this task set to break compilation, since it can change types across the whole component tree. If `yarn compile` fails, revert the React and `@types/react` changes, keep the Next.js patch bump in its own commit, and report it. Do not attempt to fix application code as part of this task.
