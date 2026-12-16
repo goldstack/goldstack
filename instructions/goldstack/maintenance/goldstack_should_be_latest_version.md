@@ -214,7 +214,7 @@ Run:
 
    Symptoms of two copies of the SDK in the tree:
 
-   - `DynamoDBDocument.from(await connect(...))` where `connect` builds a client from one copy while `lib-dynamodb` is typed against another, as in `packages/automation-db/src/table.ts`. It may not fail visibly, but it is the same hazard as a type error.
+   - `DynamoDBDocument.from(await connect(...))` where `connect` builds a client from one copy while `lib-dynamodb` is typed against another. It may not fail visibly, but it is the same hazard as a type error.
    - `TS2322`/`TS2345` errors naming two different `@aws-sdk/client-*` versions in the type paths.
    - Command matching failing inside `@goldstack/template-sqs`, which matches mocked commands with `instanceof`. Two copies of `@aws-sdk/client-sqs` make `instanceof` false even when the command name is identical.
 

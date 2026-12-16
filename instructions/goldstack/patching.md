@@ -32,9 +32,7 @@ For a major-version bump, pass the intended major explicitly, e.g. `yarn up <pac
 Run all of these before committing. Every task file that says "run the standard checks" means this block.
 
 ```
-yarn ensure-no-package-mismatches \
-  && yarn clean && yarn format && yarn lint && yarn compile \
-  && ! grep '^  resolution: ' yarn.lock | sed 's/^  resolution: "//; s/"$//' | sed 's/@npm:.*//' | sort | uniq -c | awk '$1>1 && $2 == "<package>"{found=1} END{exit !found}'
+yarn ensure-no-package-mismatches && yarn clean && yarn format && yarn lint && yarn compile
 ```
 
 #### Duplicate resolutions
