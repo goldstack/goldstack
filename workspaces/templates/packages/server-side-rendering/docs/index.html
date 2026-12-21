@@ -153,6 +153,32 @@
 <span class="token keyword">export</span> <span class="token keyword">default</span> <span class="token maybe-class-name">Index</span><span class="token punctuation">;</span>
 </code></pre>
 <p>Note the file should have the <code class="inline">.tsx</code> extension.</p>
+<h4 class="heading"><span id="caching-1"></span><a href="#caching-1"><span id="caching"></span><a href="#caching" class="relative">Caching</a><span class="permalink"><svg viewBox="0 0 16 16" width="16" height="16">
+  <g stroke-width="1" fill="#000000" stroke="#000000">
+    <path fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" d="M8.995,7.005 L8.995,7.005c1.374,1.374,1.374,3.601,0,4.975l-1.99,1.99c-1.374,1.374-3.601,1.374-4.975,0l0,0c-1.374-1.374-1.374-3.601,0-4.975 l1.748-1.698"></path>
+    <path fill="none" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" d="M7.005,8.995 L7.005,8.995c-1.374-1.374-1.374-3.601,0-4.975l1.99-1.99c1.374-1.374,3.601-1.374,4.975,0l0,0c1.374,1.374,1.374,3.601,0,4.975 l-1.748,1.698"></path>
+  </g>
+</svg></span></a><span class="permalink"><svg viewBox="0 0 16 16" width="16" height="16">
+  <g stroke-width="1" fill="#000000" stroke="#000000">
+    <path fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" d="M8.995,7.005 L8.995,7.005c1.374,1.374,1.374,3.601,0,4.975l-1.99,1.99c-1.374,1.374-3.601,1.374-4.975,0l0,0c-1.374-1.374-1.374-3.601,0-4.975 l1.748-1.698"></path>
+    <path fill="none" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" d="M7.005,8.995 L7.005,8.995c-1.374-1.374-1.374-3.601,0-4.975l1.99-1.99c1.374-1.374,3.601-1.374,4.975,0l0,0c1.374,1.374,1.374,3.601,0,4.975 l-1.748,1.698"></path>
+  </g>
+</svg></span></h4>
+<p>Server-rendered responses from <code class="inline">renderPage</code> default to <code class="inline">Cache-Control: private, no-store</code>. Nothing is stored by browsers or shared caches, which is safest for personalized pages. Private responses do not include a <code class="inline">Vary</code> header because they must not be stored.</p>
+<p>Routes that are safe to cache opt in by passing a <code class="inline">cache</code> configuration to <code class="inline">renderPage</code>:</p>
+<pre class="language-typescript language-typescript"><code class="language-typescript"><span class="token keyword">return</span> <span class="token function">renderPage</span><span class="token punctuation">(</span><span class="token punctuation">{</span>
+  component<span class="token punctuation">:</span> <span class="token maybe-class-name">Index</span><span class="token punctuation">,</span>
+  properties<span class="token punctuation">:</span> <span class="token punctuation">{</span>
+    message<span class="token punctuation">:</span> <span class="token string">'Hi there'</span><span class="token punctuation">,</span>
+  <span class="token punctuation">}</span><span class="token punctuation">,</span>
+  entryPoint<span class="token punctuation">:</span> __filename<span class="token punctuation">,</span>
+  event<span class="token punctuation">,</span>
+  cache<span class="token punctuation">:</span> <span class="token punctuation">{</span> cacheType<span class="token punctuation">:</span> <span class="token string">'public'</span><span class="token punctuation">,</span> maxAge<span class="token punctuation">:</span> <span class="token number">3600</span> <span class="token punctuation">}</span><span class="token punctuation">,</span>
+<span class="token punctuation">}</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+</code></pre>
+<p>This produces <code class="inline">Cache-Control: public, max-age=3600, stale-while-revalidate=60</code> and <code class="inline">Vary: Accept-Encoding</code>. Set <code class="inline">staleWhileRevalidate: 0</code> to omit the <code class="inline">stale-while-revalidate</code> directive (the default is 60 seconds).</p>
+<p>The cache configuration is only applied when the response does not already have a <code class="inline">Cache-Control</code> header. Hand-written endpoints that do not call <code class="inline">renderPage</code>, such as <code class="inline">src/routes/robots.txt.ts</code>, set their own headers; they can use <code class="inline">addCacheHeaders(response, { cacheType: 'public', maxAge: 86400 })</code> from <code class="inline">src/utils/cacheHeaders.ts</code>, which always sets (and overwrites) the <code class="inline">Cache-Control</code> header. Endpoints that call the <code class="inline">renderPage</code> function from <code class="inline">@goldstack/template-ssr</code> or <code class="inline">@goldstack/template-ssr-server</code> directly instead of <code class="inline">src/render.ts</code> receive no default cache headers.</p>
+<p>Note that <code class="inline">public</code> does not mean the response is cached at the CloudFront edge. CloudFront only honors these headers when the distribution's cache policy is configured to respect the origin's <code class="inline">Cache-Control</code> headers. With the current SSR distribution (<code class="inline">CachingOptimized</code>, minimum TTL 1s), CloudFront overrides <code class="inline">private, no-store</code> and caches responses at the edge; the private default only provides a real privacy guarantee once the SSR distribution stops edge-caching dynamic responses.</p>
 <h4 class="heading"><span id="defining-api-endpoints-1"></span><a href="#defining-api-endpoints-1"><span id="defining-api-endpoints"></span><a href="#defining-api-endpoints" class="relative">Defining API Endpoints</a><span class="permalink"><svg viewBox="0 0 16 16" width="16" height="16">
   <g stroke-width="1" fill="#000000" stroke="#000000">
     <path fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" d="M8.995,7.005 L8.995,7.005c1.374,1.374,1.374,3.601,0,4.975l-1.99,1.99c-1.374,1.374-3.601,1.374-4.975,0l0,0c-1.374-1.374-1.374-3.601,0-4.975 l1.748-1.698"></path>
