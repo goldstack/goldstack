@@ -38,7 +38,7 @@
     "@goldstack/infra-aws": "0.4.84",
     "@goldstack/project-config": "0.1.2",
     "@goldstack/project-repository": "0.1.2",
-    "@goldstack/template-metadata": "0.1.19",
+    "@goldstack/template-metadata": "0.1.20",
     "@goldstack/utils-package": "0.4.56",
     "@goldstack/utils-project": "0.4.55",
     "@goldstack/utils-track": "0.2.42",

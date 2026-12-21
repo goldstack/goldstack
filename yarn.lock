@@ -2258,7 +2258,7 @@ __metadata:
     "@goldstack/infra-aws": "npm:0.4.84"
     "@goldstack/project-config": "npm:0.1.2"
     "@goldstack/project-repository": "npm:0.1.2"
-    "@goldstack/template-metadata": "npm:0.1.19"
+    "@goldstack/template-metadata": "npm:0.1.20"
     "@goldstack/template-nextjs": "npm:0.5.133"
     "@goldstack/utils-docs-cli": "npm:0.3.28"
     "@goldstack/utils-package": "npm:0.4.56"
@@ -2784,7 +2784,7 @@ __metadata:
   resolution: "@goldstack/server-side-rendering@workspace:workspaces/templates/packages/server-side-rendering"
   dependencies:
     "@goldstack/template-ssr": "npm:0.3.135"
-    "@goldstack/template-ssr-cli": "npm:0.3.143"
+    "@goldstack/template-ssr-cli": "npm:0.3.144"
     "@goldstack/utils-aws-http-api-local": "npm:0.3.109"
     "@goldstack/utils-esbuild": "npm:0.5.34"
     "@jest-mock/express": "npm:^1.4.5"
@@ -3496,7 +3496,7 @@ __metadata:
     "@goldstack/project-install": "npm:0.1.2"
     "@goldstack/template-build-set": "npm:0.1.2"
     "@goldstack/template-docker-image-aws": "npm:0.5.115"
-    "@goldstack/template-metadata": "npm:0.1.19"
+    "@goldstack/template-metadata": "npm:0.1.20"
     "@goldstack/template-repository": "npm:0.1.2"
     "@goldstack/template-repository-bucket": "npm:0.1.2"
     "@goldstack/template-s3": "npm:0.5.102"
@@ -3526,7 +3526,7 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@goldstack/template-metadata@npm:0.1.19, @goldstack/template-metadata@workspace:workspaces/templates/packages/template-metadata":
+"@goldstack/template-metadata@npm:0.1.20, @goldstack/template-metadata@workspace:workspaces/templates/packages/template-metadata":
   version: 0.0.0-use.local
   resolution: "@goldstack/template-metadata@workspace:workspaces/templates/packages/template-metadata"
   dependencies:
@@ -3727,7 +3727,7 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@goldstack/template-ssr-cli@npm:0.3.143, @goldstack/template-ssr-cli@workspace:workspaces/templates-lib/packages/template-ssr-cli":
+"@goldstack/template-ssr-cli@npm:0.3.144, @goldstack/template-ssr-cli@workspace:workspaces/templates-lib/packages/template-ssr-cli":
   version: 0.0.0-use.local
   resolution: "@goldstack/template-ssr-cli@workspace:workspaces/templates-lib/packages/template-ssr-cli"
   dependencies:
@@ -3909,7 +3909,7 @@ __metadata:
     "@goldstack/module-template-utils": "npm:0.1.10"
     "@goldstack/project-build": "npm:0.1.2"
     "@goldstack/template-build-set": "npm:0.1.2"
-    "@goldstack/template-metadata": "npm:0.1.19"
+    "@goldstack/template-metadata": "npm:0.1.20"
     "@goldstack/template-repository": "npm:0.1.2"
     "@goldstack/utils-config": "npm:0.4.54"
     "@goldstack/utils-project": "npm:0.4.55"
