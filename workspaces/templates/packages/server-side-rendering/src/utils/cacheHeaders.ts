@@ -5,7 +5,7 @@
 
 import type { APIGatewayProxyStructuredResultV2 } from 'aws-lambda';
 
-export type CacheType = 'public' | 'private' | 'nocache';
+export type CacheType = 'public' | 'private';
 
 /**
  * Cache configuration interface
@@ -20,7 +20,11 @@ export interface CacheConfig {
 }
 
 /**
- * Generates cache control headers based on cache type and configuration
+ * Generates cache control headers based on cache type and configuration.
+ *
+ * Public responses are cacheable by browsers and shared caches and include
+ * `Vary: Accept-Encoding`. Private responses are never stored, so no `Vary`
+ * header is included.
  * @param cacheType - Type of caching strategy
  * @param maxAge - Maximum age in seconds for public content
  * @param staleWhileRevalidate - Time in seconds for stale content serving
@@ -31,109 +35,80 @@ export const getCacheHeaders = (
   maxAge: number = 3600,
   staleWhileRevalidate: number = 60,
 ): Record<string, string> => {
-  switch (cacheType) {
-    case 'public':
-      return {
-        'Cache-Control': `public, max-age=${maxAge}${staleWhileRevalidate ? `, stale-while-revalidate=${staleWhileRevalidate}` : ''}`,
-        Vary: 'Accept-Encoding',
-      };
-
-    case 'private':
-      return {
-        'Cache-Control': 'private, max-age=0, must-revalidate',
-        Vary: 'Accept-Encoding, Cookie, Authorization',
-      };
-
-    case 'nocache':
-    default:
-      return {
-        'Cache-Control': 'no-cache, no-store, must-revalidate',
-        Pragma: 'no-cache',
-        Expires: '0',
-        Vary: '*',
-      };
-  }
-};
-
-/**
- * Route-specific cache configurations
- * Define cache behavior for different route patterns
- */
-export const routeConfigs: Record<string, CacheConfig> = {
-  '/': { cacheType: 'public', maxAge: 3600 },
-  '/about': { cacheType: 'public', maxAge: 3600 },
-  '/contact': { cacheType: 'public', maxAge: 3600 },
-  '/blog': { cacheType: 'public', maxAge: 1800, staleWhileRevalidate: 300 },
-  '/blog/': { cacheType: 'public', maxAge: 1800, staleWhileRevalidate: 300 },
-  '/dashboard': { cacheType: 'private' },
-  '/profile': { cacheType: 'private' },
-  '/admin': { cacheType: 'nocache' },
-  '/api': { cacheType: 'nocache' },
-  '/auth': { cacheType: 'nocache' },
-  '/login': { cacheType: 'nocache' },
-  '/logout': { cacheType: 'nocache' },
-};
-
-/**
- * Gets cache headers for a specific path
- * @param path - Request path
- * @returns Cache headers object
- */
-export const getRouteCacheHeaders = (path: string): Record<string, string> => {
-  const config = getRouteConfig(path);
-  return getCacheHeaders(config.cacheType, config.maxAge, config.staleWhileRevalidate);
-};
-
-/**
- * Gets cache configuration for a specific path
- * @param path - Request path
- * @returns Cache configuration
- */
-export const getRouteConfig = (path: string): CacheConfig => {
-  // Check for exact match first
-  if (routeConfigs[path]) {
-    return routeConfigs[path];
+  if (cacheType === 'private') {
+    return {
+      'Cache-Control': 'private, no-store',
+    };
   }
 
-  // Check for prefix matches
-  const prefixMatch = Object.entries(routeConfigs).find(
-    ([pattern]) => path.startsWith(pattern) && !path.includes('.'),
-  );
-
-  if (prefixMatch) {
-    return prefixMatch[1];
-  }
-
-  // Default to no cache for unspecified routes
-  return { cacheType: 'nocache' };
+  return {
+    'Cache-Control': `public, max-age=${maxAge}${staleWhileRevalidate ? `, stale-while-revalidate=${staleWhileRevalidate}` : ''}`,
+    Vary: 'Accept-Encoding',
+  };
 };
 
 /**
- * Determines if a route requires authentication
- * @param path - Request path
- * @returns True if authentication is required
- */
-export const requiresAuthentication = (path: string): boolean => {
-  const config = getRouteConfig(path);
-  return config.cacheType === 'private' || config.cacheType === 'nocache';
-};
-
-/**
- * Utility to add cache headers to API Gateway response
+ * Applies a cache configuration to a response only when it does not already
+ * define a `Cache-Control` header.
  * @param response - Base API Gateway response
- * @param path - Request path for cache determination
- * @returns Response with cache headers added
+ * @param config - Cache configuration to apply
+ * @returns A new response with cache headers when `Cache-Control` was absent
  */
-export const addCacheHeaders = (
+export const applyCacheHeaders = (
   response: APIGatewayProxyStructuredResultV2,
-  path: string,
+  config: CacheConfig,
 ): APIGatewayProxyStructuredResultV2 => {
-  const cacheHeaders = getRouteCacheHeaders(path);
+  const hasCacheControl =
+    response.headers &&
+    Object.keys(response.headers).some((name) => name.toLowerCase() === 'cache-control');
+
+  if (hasCacheControl) {
+    return response;
+  }
+
+  const cacheHeaders = getCacheHeaders(
+    config.cacheType,
+    config.maxAge,
+    config.staleWhileRevalidate,
+  );
 
   return {
     ...response,
     headers: {
       ...response.headers,
+      ...cacheHeaders,
+    },
+  };
+};
+
+/**
+ * Utility to add cache headers to API Gateway response.
+ * Always sets the `Cache-Control` header, overwriting any existing value.
+ * @param response - Base API Gateway response
+ * @param config - Cache configuration to apply
+ * @returns Response with cache headers added
+ */
+export const addCacheHeaders = (
+  response: APIGatewayProxyStructuredResultV2,
+  config: CacheConfig,
+): APIGatewayProxyStructuredResultV2 => {
+  const cacheHeaders = getCacheHeaders(
+    config.cacheType,
+    config.maxAge,
+    config.staleWhileRevalidate,
+  );
+  const headers = { ...response.headers };
+
+  for (const name of Object.keys(headers)) {
+    if (name.toLowerCase() === 'cache-control') {
+      delete headers[name];
+    }
+  }
+
+  return {
+    ...response,
+    headers: {
+      ...headers,
       'Content-Type': response.headers?.['Content-Type'] || 'text/html',
       ...cacheHeaders,
     },

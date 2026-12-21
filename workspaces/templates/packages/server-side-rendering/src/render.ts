@@ -11,23 +11,37 @@ import Wrapped from './_app';
 import renderDocument from './_document';
 import buildConfig from './build';
 import staticFileMapperStore from './state/staticFiles.json';
+import { type CacheConfig, applyCacheHeaders } from './utils/cacheHeaders';
+
+/**
+ * Props for the template's `renderPage` wrapper.
+ * Includes an optional cache configuration; when omitted, the response is
+ * served with `private, no-store`.
+ */
+export type RenderPageProps<P extends ReactPropertiesType> = PartialRenderPageProps<P> & {
+  /** Cache configuration applied to the rendered response */
+  cache?: CacheConfig;
+};
 
 export async function renderPage<P extends ReactPropertiesType>(
-  props: PartialRenderPageProps<P>,
+  props: RenderPageProps<P>,
 ): Promise<APIGatewayProxyStructuredResultV2> {
+  const { cache, ...ssrProps } = props;
   const deployment = getDeployment(goldstackJson);
-  return ssrRenderPage({
+  const response = await ssrRenderPage({
     staticFileMapperStore,
     renderDocument,
     deployment,
     buildConfig: () => {
       return buildConfig();
     },
-    ...props,
+    ...ssrProps,
     component: Wrapped({
-      Component: props.component,
+      Component: ssrProps.component,
     }),
   });
+
+  return applyCacheHeaders(response, cache || { cacheType: 'private' });
 }
 
 export function hydrate(c: React.FunctionComponent<any>): void {
