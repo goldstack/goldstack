@@ -6,13 +6,6 @@ resource "aws_cloudfront_origin_access_control" "static_files" {
   signing_protocol                  = "sigv4"
 }
 
-resource "aws_cloudfront_origin_access_control" "public_files" {
-  name                              = "oac-${length(var.domain) <= 37 ? var.domain : substr(var.domain, 0, 37)}-public-files-${random_id.bucket_name.hex}"
-  origin_access_control_origin_type = "s3"
-  signing_behavior                  = "always"
-  signing_protocol                  = "sigv4"
-}
-
 # Creates CloudFront distribution to serve static website
 resource "aws_cloudfront_distribution" "cdn" {
   enabled     = true
@@ -32,9 +25,10 @@ resource "aws_cloudfront_distribution" "cdn" {
 
   # Public files from S3
   origin {
-    domain_name              = aws_s3_bucket.public_files.bucket_regional_domain_name
-    origin_id                = "origin-bucket-${aws_s3_bucket.public_files.id}"
-    origin_access_control_id = aws_cloudfront_origin_access_control.public_files.id
+    domain_name              = aws_s3_bucket.static_files.bucket_regional_domain_name
+    origin_path              = "/_goldstack/public"
+    origin_id                = "origin-bucket-${aws_s3_bucket.static_files.id}-public"
+    origin_access_control_id = aws_cloudfront_origin_access_control.static_files.id
   }
 
   # Dynamic files from API Gateway
@@ -65,12 +59,12 @@ resource "aws_cloudfront_distribution" "cdn" {
     viewer_protocol_policy = "redirect-to-https"
   }
 
-  # Priority 2 - Public files - these are not cached by default
+  # Priority 2 - Public files - cached with CachingOptimized
   ordered_cache_behavior {
     path_pattern     = "_goldstack/public/*"
     allowed_methods  = ["GET", "HEAD", "OPTIONS"]
     cached_methods   = ["GET", "HEAD", "OPTIONS"]
-    target_origin_id = "origin-bucket-${aws_s3_bucket.public_files.id}"
+    target_origin_id = "origin-bucket-${aws_s3_bucket.static_files.id}"
 
     cache_policy_id            = "658327ea-f89d-4fab-a63d-7e88639e58f6" # CachingOptimized
     origin_request_policy_id   = "88a5eaf4-2fd4-4709-b370-b4c650ea3fcf"
@@ -84,7 +78,7 @@ resource "aws_cloudfront_distribution" "cdn" {
     path_pattern     = "*.png"
     allowed_methods  = ["GET", "HEAD", "OPTIONS"]
     cached_methods   = ["GET", "HEAD", "OPTIONS"]
-    target_origin_id = "origin-bucket-${aws_s3_bucket.public_files.id}"
+    target_origin_id = "origin-bucket-${aws_s3_bucket.static_files.id}-public"
 
     cache_policy_id            = "658327ea-f89d-4fab-a63d-7e88639e58f6" # CachingOptimized
     origin_request_policy_id   = "88a5eaf4-2fd4-4709-b370-b4c650ea3fcf"
@@ -97,7 +91,7 @@ resource "aws_cloudfront_distribution" "cdn" {
     path_pattern     = "favicon.ico"
     allowed_methods  = ["GET", "HEAD", "OPTIONS"]
     cached_methods   = ["GET", "HEAD", "OPTIONS"]
-    target_origin_id = "origin-bucket-${aws_s3_bucket.public_files.id}"
+    target_origin_id = "origin-bucket-${aws_s3_bucket.static_files.id}-public"
 
     cache_policy_id            = "658327ea-f89d-4fab-a63d-7e88639e58f6" # CachingOptimized
     origin_request_policy_id   = "88a5eaf4-2fd4-4709-b370-b4c650ea3fcf"
@@ -110,7 +104,7 @@ resource "aws_cloudfront_distribution" "cdn" {
     path_pattern     = "site.webmanifest"
     allowed_methods  = ["GET", "HEAD", "OPTIONS"]
     cached_methods   = ["GET", "HEAD", "OPTIONS"]
-    target_origin_id = "origin-bucket-${aws_s3_bucket.public_files.id}"
+    target_origin_id = "origin-bucket-${aws_s3_bucket.static_files.id}-public"
 
     cache_policy_id            = "658327ea-f89d-4fab-a63d-7e88639e58f6" # CachingOptimized
     origin_request_policy_id   = "88a5eaf4-2fd4-4709-b370-b4c650ea3fcf"

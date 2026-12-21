@@ -60,6 +60,7 @@ export const createServerSideRenderingBuildSetConfig = async (): Promise<DeployS
               'infra-up',
               'deploy',
               'assert-application',
+              'assert-ssr-files',
             ],
             packageCleanUp: ['infra-destroy', 'destroy-state-bucket'],
           },
