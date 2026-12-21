@@ -196,7 +196,6 @@ export const run = async (args: string[], buildConfig: BuildConfiguration): Prom
 
       const deploymentState = readDeploymentState('./', deployment.name);
       const staticFilesBucket = readTerraformStateVariable(deploymentState, 'static_files_bucket');
-      const publicFilesBucket = readTerraformStateVariable(deploymentState, 'public_files_bucket');
       const packageRootFolder = pwd();
       await Promise.all([
         deployFunctions({
@@ -210,7 +209,6 @@ export const run = async (args: string[], buildConfig: BuildConfiguration): Prom
           configuration: createLambdaAPIDeploymentConfiguration(config),
           deployment,
           staticFilesBucket,
-          publicFilesBucket,
           packageRootFolder,
         }),
       ]);

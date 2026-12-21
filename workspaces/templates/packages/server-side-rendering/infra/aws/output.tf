@@ -6,7 +6,3 @@ output "gateway_url" {
 output "static_files_bucket" {
   value = aws_s3_bucket.static_files.bucket
 }
-
-output "public_files_bucket" {
-  value = aws_s3_bucket.public_files.bucket
-}

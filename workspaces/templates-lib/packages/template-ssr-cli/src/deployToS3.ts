@@ -7,20 +7,12 @@ export interface DeployToS3Params {
   configuration: LambdaApiDeploymentConfiguration;
   deployment: AWSDeployment;
   staticFilesBucket: string;
-  publicFilesBucket: string;
   packageRootFolder: string;
 }
 export const deployToS3 = async (params: DeployToS3Params): Promise<void> => {
   await Promise.all([
-    upload({
-      bucket: params.publicFilesBucket,
-      bucketPath: '/',
-      localPath: path.join(params.packageRootFolder, 'public/'),
-      region: params.deployment.awsRegion,
-      userName: params.deployment.awsUser,
-    }),
-    // uploading files again to allow CloudFront routing both to the root
-    // and the subdirectory
+    // CloudFront serves public files both from a subdirectory and from the root
+    // using origins that point to this location
     upload({
       bucket: params.staticFilesBucket,
       bucketPath: '/_goldstack/public',
