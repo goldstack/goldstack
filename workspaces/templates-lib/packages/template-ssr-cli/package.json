@@ -1,6 +1,6 @@
 {
   "name": "@goldstack/template-ssr-cli",
-  "version": "0.3.145",
+  "version": "0.3.146",
   "description": "CLI tools for server-side rendering template",
   "keywords": [
     "goldstack",
