@@ -1,13 +1,23 @@
 import {
   type InfraAwsStaticWebsiteCliParams,
   infraAwsStaticWebsiteCli,
+  invalidateCloudFrontCache,
 } from '@goldstack/template-static-website-aws';
 import { wrapCli } from '@goldstack/utils-cli';
 import { fatal, warn } from '@goldstack/utils-log';
-import { mkdir, rmSafe } from '@goldstack/utils-sh';
+import { upload } from '@goldstack/utils-s3-deployment';
+import { assertDirectoryExists, mkdir, rmSafe } from '@goldstack/utils-sh';
+import path from 'path';
 import type { NextjsDeployment, NextjsPackage } from './types/NextJsPackage';
 
 export type { NextjsPackage };
+
+/** Cache-Control header for content-hashed Next.js static assets. */
+export const NEXTJS_STATIC_CACHE_CONTROL = 'public,max-age=31536000,immutable';
+/** Cache-Control header for exported HTML documents. */
+export const NEXTJS_HTML_CACHE_CONTROL = 'public,max-age=0,s-maxage=86400,must-revalidate';
+/** Cache-Control header for other files served from the site root. */
+export const NEXTJS_DEFAULT_CACHE_CONTROL = 'public,max-age=3600';
 
 import { readDeploymentState } from '@goldstack/infra';
 import { buildCli, buildDeployCommands } from '@goldstack/utils-package';
@@ -148,12 +158,42 @@ export const run = async (args: string[]): Promise<void> => {
           throw new Error(`Cannot find configuration for deployment '${deploymentName}'`);
         }
       }
-      const params: InfraAwsStaticWebsiteCliParams = {
-        operation: 'deploy',
-        deploymentName,
-      };
-      await infraAwsStaticWebsiteCli(config, params);
       const deployment = packageConfig.getDeployment(deploymentName);
+      const webDistDir = path.resolve('./webDist');
+      assertDirectoryExists(webDistDir, 'Cannot upload website artifacts.');
+      const bucket = `${deployment.configuration.websiteDomain}-root`;
+
+      await upload({
+        userName: deployment.awsUser,
+        bucket,
+        region: deployment.awsRegion,
+        bucketPath: '/',
+        localPath: webDistDir,
+        cacheControl: NEXTJS_STATIC_CACHE_CONTROL,
+        skipDelete: true,
+        filters: [{ exclude: '*' }, { include: '_next/static/**' }],
+      });
+
+      await upload({
+        userName: deployment.awsUser,
+        bucket,
+        region: deployment.awsRegion,
+        bucketPath: '/',
+        localPath: webDistDir,
+        cacheControl: NEXTJS_HTML_CACHE_CONTROL,
+        filters: [{ exclude: '*' }, { include: '*.html' }],
+      });
+
+      await upload({
+        userName: deployment.awsUser,
+        bucket,
+        region: deployment.awsRegion,
+        bucketPath: '/',
+        localPath: webDistDir,
+        cacheControl: NEXTJS_DEFAULT_CACHE_CONTROL,
+        filters: [{ exclude: '_next/static/**' }, { exclude: '*.html' }],
+      });
+
       const deploymentState = readDeploymentState('./', deployment.name);
 
       if (argv['cf-function']) {
@@ -167,6 +207,13 @@ export const run = async (args: string[]): Promise<void> => {
           deploymentState: deploymentState,
         });
       }
+
+      await invalidateCloudFrontCache({
+        deploymentName: deployment.name,
+        awsUser: deployment.awsUser,
+        awsRegion: deployment.awsRegion,
+        missingDistributionIdBehavior: 'error',
+      });
       return;
     }
 

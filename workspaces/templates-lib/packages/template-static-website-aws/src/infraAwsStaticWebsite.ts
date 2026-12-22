@@ -1,4 +1,4 @@
-import { readDeploymentState, readTerraformStateVariable } from '@goldstack/infra';
+import { readDeploymentState } from '@goldstack/infra';
 import { getAWSUser } from '@goldstack/infra-aws';
 import { awsCli } from '@goldstack/utils-aws-cli';
 import { fatal, info, warn } from '@goldstack/utils-log';
@@ -30,6 +30,65 @@ export interface InfraAwsStaticWebsiteCliParams {
   /** Whether `terraform init` should upgrade providers to the latest allowed versions. */
   upgrade?: boolean;
 }
+
+/**
+ * Controls what happens when the CloudFront distribution ID is missing from Terraform state.
+ */
+export type MissingDistributionIdBehavior = 'warn' | 'error';
+
+/**
+ * Parameters for invalidating the CloudFront cache of a static website deployment.
+ */
+export interface InvalidateCloudFrontCacheParams {
+  /** The name of the deployment whose Terraform state holds the distribution ID. */
+  deploymentName: string;
+  /** The AWS user to use when calling the CloudFront API. */
+  awsUser: string;
+  /** The AWS region used for the CloudFront API call. */
+  awsRegion: string;
+  /** Whether a missing `website_cdn_root_id` should warn and skip, or throw an error. */
+  missingDistributionIdBehavior: MissingDistributionIdBehavior;
+}
+
+/**
+ * Invalidates the CloudFront cache for a static website deployment.
+ * @param params - The deployment and behavior to use for invalidation.
+ */
+export const invalidateCloudFrontCache = async (
+  params: InvalidateCloudFrontCacheParams,
+): Promise<void> => {
+  const deploymentState = readDeploymentState('./', params.deploymentName);
+  const distributionId = deploymentState.terraform?.website_cdn_root_id?.value;
+
+  if (!distributionId) {
+    if (params.missingDistributionIdBehavior === 'error') {
+      throw new Error(
+        `Could not find website_cdn_root_id in Terraform state for deployment '${params.deploymentName}'. Cannot invalidate CloudFront cache.`,
+      );
+    }
+    warn(
+      'Could not find website_cdn_root_id in Terraform state. Skipping CloudFront invalidation.',
+    );
+    return;
+  }
+
+  const user = await getAWSUser(params.awsUser);
+  info(`Invalidating CloudFront cache for distribution ${distributionId}`);
+
+  await awsCli({
+    args: [
+      'cloudfront',
+      'create-invalidation',
+      '--distribution-id',
+      distributionId,
+      '--paths',
+      '/*',
+    ],
+    credentials: user,
+    region: params.awsRegion,
+    options: { silent: false },
+  });
+};
 
 /**
  * @description Retrieves the deployment configuration by name from the package config.
@@ -74,31 +133,12 @@ export const deploy = async (config: AWSStaticWebsitePackage, args: string[]): P
     localPath: webDistDir,
   });
 
-  const deploymentState = readDeploymentState('./', deployment.name);
-  const distributionId = readTerraformStateVariable(deploymentState, 'website_cdn_root_id');
-
-  if (distributionId) {
-    const user = await getAWSUser(deployment.awsUser);
-    info(`Invalidating CloudFront cache for distribution ${distributionId}`);
-
-    await awsCli({
-      args: [
-        'cloudfront',
-        'create-invalidation',
-        '--distribution-id',
-        distributionId,
-        '--paths',
-        '/*',
-      ],
-      credentials: user,
-      region: deployment.awsRegion,
-      options: { silent: false },
-    });
-  } else {
-    warn(
-      'Could not find website_cdn_root_id in Terraform state. Skipping CloudFront invalidation.',
-    );
-  }
+  await invalidateCloudFrontCache({
+    deploymentName: deployment.name,
+    awsUser: deployment.awsUser,
+    awsRegion: deployment.awsRegion,
+    missingDistributionIdBehavior: 'warn',
+  });
 };
 
 /**
