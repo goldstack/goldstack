@@ -26,7 +26,7 @@
       rel="noopener noreferrer"
       >CloudFront Function</a
     >
-    for routing. Lambda@Edge remains available as an alternative.
+    for routing.
   </p>
 </div>
 <p></p>
@@ -1152,9 +1152,7 @@
       to make the files available.
     </li>
     <li>
-      Routing is handled by a CloudFront Function by default, with Lambda@Edge
-      available as an alternative (deploy without the
-      <code class="inline">--cf-function</code> flag). Pages, including dynamic
+      Routing is handled by a CloudFront Function. Pages, including dynamic
       routes, are statically exported at build time. Adding a new route requires
       a new deployment, and it can take a while for the updated routing function
       to propagate through CloudFront. You can check the state of the CloudFront

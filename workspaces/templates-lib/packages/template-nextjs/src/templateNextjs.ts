@@ -26,7 +26,6 @@ import { infraCommands } from '@goldstack/utils-terraform';
 import yargs from 'yargs';
 import { deployCloudFrontFunction } from './cloudFrontFunctionDeploy';
 import { packageCloudFrontFunction } from './cloudFrontFunctionPackage';
-import { deployEdgeLambda } from './edgeLambdaDeploy';
 import { setNextjsEnvironmentVariables } from './nextjsEnvironment';
 import { handlerUsesRoutesManifest, injectRoutesManifest } from './routesManifest';
 
@@ -65,11 +64,6 @@ export const run = async (args: string[]): Promise<void> => {
           describe: 'Name of the deployment this command should be applied to',
           demandOption: true,
         });
-      })
-      .option('cf-function', {
-        type: 'boolean',
-        describe: 'Use CloudFront Functions instead of Lambda@Edge for routing',
-        default: false,
       })
       .help();
 
@@ -196,17 +190,10 @@ export const run = async (args: string[]): Promise<void> => {
 
       const deploymentState = readDeploymentState('./', deployment.name);
 
-      if (argv['cf-function']) {
-        await deployCloudFrontFunction({
-          deployment,
-          deploymentState: deploymentState,
-        });
-      } else {
-        await deployEdgeLambda({
-          deployment,
-          deploymentState: deploymentState,
-        });
-      }
+      await deployCloudFrontFunction({
+        deployment,
+        deploymentState: deploymentState,
+      });
 
       await invalidateCloudFrontCache({
         deploymentName: deployment.name,
