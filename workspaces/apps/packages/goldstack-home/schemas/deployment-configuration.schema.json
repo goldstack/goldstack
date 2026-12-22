@@ -14,38 +14,37 @@
         "websiteDomainRedirect": {
           "$ref": "#/definitions/RedirectWebsiteDomain"
         },
-        "defaultCacheDuration": {
-          "$ref": "#/definitions/DefaultCacheDuration"
-        },
         "environmentVariables": {
           "type": "array",
           "items": {
             "$ref": "#/definitions/NextjsEnvironmentVariable"
-          }
+          },
+          "description": "Define environment variables for the NextJs application.",
+          "title": "Environment Variables"
         }
       },
-      "required": ["hostedZoneDomain", "websiteDomain", "websiteDomainRedirect"]
+      "required": [
+        "hostedZoneDomain",
+        "websiteDomain"
+      ]
     },
     "HostedZoneDomain": {
       "type": "string",
       "description": "The domain name of the Route 53 hosted zone that this website should be added to.",
-      "title": "Hosted Zone Domain"
+      "title": "Hosted Zone Domain",
+      "pattern": "^[^\\s]*"
     },
     "PrimaryWebsiteDomain": {
       "type": "string",
-      "description": "The domain name your users should use (e.g. mysite.com)",
-      "title": "Primary Website Domain"
+      "description": "The domain name your users should use (e.g. mysite.com). Note this should equal to or be a subdomain of the hosted zone domain.",
+      "title": "Primary Website Domain",
+      "pattern": "^[^\\s]*"
     },
     "RedirectWebsiteDomain": {
       "type": "string",
-      "description": "A domain name that users are redirected from to your Primary Website Domain (e.g. www.mysite.com)",
-      "title": "Redirect Website Domain"
-    },
-    "DefaultCacheDuration": {
-      "type": "number",
-      "description": "Seconds resources will be cached for by default. For development sites, a good value is around 10 seconds and for production sites 60-100 seconds.",
-      "title": "Default Cache Duraction",
-      "exclusiveMinimum": 0
+      "description": "An optional domain name that users are redirected from to your Primary Website Domain (e.g. www.mysite.com)",
+      "title": "Redirect Website Domain",
+      "pattern": "^[^\\s]*"
     },
     "NextjsEnvironmentVariable": {
       "type": "object",
@@ -61,9 +60,12 @@
           "title": "Value"
         }
       },
-      "required": ["name", "value"],
+      "required": [
+        "name",
+        "value"
+      ],
       "additionalProperties": false,
-      "description": "NextJs public environment variable for web application (see https://nextjs.org/docs/basic-features/environment-variables)",
+      "description": "Define the name and value for the environment variable.",
       "title": "NextJs Environment Variable"
     }
   }

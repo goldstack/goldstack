@@ -25,7 +25,6 @@ export const init = async (args: string[]): Promise<Gulp> => {
         hostedZoneDomain: 'localhost',
         websiteDomain: 'localhost',
         websiteDomainRedirect: 'localhost',
-        defaultCacheDuration: 1,
       },
     };
   }

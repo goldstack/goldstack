@@ -1,0 +1,20 @@
+{
+  "$schema": "./schemas/package.schema.json",
+  "name": "static-website-1",
+  "template": "static-website-aws",
+  "templateVersion": "0.1.0",
+  "configuration": {},
+  "deployments": [
+    {
+      "name": "prod",
+      "awsUser": "goldstack-dev",
+      "awsRegion": "us-west-2",
+      "configuration": {
+        "hostedZoneDomain": "dev.goldstack.party",
+        "websiteDomain": "staticwebsite1.tests.dev.goldstack.party",
+        "websiteDomainRedirect": "www.staticwebsite1.tests.dev.goldstack.party",
+        "defaultCacheDuration": 10
+      }
+    }
+  ]
+}

@@ -54,9 +54,6 @@
         "websiteDomainRedirect": {
           "$ref": "#/definitions/RedirectWebsiteDomain"
         },
-        "defaultCacheDuration": {
-          "$ref": "#/definitions/DefaultCacheDuration"
-        },
         "environmentVariables": {
           "type": "array",
           "items": {
@@ -88,13 +85,6 @@
       "description": "An optional domain name that users are redirected from to your Primary Website Domain (e.g. www.mysite.com)",
       "title": "Redirect Website Domain",
       "pattern": "^[^\\s]*"
-    },
-    "DefaultCacheDuration": {
-      "type": "number",
-      "description": "Seconds resources will be cached for by default. For development sites, a good value is around 10 seconds and for production sites 60-100 seconds.",
-      "title": "Default Cache Duration",
-      "default": 10,
-      "exclusiveMinimum": 0
     },
     "NextjsEnvironmentVariable": {
       "type": "object",

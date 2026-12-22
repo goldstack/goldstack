@@ -83,8 +83,7 @@ Specifically, the [goldstack.json](https://github.com/goldstack/static-website-b
       "configuration": {
         "hostedZoneDomain": "dev.goldstack.party",
         "websiteDomain": "staticwebsite1-1651273869629.tests.dev.goldstack.party",
-        "websiteDomainRedirect": "www.staticwebsite1-1651273869629.tests.dev.goldstack.party",
-        "defaultCacheDuration": 10
+        "websiteDomainRedirect": "www.staticwebsite1-1651273869629.tests.dev.goldstack.party"
       },
       "tfStateKey": "static-website-1-prod-0397e051cd046f2d46e7.tfstate"
     }

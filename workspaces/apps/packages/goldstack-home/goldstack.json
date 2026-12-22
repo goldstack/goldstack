@@ -13,7 +13,6 @@
         "hostedZoneDomain": "dev.goldstack.party",
         "websiteDomain": "dev.goldstack.party",
         "websiteDomainRedirect": "www.dev.goldstack.party",
-        "defaultCacheDuration": 10,
         "environmentVariables": [
           {
             "name": "NEXT_PUBLIC_GOLDSTACK_DOCS",
@@ -36,7 +35,6 @@
         "hostedZoneDomain": "goldstack.party",
         "websiteDomain": "goldstack.party",
         "websiteDomainRedirect": "www.goldstack.party",
-        "defaultCacheDuration": 10,
         "environmentVariables": [
           {
             "name": "NEXT_PUBLIC_GOLDSTACK_DOCS",
