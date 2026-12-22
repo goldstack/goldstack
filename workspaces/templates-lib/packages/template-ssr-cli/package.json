@@ -42,6 +42,7 @@
     "@goldstack/template-ssr": "0.3.135",
     "@goldstack/template-ssr-server": "0.3.133",
     "@goldstack/template-ssr-server-compile-bundle": "0.3.130",
+    "@goldstack/utils-aws-cli": "0.4.86",
     "@goldstack/utils-aws-lambda": "0.3.99",
     "@goldstack/utils-cli": "0.3.41",
     "@goldstack/utils-docker": "0.4.54",

@@ -25,6 +25,9 @@
       "path": "../template-ssr-server-compile-bundle"
     },
     {
+      "path": "../utils-aws-cli"
+    },
+    {
       "path": "../utils-aws-lambda"
     },
     {

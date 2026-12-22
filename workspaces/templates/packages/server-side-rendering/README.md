@@ -126,7 +126,7 @@ This produces `Cache-Control: public, max-age=3600, stale-while-revalidate=60` a
 
 The cache configuration is only applied when the response does not already have a `Cache-Control` header. Hand-written endpoints that do not call `renderPage`, such as `src/routes/robots.txt.ts`, set their own headers; they can use `addCacheHeaders(response, { cacheType: 'public', maxAge: 86400 })` from `src/utils/cacheHeaders.ts`, which always sets (and overwrites) the `Cache-Control` header. Endpoints that call the `renderPage` function from `@goldstack/template-ssr` or `@goldstack/template-ssr-server` directly instead of `src/render.ts` receive no default cache headers.
 
-Note that `public` does not mean the response is cached at the CloudFront edge. CloudFront only honors these headers when the distribution's cache policy is configured to respect the origin's `Cache-Control` headers. With the current SSR distribution (`CachingOptimized`, minimum TTL 1s), CloudFront overrides `private, no-store` and caches responses at the edge; the private default only provides a real privacy guarantee once the SSR distribution stops edge-caching dynamic responses.
+Note that `public` does not mean the response is cached at the CloudFront edge. Dynamic responses are not cached at the edge, and each deploy creates a CloudFront invalidation for the distribution so updated responses and static files are served immediately.
 
 #### Defining API Endpoints
 
