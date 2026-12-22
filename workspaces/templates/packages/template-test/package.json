@@ -1,6 +1,6 @@
 {
   "name": "@goldstack/template-test",
-  "version": "0.1.33",
+  "version": "0.1.34",
   "description": "",
   "license": "MIT",
   "author": "Max Rohde",
@@ -25,7 +25,7 @@
     "@goldstack/module-template-utils": "0.1.10",
     "@goldstack/project-build": "0.1.2",
     "@goldstack/template-build-set": "0.1.2",
-    "@goldstack/template-metadata": "0.1.21",
+    "@goldstack/template-metadata": "0.1.22",
     "@goldstack/template-repository": "0.1.2",
     "@goldstack/utils-config": "0.4.54",
     "@goldstack/utils-project": "0.4.55",

@@ -1872,7 +1872,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "@goldstack/app-nextjs-bootstrap@workspace:workspaces/templates/packages/app-nextjs-bootstrap"
   dependencies:
-    "@goldstack/template-nextjs": "npm:0.5.134"
+    "@goldstack/template-nextjs": "npm:0.5.135"
     "@goldstack/utils-sh": "npm:0.5.52"
     "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
@@ -1907,7 +1907,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "@goldstack/app-nextjs-tailwind@workspace:workspaces/templates/packages/app-nextjs-tailwind"
   dependencies:
-    "@goldstack/template-nextjs": "npm:0.5.134"
+    "@goldstack/template-nextjs": "npm:0.5.135"
     "@goldstack/utils-sh": "npm:0.5.52"
     "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
@@ -1943,7 +1943,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "@goldstack/app-nextjs@workspace:workspaces/templates/packages/app-nextjs"
   dependencies:
-    "@goldstack/template-nextjs": "npm:0.5.134"
+    "@goldstack/template-nextjs": "npm:0.5.135"
     "@goldstack/utils-sh": "npm:0.5.52"
     "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
@@ -2079,7 +2079,7 @@ __metadata:
   dependencies:
     "@fullstory/browser": "npm:^1.4.5"
     "@goldstack/markdown-docs": "npm:0.1.2"
-    "@goldstack/template-nextjs": "npm:0.5.134"
+    "@goldstack/template-nextjs": "npm:0.5.135"
     "@goldstack/toc-generator": "npm:0.1.2"
     "@goldstack/utils-sh": "npm:0.5.52"
     "@goldstack/utils-track": "npm:0.2.42"
@@ -2258,8 +2258,8 @@ __metadata:
     "@goldstack/infra-aws": "npm:0.4.84"
     "@goldstack/project-config": "npm:0.1.2"
     "@goldstack/project-repository": "npm:0.1.2"
-    "@goldstack/template-metadata": "npm:0.1.21"
-    "@goldstack/template-nextjs": "npm:0.5.134"
+    "@goldstack/template-metadata": "npm:0.1.22"
+    "@goldstack/template-nextjs": "npm:0.5.135"
     "@goldstack/utils-docs-cli": "npm:0.3.28"
     "@goldstack/utils-package": "npm:0.4.56"
     "@goldstack/utils-project": "npm:0.4.55"
@@ -3496,7 +3496,7 @@ __metadata:
     "@goldstack/project-install": "npm:0.1.2"
     "@goldstack/template-build-set": "npm:0.1.2"
     "@goldstack/template-docker-image-aws": "npm:0.5.116"
-    "@goldstack/template-metadata": "npm:0.1.21"
+    "@goldstack/template-metadata": "npm:0.1.22"
     "@goldstack/template-repository": "npm:0.1.2"
     "@goldstack/template-repository-bucket": "npm:0.1.2"
     "@goldstack/template-s3": "npm:0.5.102"
@@ -3526,7 +3526,7 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@goldstack/template-metadata@npm:0.1.21, @goldstack/template-metadata@workspace:workspaces/templates/packages/template-metadata":
+"@goldstack/template-metadata@npm:0.1.22, @goldstack/template-metadata@workspace:workspaces/templates/packages/template-metadata":
   version: 0.0.0-use.local
   resolution: "@goldstack/template-metadata@workspace:workspaces/templates/packages/template-metadata"
   dependencies:
@@ -3542,16 +3542,14 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@goldstack/template-nextjs@npm:0.5.134, @goldstack/template-nextjs@workspace:workspaces/templates-lib/packages/template-nextjs":
+"@goldstack/template-nextjs@npm:0.5.135, @goldstack/template-nextjs@workspace:workspaces/templates-lib/packages/template-nextjs":
   version: 0.0.0-use.local
   resolution: "@goldstack/template-nextjs@workspace:workspaces/templates-lib/packages/template-nextjs"
   dependencies:
-    "@aws-sdk/types": "npm:^3.975.1"
     "@goldstack/infra": "npm:0.4.54"
     "@goldstack/infra-aws": "npm:0.4.84"
     "@goldstack/template-static-website-aws": "npm:0.5.119"
     "@goldstack/utils-aws-cli": "npm:0.4.86"
-    "@goldstack/utils-aws-lambda": "npm:0.3.99"
     "@goldstack/utils-cli": "npm:0.3.41"
     "@goldstack/utils-config": "npm:0.4.54"
     "@goldstack/utils-log": "npm:0.3.44"
@@ -3910,7 +3908,7 @@ __metadata:
     "@goldstack/module-template-utils": "npm:0.1.10"
     "@goldstack/project-build": "npm:0.1.2"
     "@goldstack/template-build-set": "npm:0.1.2"
-    "@goldstack/template-metadata": "npm:0.1.21"
+    "@goldstack/template-metadata": "npm:0.1.22"
     "@goldstack/template-repository": "npm:0.1.2"
     "@goldstack/utils-config": "npm:0.4.54"
     "@goldstack/utils-project": "npm:0.4.55"

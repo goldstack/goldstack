@@ -175,8 +175,6 @@ resource "aws_cloudfront_distribution" "website_cdn_root" {
     ignore_changes = [
       tags,
       viewer_certificate,
-      # Ignoring this so we can update the lambda version during deployments
-      # default_cache_behavior[0].lambda_function_association,
     ]
   }
 }

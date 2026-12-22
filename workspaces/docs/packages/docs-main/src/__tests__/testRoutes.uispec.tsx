@@ -1,39 +1,67 @@
-import type { CloudFrontRequestEvent, CloudFrontResultResponse } from 'aws-lambda';
-import { handler } from '../utils/routing/lambda';
+import { readFileSync } from 'fs';
+import path from 'path';
+import ts from 'typescript';
+import vm from 'vm';
 
-interface RequestInput {
+interface CloudFrontFunctionRequest {
   uri: string;
-  querystring?: string;
-  host?: string;
-}
-
-type RoutingResult = { uri: string; querystring?: string } | CloudFrontResultResponse;
-
-function route({ uri, querystring = '', host = 'example.com' }: RequestInput): RoutingResult {
-  const request = {
-    uri,
-    querystring,
-    headers: {
-      host: [{ key: 'Host', value: host }],
-    },
+  querystring: Record<string, { value: string } | { multiValue: { value: string }[] }>;
+  headers: {
+    host: {
+      value: string;
+    };
   };
-
-  let result: RoutingResult | undefined;
-  handler(
-    { Records: [{ cf: { request } }] } as unknown as CloudFrontRequestEvent,
-    {} as never,
-    (_error, response) => {
-      result = response as RoutingResult;
-    },
-  );
-
-  if (!result) {
-    throw new Error('Handler did not return a result');
-  }
-  return result;
 }
 
-describe('Lambda@Edge static export routing', () => {
+interface RedirectResponse {
+  statusCode: number;
+  statusDescription: string;
+  headers: {
+    location: {
+      value: string;
+    };
+  };
+}
+
+type RoutingHandler = (event: {
+  request: CloudFrontFunctionRequest;
+}) => CloudFrontFunctionRequest | RedirectResponse;
+
+function loadHandler(): RoutingHandler {
+  const source = readFileSync(path.join(__dirname, '../utils/routing/lambda.ts'), 'utf8');
+  const compiled = ts.transpileModule(source, {
+    compilerOptions: {
+      target: ts.ScriptTarget.ES5,
+      module: ts.ModuleKind.CommonJS,
+    },
+  }).outputText;
+  const context: { handler?: RoutingHandler } = {};
+  vm.runInNewContext(compiled, context);
+  if (!context.handler) {
+    throw new Error('Routing handler did not define a global handler function');
+  }
+  return context.handler;
+}
+
+function route(
+  uri: string,
+  querystring: CloudFrontFunctionRequest['querystring'] = {},
+): CloudFrontFunctionRequest | RedirectResponse {
+  const handler = loadHandler();
+  return handler({
+    request: {
+      uri,
+      querystring,
+      headers: {
+        host: {
+          value: 'example.com',
+        },
+      },
+    },
+  });
+}
+
+describe('CloudFront static export routing', () => {
   test.each([
     ['/', '/index.html'],
     ['', '/index.html'],
@@ -45,69 +73,62 @@ describe('Lambda@Edge static export routing', () => {
     ['/favicon.ico', '/favicon.ico'],
     ['/foo//', '/foo//'],
   ])('rewrites %s to %s', (uri, expectedUri) => {
-    expect(route({ uri })).toMatchObject({ uri: expectedUri });
+    expect(route(uri)).toMatchObject({ uri: expectedUri });
   });
 
-  test('does not redirect the root path and keeps the query string', () => {
-    expect(route({ uri: '/', querystring: 'q=x' })).toMatchObject({
+  test('does not redirect the root path', () => {
+    expect(route('/', { q: { value: 'x' } })).toMatchObject({
       uri: '/index.html',
-      querystring: 'q=x',
+      querystring: { q: { value: 'x' } },
     });
   });
 
-  test('redirects a trailing slash with a 308 and preserves the query string', () => {
-    expect(route({ uri: '/docs/', querystring: 'q=a%20b' })).toMatchObject({
-      status: '308',
+  test('redirects a trailing slash with a 308 and preserves a single query value', () => {
+    expect(route('/docs/', { q: { value: 'a%20b' } })).toMatchObject({
+      statusCode: 308,
       statusDescription: 'Permanent Redirect',
       headers: {
-        location: [
-          {
-            key: 'Location',
-            value: '/docs?q=a%20b',
-          },
-        ],
+        location: {
+          value: 'https://example.com/docs?q=a%20b',
+        },
       },
     });
   });
 
   test('redirects a trailing slash without a query string', () => {
-    expect(route({ uri: '/docs/' })).toMatchObject({
-      status: '308',
+    expect(route('/docs/')).toMatchObject({
+      statusCode: 308,
       headers: {
-        location: [
-          {
-            key: 'Location',
-            value: '/docs',
-          },
-        ],
+        location: {
+          value: 'https://example.com/docs',
+        },
       },
     });
   });
 
   test('preserves multi-value and empty query parameters', () => {
-    expect(route({ uri: '/multi/', querystring: 'tag=a&tag=b&empty=' })).toMatchObject({
-      status: '308',
+    expect(
+      route('/multi/', {
+        tag: { multiValue: [{ value: 'a' }, { value: 'b' }] },
+        empty: { value: '' },
+      }),
+    ).toMatchObject({
+      statusCode: 308,
       headers: {
-        location: [
-          {
-            key: 'Location',
-            value: '/multi?tag=a&tag=b&empty=',
-          },
-        ],
+        location: {
+          value: 'https://example.com/multi?tag=a&tag=b&empty=',
+        },
       },
     });
   });
 
   test('redirects trailing slashes for files before checking for extensions', () => {
-    expect(route({ uri: '/docs/page.html/' })).toMatchObject({
-      status: '308',
+    expect(route('/docs/page.html/')).toMatchObject({
+      statusCode: 308,
       headers: {
-        location: [
-          {
-            key: 'Location',
-            value: '/docs/page.html',
-          },
-        ],
+        location: {
+          value: 'https://example.com/docs/page.html',
+        },
       },
     });
   });
