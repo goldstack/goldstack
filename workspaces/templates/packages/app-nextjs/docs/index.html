@@ -41,7 +41,26 @@
     <path fill="none" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" d="M7.005,8.995 L7.005,8.995c-1.374-1.374-1.374-3.601,0-4.975l1.99-1.99c1.374-1.374,3.601-1.374,4.975,0l0,0c1.374,1.374,1.374,3.601,0,4.975 l-1.748,1.698"></path>
   </g>
 </svg></span></h3>
-<p>Scalable AWS infrastructure defined in Terraform; all content served through the powerful CloudFront CDN and stored in S3 at very low costs. See this <a href="https://maxrohde.com/2022/01/22/deploy-serverless-next-js-to-aws-with-terraform-1-1/" class="absolute" target="_blank" rel="noopener noreferrer">blog article</a> for more information about the infrastructure setup.</p></div><p></p>
+<p>Scalable AWS infrastructure defined in Terraform; all content served through the powerful CloudFront CDN and stored in S3 at very low costs. See this <a href="https://maxrohde.com/2022/01/22/deploy-serverless-next-js-to-aws-with-terraform-1-1/" class="absolute" target="_blank" rel="noopener noreferrer">blog article</a> for more information about the infrastructure setup.</p>
+<h3 class="heading"><span id="caching-and-cache-invalidation-1"></span><a href="#caching-and-cache-invalidation-1"><span id="caching-and-cache-invalidation"></span><a href="#caching-and-cache-invalidation" class="relative">Caching and Cache Invalidation</a><span class="permalink"><svg viewBox="0 0 16 16" width="16" height="16">
+  <g stroke-width="1" fill="#000000" stroke="#000000">
+    <path fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" d="M8.995,7.005 L8.995,7.005c1.374,1.374,1.374,3.601,0,4.975l-1.99,1.99c-1.374,1.374-3.601,1.374-4.975,0l0,0c-1.374-1.374-1.374-3.601,0-4.975 l1.748-1.698"></path>
+    <path fill="none" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" d="M7.005,8.995 L7.005,8.995c-1.374-1.374-1.374-3.601,0-4.975l1.99-1.99c1.374-1.374,3.601-1.374,4.975,0l0,0c1.374,1.374,1.374,3.601,0,4.975 l-1.748,1.698"></path>
+  </g>
+</svg></span></a><span class="permalink"><svg viewBox="0 0 16 16" width="16" height="16">
+  <g stroke-width="1" fill="#000000" stroke="#000000">
+    <path fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" d="M8.995,7.005 L8.995,7.005c1.374,1.374,1.374,3.601,0,4.975l-1.99,1.99c-1.374,1.374-3.601,1.374-4.975,0l0,0c-1.374-1.374-1.374-3.601,0-4.975 l1.748-1.698"></path>
+    <path fill="none" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" d="M7.005,8.995 L7.005,8.995c-1.374-1.374-1.374-3.601,0-4.975l1.99-1.99c1.374-1.374,3.601-1.374,4.975,0l0,0c1.374,1.374,1.374,3.601,0,4.975 l-1.748,1.698"></path>
+  </g>
+</svg></span></h3>
+<p>Next.js deployments set <code class="inline">Cache-Control</code> headers per file type when uploading the static export to S3:</p>
+<ul>
+<li><code class="inline">_next/static/**</code> (content-hashed assets): <code class="inline">Cache-Control: public,max-age=31536000,immutable</code>. Previous hashed assets are kept during deployment so cached HTML never references a deleted file.</li>
+<li><code class="inline">*.html</code>: <code class="inline">Cache-Control: public,max-age=0,s-maxage=86400,must-revalidate</code>. Browsers revalidate on each request, while CloudFront can cache the HTML at the edge for up to 24 hours.</li>
+<li>All other files (favicons, manifests, images, <code class="inline">robots.txt</code>, and similar): <code class="inline">Cache-Control: public,max-age=3600</code>.</li>
+</ul>
+<p>The CloudFront default cache behavior uses the managed <code class="inline">CachingOptimized</code> policy so HTML is cached at the edge and served compressed, with the managed response headers policy applied to every behavior. During <code class="inline">yarn deploy</code>, the routing CloudFront Function or Lambda@Edge is updated first, and a <code class="inline">/*</code> CloudFront invalidation is created last. If the deployment state does not contain <code class="inline">website_cdn_root_id</code>, the Next.js deployment fails instead of leaving stale HTML cached at the edge.</p>
+<p>Existing deployments created from older template versions are not changed automatically. After upgrading Terraform so the default behavior uses <code class="inline">CachingOptimized</code>, the new headers and invalidation take effect on the next deployment.</p></div><p></p>
 <h2 class="heading"><span id="configure"></span><a href="#configure">Configure</a><span class="permalink"><svg viewBox="0 0 16 16" width="16" height="16">
   <g stroke-width="1" fill="#000000" stroke="#000000">
     <path fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" d="M8.995,7.005 L8.995,7.005c1.374,1.374,1.374,3.601,0,4.975l-1.99,1.99c-1.374,1.374-3.601,1.374-4.975,0l0,0c-1.374-1.374-1.374-3.601,0-4.975 l1.748-1.698"></path>

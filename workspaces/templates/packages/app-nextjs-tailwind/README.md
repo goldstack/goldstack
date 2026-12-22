@@ -38,7 +38,6 @@ The CloudFront default cache behavior uses the managed `CachingOptimized` policy
 
 Existing deployments created from older template versions are not changed automatically. After upgrading Terraform so the default behavior uses `CachingOptimized`, the new headers and invalidation take effect on the next deployment.
 
-
 ## Configure
 
 The following key properties need to be configured for this template:

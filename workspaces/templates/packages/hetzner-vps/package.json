@@ -27,7 +27,7 @@
     "@goldstack/utils-sh": "0.5.52"
   },
   "devDependencies": {
-    "@goldstack/template-hetzner-vps-cli": "0.1.101",
+    "@goldstack/template-hetzner-vps-cli": "0.1.102",
     "@swc/core": "^1.16.30",
     "@swc/jest": "^0.2.39",
     "@types/jest": "^30.0.0",
