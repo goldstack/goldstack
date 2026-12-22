@@ -27,7 +27,7 @@
     "@goldstack/project-build": "0.1.2",
     "@goldstack/project-install": "0.1.2",
     "@goldstack/template-build-set": "0.1.2",
-    "@goldstack/template-metadata": "0.1.21",
+    "@goldstack/template-metadata": "0.1.22",
     "@goldstack/template-repository": "0.1.2",
     "@goldstack/template-repository-bucket": "0.1.2",
     "@goldstack/template-s3": "0.5.102",
