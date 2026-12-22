@@ -12,6 +12,7 @@
       "configuration": {
         "hostedZoneDomain": "dev.goldstack.party",
         "websiteDomain": "app-nextjs-tailwind.templates.dev.goldstack.party",
+        "websiteDomainRedirect": "www.app-nextjs-tailwind.templates.dev.goldstack.party",
         "defaultCacheDuration": 10
       },
       "tfVersion": "1.14.7",

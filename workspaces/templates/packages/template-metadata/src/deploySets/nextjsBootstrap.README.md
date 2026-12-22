@@ -141,6 +141,7 @@ Specifically, the [goldstack.json](https://github.com/goldstack/nextjs-bootstrap
       "configuration": {
         "hostedZoneDomain": "dev.goldstack.party",
         "websiteDomain": "nextjsbootstrap-1646424912086.tests.dev.goldstack.party",
+        "websiteDomainRedirect": "www.nextjsbootstrap-1646424912086.tests.dev.goldstack.party",
         "defaultCacheDuration": 10
       },
       "tfStateKey": "app-nextjs-bootstrap-1-prod-cd7f1f0a63ccb93ef36d.tfstate"

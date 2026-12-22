@@ -8,6 +8,7 @@ import { join, resolve } from 'path';
 import { promisify } from 'util';
 import { AssertApplicationTest } from './tests/AssertApplicationTest';
 import { AssertPackageFilesTest } from './tests/AssertPackageFilesTest';
+import { AssertRedirectTest } from './tests/AssertRedirectTest';
 import { AssertRestApiTest } from './tests/AssertRestApiTest';
 import { AssertRootFilesTest } from './tests/AssertRootFilesTest';
 import { AssertSsrFilesTest } from './tests/AssertSsrFilesTest';
@@ -75,6 +76,7 @@ export const getTemplateTests = (): TemplateTest[] => {
     new InfraDestroyTest(),
     new DeployTest(),
     new AssertStaticWebsiteAwsDeploymentsTest(),
+    new AssertRedirectTest(),
     new AssertRestApiTest(),
     new AssertApplicationTest(),
     new AssertSsrFilesTest(),
