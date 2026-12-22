@@ -10,6 +10,7 @@ import { AssertApplicationTest } from './tests/AssertApplicationTest';
 import { AssertPackageFilesTest } from './tests/AssertPackageFilesTest';
 import { AssertRestApiTest } from './tests/AssertRestApiTest';
 import { AssertRootFilesTest } from './tests/AssertRootFilesTest';
+import { AssertSsrCachingTest } from './tests/AssertSsrCachingTest';
 import { AssertSsrFilesTest } from './tests/AssertSsrFilesTest';
 import { AssertStaticWebsiteAwsDeploymentsTest } from './tests/AssertStaticWebsiteAwsDeploymentsTest';
 import { AssertWebsiteTest } from './tests/AssertWebsiteTest';
@@ -78,6 +79,7 @@ export const getTemplateTests = (): TemplateTest[] => {
     new AssertRestApiTest(),
     new AssertApplicationTest(),
     new AssertSsrFilesTest(),
+    new AssertSsrCachingTest(),
     new AssertWebsiteTest(),
     new EnsureBabelRcDoesNotExist(),
     new IgnoreMissingDeploymentsTest(),

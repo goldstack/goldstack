@@ -25,6 +25,7 @@ import outmatch from 'outmatch';
 import yargs, { type Argv } from 'yargs';
 import { buildBundles } from './buildBundles';
 import { deployToS3 } from './deployToS3';
+import { invalidateCloudFront } from './invalidateCloudFront';
 import { defaultRoutesPath } from './templateSSRConsts';
 
 export const run = async (args: string[], buildConfig: BuildConfiguration): Promise<void> => {
@@ -212,6 +213,11 @@ export const run = async (args: string[], buildConfig: BuildConfiguration): Prom
           packageRootFolder,
         }),
       ]);
+      await invalidateCloudFront({
+        deploymentName: deployment.name,
+        awsUser: deployment.awsUser,
+        awsRegion: deployment.awsRegion,
+      });
       return;
     }
 

@@ -3735,6 +3735,7 @@ __metadata:
     "@goldstack/template-ssr": "npm:0.3.135"
     "@goldstack/template-ssr-server": "npm:0.3.133"
     "@goldstack/template-ssr-server-compile-bundle": "npm:0.3.130"
+    "@goldstack/utils-aws-cli": "npm:0.4.86"
     "@goldstack/utils-aws-lambda": "npm:0.3.99"
     "@goldstack/utils-cli": "npm:0.3.41"
     "@goldstack/utils-docker": "npm:0.4.54"
