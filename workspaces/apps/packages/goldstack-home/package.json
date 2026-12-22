@@ -38,7 +38,7 @@
     "@goldstack/infra-aws": "0.4.84",
     "@goldstack/project-config": "0.1.2",
     "@goldstack/project-repository": "0.1.2",
-    "@goldstack/template-metadata": "0.1.20",
+    "@goldstack/template-metadata": "0.1.21",
     "@goldstack/utils-package": "0.4.56",
     "@goldstack/utils-project": "0.4.55",
     "@goldstack/utils-track": "0.2.42",
@@ -57,7 +57,7 @@
     "swr": "^0.4.0"
   },
   "devDependencies": {
-    "@goldstack/template-nextjs": "0.5.133",
+    "@goldstack/template-nextjs": "0.5.134",
     "@goldstack/utils-docs-cli": "0.3.28",
     "@goldstack/utils-sh": "0.5.52",
     "@swc/core": "^1.16.30",

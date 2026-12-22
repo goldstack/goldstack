@@ -1,6 +1,6 @@
 {
   "name": "@goldstack/template-nextjs",
-  "version": "0.5.133",
+  "version": "0.5.134",
   "description": "Building blocks for deploying Next.js applications to AWS using S3 and CloudFront",
   "keywords": [
     "goldstack",
@@ -49,14 +49,14 @@
   "dependencies": {
     "@goldstack/infra": "0.4.54",
     "@goldstack/infra-aws": "0.4.84",
-    "@goldstack/template-static-website-aws": "0.5.118",
+    "@goldstack/template-static-website-aws": "0.5.119",
     "@goldstack/utils-aws-cli": "0.4.86",
     "@goldstack/utils-cli": "0.3.41",
     "@goldstack/utils-config": "0.4.54",
     "@goldstack/utils-log": "0.3.44",
     "@goldstack/utils-package": "0.4.56",
     "@goldstack/utils-package-config": "0.4.56",
-    "@goldstack/utils-s3-deployment": "0.5.89",
+    "@goldstack/utils-s3-deployment": "0.5.90",
     "@goldstack/utils-sh": "0.5.52",
     "@goldstack/utils-template": "0.4.55",
     "@goldstack/utils-terraform": "0.4.106",

@@ -29,7 +29,7 @@
     "@smithy/types": "^4.20.0"
   },
   "devDependencies": {
-    "@goldstack/template-s3-cli": "0.6.126",
+    "@goldstack/template-s3-cli": "0.6.127",
     "@swc/core": "^1.16.30",
     "@swc/jest": "^0.2.39",
     "@types/jest": "^30.0.0",
