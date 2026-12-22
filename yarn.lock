@@ -3558,6 +3558,7 @@ __metadata:
     "@goldstack/utils-package": "npm:0.4.56"
     "@goldstack/utils-package-config": "npm:0.4.56"
     "@goldstack/utils-package-config-generate": "npm:0.3.36"
+    "@goldstack/utils-s3-deployment": "npm:0.5.89"
     "@goldstack/utils-sh": "npm:0.5.52"
     "@goldstack/utils-template": "npm:0.4.55"
     "@goldstack/utils-terraform": "npm:0.4.106"

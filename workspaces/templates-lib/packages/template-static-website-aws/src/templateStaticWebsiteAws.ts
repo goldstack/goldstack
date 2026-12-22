@@ -2,7 +2,10 @@ import { wrapCli } from '@goldstack/utils-cli';
 import { fatal, warn } from '@goldstack/utils-log';
 import {
   type InfraAwsStaticWebsiteCliParams,
+  type InvalidateCloudFrontCacheParams,
+  type MissingDistributionIdBehavior,
   infraAwsStaticWebsiteCli,
+  invalidateCloudFrontCache,
 } from './infraAwsStaticWebsite';
 import type {
   AWSStaticWebsiteConfiguration,
@@ -23,8 +26,12 @@ import { PackageConfig } from '@goldstack/utils-package-config';
 import { infraCommands } from '@goldstack/utils-terraform';
 import yargs from 'yargs';
 
-export type { InfraAwsStaticWebsiteCliParams };
-export { infraAwsStaticWebsiteCli };
+export type {
+  InfraAwsStaticWebsiteCliParams,
+  InvalidateCloudFrontCacheParams,
+  MissingDistributionIdBehavior,
+};
+export { infraAwsStaticWebsiteCli, invalidateCloudFrontCache };
 
 /**
  * @description Gets the deployment configuration for a given deployment name.

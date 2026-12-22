@@ -40,6 +40,9 @@
       "path": "../utils-package-config"
     },
     {
+      "path": "../utils-s3-deployment"
+    },
+    {
       "path": "../../../utils/packages/utils-sh"
     },
     {
