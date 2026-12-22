@@ -19,6 +19,7 @@ export const createNextjsBootstrapBuildSetConfig = async (): Promise<DeploySetCo
 
   const hash = Date.now();
   const websiteDomain = `nextjsbootstrap-${hash}.tests.dev.goldstack.party`;
+  const websiteDomainRedirect = `www.nextjsbootstrap-${hash}.tests.dev.goldstack.party`;
 
   const setConfig: DeploySetConfig = {
     buildSetName: 'nextjs-bootstrap',
@@ -43,6 +44,7 @@ export const createNextjsBootstrapBuildSetConfig = async (): Promise<DeploySetCo
                 configuration: {
                   hostedZoneDomain: 'dev.goldstack.party',
                   websiteDomain,
+                  websiteDomainRedirect,
                   defaultCacheDuration: 10,
                 },
               },
@@ -58,6 +60,7 @@ export const createNextjsBootstrapBuildSetConfig = async (): Promise<DeploySetCo
               'deploy',
               // 'print-directory-content',
               'assert-website',
+              'assert-redirect',
             ],
             packageCleanUp: ['infra-destroy', 'destroy-state-bucket'],
           },

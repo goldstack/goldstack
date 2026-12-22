@@ -1,88 +1,4 @@
-# Creates bucket for forward domain
-resource "aws_s3_bucket" "website_redirect" {
-  count = var.website_domain_redirect != null ? 1 : 0
-
-  bucket = "${var.website_domain}-redirect"
-
-  # Remove this line if you want to prevent accidental deletion of bucket
-  force_destroy = true
-
-  tags = {
-    ManagedBy = "terraform"
-    Changed   = formatdate("YYYY-MM-DD hh:mm ZZZ", timestamp())
-  }
-
-  lifecycle {
-    ignore_changes = [tags]
-  }
-}
-
-resource "aws_s3_bucket_public_access_block" "website_redirect" {
-  count = var.website_domain_redirect != null ? 1 : 0
-
-  bucket = aws_s3_bucket.website_redirect[0].id
-
-  block_public_acls       = true
-  block_public_policy     = true
-  ignore_public_acls      = true
-  restrict_public_buckets = true
-}
-
-resource "aws_s3_bucket_ownership_controls" "website_redirect" {
-  count = var.website_domain_redirect != null ? 1 : 0
-
-  bucket = aws_s3_bucket.website_redirect[0].id
-  rule {
-    object_ownership = "BucketOwnerPreferred"
-  }
-}
-
-resource "aws_s3_bucket_policy" "website_redirect" {
-  count = var.website_domain_redirect != null ? 1 : 0
-
-  depends_on = [
-    aws_s3_bucket_public_access_block.website_redirect,
-    aws_s3_bucket_ownership_controls.website_redirect,
-  ]
-
-  bucket = aws_s3_bucket.website_redirect[0].id
-  policy = data.aws_iam_policy_document.website_redirect[0].json
-}
-
-data "aws_iam_policy_document" "website_redirect" {
-  count = var.website_domain_redirect != null ? 1 : 0
-
-  statement {
-    principals {
-      type        = "Service"
-      identifiers = ["cloudfront.amazonaws.com"]
-    }
-
-    actions = [
-      "s3:GetObject",
-    ]
-
-    resources = [
-      "${aws_s3_bucket.website_redirect[0].arn}/*",
-    ]
-
-    condition {
-      test     = "StringEquals"
-      variable = "AWS:SourceArn"
-      values   = [aws_cloudfront_distribution.website_cdn_redirect[0].arn]
-    }
-  }
-}
-
-resource "aws_cloudfront_origin_access_control" "website_redirect" {
-  count = var.website_domain_redirect != null ? 1 : 0
-
-  name                              = "oac-${length(var.website_domain) > 40 ? substr(var.website_domain, 0, 40) : var.website_domain}-redirect-${random_id.oac_suffix.hex}"
-  origin_access_control_origin_type = "s3"
-  signing_behavior                  = "always"
-  signing_protocol                  = "sigv4"
-}
-
+# Redirects requests for the forward domain to the main website domain
 resource "aws_cloudfront_function" "redirect" {
   count = var.website_domain_redirect != null ? 1 : 0
 
@@ -91,12 +7,21 @@ resource "aws_cloudfront_function" "redirect" {
   publish = true
   code    = <<-EOF
     function handler(event) {
-      var response = {
+      var request = event.request;
+      var parts = [];
+      for (var key in request.querystring) {
+        var entry = request.querystring[key];
+        var values = entry.multiValue ? entry.multiValue : [entry];
+        for (var i = 0; i < values.length; i++) {
+          parts.push(key + '=' + values[i].value);
+        }
+      }
+      var query = parts.length > 0 ? '?' + parts.join('&') : '';
+      return {
         statusCode: 301,
         statusDescription: 'Moved Permanently',
-        headers: { location: { value: 'https://${var.website_domain}' + event.request.uri } }
+        headers: { location: { value: 'https://${var.website_domain}' + request.uri + query } }
       };
-      return response;
     }
   EOF
 }
@@ -113,15 +38,21 @@ resource "aws_cloudfront_distribution" "website_cdn_redirect" {
   provider    = aws.us-east-1
 
   origin {
-    origin_id                = "origin-bucket-${aws_s3_bucket.website_redirect[0].id}"
-    domain_name              = aws_s3_bucket.website_redirect[0].bucket_regional_domain_name
-    origin_access_control_id = aws_cloudfront_origin_access_control.website_redirect[0].id
+    origin_id   = "origin-website-${var.website_domain}"
+    domain_name = var.website_domain
+
+    custom_origin_config {
+      http_port              = 80
+      https_port             = 443
+      origin_protocol_policy = "https-only"
+      origin_ssl_protocols   = ["TLSv1.2"]
+    }
   }
 
   default_cache_behavior {
     allowed_methods        = ["GET", "HEAD", "OPTIONS", "PATCH", "POST", "PUT", "DELETE"]
     cached_methods         = ["GET", "HEAD"]
-    target_origin_id       = "origin-bucket-${aws_s3_bucket.website_redirect[0].id}"
+    target_origin_id       = "origin-website-${var.website_domain}"
     viewer_protocol_policy = "redirect-to-https" # Redirects any HTTP request to HTTPS
     compress               = true
 
@@ -174,27 +105,3 @@ resource "aws_route53_record" "website_cdn_redirect_record" {
     evaluate_target_health = false
   }
 }
-resource "aws_s3_bucket_versioning" "website_redirect" {
-  count = var.website_domain_redirect != null ? 1 : 0
-
-  bucket = aws_s3_bucket.website_redirect[0].id
-  versioning_configuration {
-    status = "Enabled"
-  }
-}
-
-resource "aws_s3_bucket_lifecycle_configuration" "website_redirect" {
-  count = var.website_domain_redirect != null ? 1 : 0
-
-  bucket = aws_s3_bucket.website_redirect[0].id
-
-  rule {
-    id     = "delete-noncurrent-versions"
-    status = "Enabled"
-
-    noncurrent_version_expiration {
-      noncurrent_days = 30
-    }
-  }
-}
-
