@@ -51,7 +51,6 @@
     "@goldstack/infra-aws": "0.4.84",
     "@goldstack/template-static-website-aws": "0.5.118",
     "@goldstack/utils-aws-cli": "0.4.86",
-    "@goldstack/utils-aws-lambda": "0.3.99",
     "@goldstack/utils-cli": "0.3.41",
     "@goldstack/utils-config": "0.4.54",
     "@goldstack/utils-log": "0.3.44",
@@ -67,7 +66,6 @@
     "yargs": "^17"
   },
   "devDependencies": {
-    "@aws-sdk/types": "^3.975.1",
     "@goldstack/utils-package-config-generate": "0.3.36",
     "@swc/core": "^1.16.30",
     "@swc/jest": "^0.2.39",

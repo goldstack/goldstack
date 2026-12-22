@@ -83,7 +83,7 @@ Error: Error deleting Lambda Function: InvalidParameterValueException: Lambda wa
 
 In that case, simply run `yarn infra destroy [deploymentName]` again until it is successful.
 
-This applies when using Lambda@Edge routing. The default CloudFront Functions deployment does not create a Lambda@Edge function.
+This can occur for deployments created with older template versions that used Lambda@Edge routing. The default CloudFront Functions deployment does not create a Lambda@Edge function.
 
 ### CloudFront Function size limit
 

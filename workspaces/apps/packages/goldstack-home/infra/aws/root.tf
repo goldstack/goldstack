@@ -76,6 +76,17 @@ resource "aws_cloudfront_origin_access_control" "website_root" {
   signing_protocol                  = "sigv4"
 }
 
+resource "aws_cloudfront_function" "routing" {
+  name    = "${replace(var.website_domain, ".", "-")}-routing"
+  runtime = "cloudfront-js-2.0"
+  code    = var.routing_function_code
+  comment = "Next.js routing function"
+
+  lifecycle {
+    ignore_changes = [code]
+  }
+}
+
 # Creates the CloudFront distribution to serve the static website
 resource "aws_cloudfront_distribution" "website_cdn_root" {
   enabled     = true
@@ -104,7 +115,8 @@ resource "aws_cloudfront_distribution" "website_cdn_root" {
     target_origin_id = "origin-bucket-${aws_s3_bucket.website_root.id}"
 
     response_headers_policy_id = aws_cloudfront_response_headers_policy.security_headers_policy.id
-    cache_policy_id            = "658327ea-f89d-4fab-a63d-7e88639e58f6"
+    cache_policy_id            = "658327ea-f89d-4fab-a63d-7e88639e58f6" # CachingOptimized
+    origin_request_policy_id   = "88a5eaf4-2fd4-4709-b370-b4c650ea3fcf" # CORS-S3Origin
     compress                   = true
     viewer_protocol_policy     = "redirect-to-https"
   }
@@ -159,38 +171,21 @@ resource "aws_cloudfront_distribution" "website_cdn_root" {
   }
 
   # Priority 1
-  # Behaviour bypassing edge lambda
-  # Path pattern can be changed to '*' here if no dynamic routes are used
-  # This will result in a slight performance increase and decreased costs
-  ordered_cache_behavior {
-    path_pattern     = "index.html"
-    allowed_methods  = ["GET", "HEAD", "OPTIONS"]
-    cached_methods   = ["GET", "HEAD", "OPTIONS"]
-    target_origin_id = "origin-bucket-${aws_s3_bucket.website_root.id}"
-
-    response_headers_policy_id = aws_cloudfront_response_headers_policy.security_headers_policy.id
-    cache_policy_id            = "4135ea2d-6df8-44a3-9df3-4b5a84be39ad"
-    compress                   = true
-    viewer_protocol_policy     = "redirect-to-https"
-  }
-
-  # Priority 2
-  # Using edge lambda to handle dynamic paths
+  # Using CloudFront function to handle dynamic paths
   default_cache_behavior {
     allowed_methods  = ["GET", "HEAD", "OPTIONS"]
     cached_methods   = ["GET", "HEAD"]
     target_origin_id = "origin-bucket-${aws_s3_bucket.website_root.id}"
 
-    viewer_protocol_policy = "redirect-to-https"
-    compress               = true
-
+    viewer_protocol_policy     = "redirect-to-https"
     response_headers_policy_id = aws_cloudfront_response_headers_policy.security_headers_policy.id
+    compress                   = true
+    cache_policy_id            = "658327ea-f89d-4fab-a63d-7e88639e58f6" # CachingOptimized
+    origin_request_policy_id   = "88a5eaf4-2fd4-4709-b370-b4c650ea3fcf" # CORS-S3Origin
 
-    cache_policy_id = "4135ea2d-6df8-44a3-9df3-4b5a84be39ad"
-
-    lambda_function_association {
-      event_type = "origin-request"
-      lambda_arn = aws_lambda_function.edge.qualified_arn
+    function_association {
+      event_type   = "viewer-request"
+      function_arn = aws_cloudfront_function.routing.arn
     }
   }
 
@@ -228,8 +223,6 @@ resource "aws_cloudfront_distribution" "website_cdn_root" {
     ignore_changes = [
       tags,
       viewer_certificate,
-      # Ignoring this so we can update the lambda version during deployments
-      # default_cache_behavior[0].lambda_function_association,
     ]
   }
 }

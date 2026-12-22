@@ -2,7 +2,7 @@
 
 ❤️ Check out the [Goldstack Project Builder](https://goldstack.party) to use this template ❤️
 
-Goldstack's Next.js template provides a [Next.js](https://nextjs.org/) application that is deployed on AWS using the [CloudFront CDN](https://aws.amazon.com/cloudfront/) and a [CloudFront Function](https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/cloudfront-functions.html) for routing. [Lambda@Edge](https://aws.amazon.com/lambda/edge/) remains available as an alternative routing mechanism.
+Goldstack's Next.js template provides a [Next.js](https://nextjs.org/) application that is deployed on AWS using the [CloudFront CDN](https://aws.amazon.com/cloudfront/) and a [CloudFront Function](https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/cloudfront-functions.html) for routing.
 
 This template comes preloaded with all Tailwind config you need to start a project.
 
@@ -34,10 +34,9 @@ Next.js deployments set `Cache-Control` headers per file type when uploading the
 *   `*.html`: `Cache-Control: public,max-age=0,s-maxage=86400,must-revalidate`. Browsers revalidate on each request, while CloudFront can cache the HTML at the edge for up to 24 hours.
 *   All other files (favicons, manifests, images, `robots.txt`, and similar): `Cache-Control: public,max-age=3600`.
 
-The CloudFront default cache behavior uses the managed `CachingOptimized` policy so HTML is cached at the edge and served compressed, with the managed response headers policy applied to every behavior. During `yarn deploy`, the routing CloudFront Function or Lambda@Edge is updated first, and a `/*` CloudFront invalidation is created last. If the deployment state does not contain `website_cdn_root_id`, the Next.js deployment fails instead of leaving stale HTML cached at the edge.
+The CloudFront default cache behavior uses the managed `CachingOptimized` policy so HTML is cached at the edge and served compressed, with the managed response headers policy applied to every behavior. During `yarn deploy`, the routing CloudFront Function is updated first, and a `/*` CloudFront invalidation is created last. If the deployment state does not contain `website_cdn_root_id`, the Next.js deployment fails instead of leaving stale HTML cached at the edge.
 
 Existing deployments created from older template versions are not changed automatically. After upgrading Terraform so the default behavior uses `CachingOptimized`, the new headers and invalidation take effect on the next deployment.
-
 
 ## Configure
 
@@ -291,7 +290,7 @@ Goldstack's Next.js modules enable deploying Next.js applications to a serverles
 *   When standing up infrastructure for this template, a new certificate will be automatically obtained from AWS Certificate Manager. AWS has a default limit of the number of SSL certificates per account. If you are reaching this limit, you can simply make a service request with AWS to increase it.
 *   Pre-fetching does not work in some situations, for instance when statically rendering pages using `getStaticPaths`. As a workaround, we recommend not using [Link](https://nextjs.org/docs/api-reference/next/link) components for these routes and instead use vanilla `a` elements.
 *   Files added to the `public/` folder may not be served correctly. Configure the CloudFront distribution as described [here](#404-not-found-for-files-in-public-folder-1) to make the files available.
-*   Routing is handled by a CloudFront Function by default, with [Lambda@Edge](https://aws.amazon.com/lambda/edge/) available as an alternative (deploy without the `--cf-function` flag). Pages, including dynamic routes, are statically exported at build time. Adding a new route requires a new deployment, and it can take a while for the updated routing function to propagate through CloudFront. You can check the state of the CloudFront distribution in the AWS console.
+*   Routing is handled by a CloudFront Function. Pages, including dynamic routes, are statically exported at build time. Adding a new route requires a new deployment, and it can take a while for the updated routing function to propagate through CloudFront. You can check the state of the CloudFront distribution in the AWS console.
 *   The static export router assumes Next.js' default `trailingSlash: false` and an empty `basePath`. If you change either setting, you need to update `src/utils/routing/lambda.ts` accordingly.
 *   Next.js `<Image>` component is not supported, see [Next.js Image loader](https://nextjs.org/docs/basic-features/image-optimization#loader). Use `img` instead. The project is already set up to use [next-optimized-images](https://github.com/cyrilwanner/next-optimized-images) which you can [configure](https://github.com/cyrilwanner/next-optimized-images#optimization-packages) for optimising various image types.
 *   Redirect domain configured as CNAME rather than its own bucket and CloudFront distribution due to [this know limitation](https://www.reddit.com/r/aws/comments/7jyisk/https_redirect_on_s3\_bucket_access_denied_error/)
@@ -410,7 +409,7 @@ Sometimes when running `yarn infra destroy [deploymentName]` Terraform reports a
 
 In that case, simply run `yarn infra destroy [deploymentName]` again until it is successful.
 
-This applies when using Lambda@Edge routing. The default CloudFront Functions deployment does not create a Lambda@Edge function.
+This can occur for deployments created with older template versions that used Lambda@Edge routing. The default CloudFront Functions deployment does not create a Lambda@Edge function.
 
 ### CloudFront Function size limit
 
@@ -440,5 +439,4 @@ This must be resolved by raising a request with AWS as follows:
 
 Here are a number of ways how the configuration for this module can be changed to enhance security:
 
-*   When deploying with Lambda@Edge routing, you can further restrict the access rights to write log events for the `resource "aws_iam_policy" "lambda_logging"` in `infra/aws/edge.tf`: `"Resource": "arn:aws:logs:*:*:*"`.
-*   CloudFront Functions run in a restricted sandbox without access to IAM roles or network resources, so the default CloudFront Functions deployment does not create the Lambda@Edge logging policy.
+*   CloudFront Functions run in a restricted sandbox without access to IAM roles or network resources.
