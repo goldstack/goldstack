@@ -7,6 +7,7 @@ import { createS3Client } from 'mock-aws-s3-v3';
 import { join, resolve } from 'path';
 import { promisify } from 'util';
 import { AssertApplicationTest } from './tests/AssertApplicationTest';
+import { AssertNotFoundPageTest } from './tests/AssertNotFoundPageTest';
 import { AssertPackageFilesTest } from './tests/AssertPackageFilesTest';
 import { AssertRedirectTest } from './tests/AssertRedirectTest';
 import { AssertRestApiTest } from './tests/AssertRestApiTest';
@@ -80,6 +81,7 @@ export const getTemplateTests = (): TemplateTest[] => {
     new AssertRedirectTest(),
     new AssertRestApiTest(),
     new AssertApplicationTest(),
+    new AssertNotFoundPageTest(),
     new AssertSsrFilesTest(),
     new AssertSsrCachingTest(),
     new AssertWebsiteTest(),

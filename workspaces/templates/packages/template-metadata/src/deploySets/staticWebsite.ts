@@ -54,6 +54,7 @@ export const createStaticWebsiteBuildSetConfig = async (): Promise<DeploySetConf
               'infra-up',
               'deploy',
               'assert-static-website-aws-deployments',
+              'assert-not-found',
               'assert-redirect',
             ],
             packageCleanUp: ['infra-destroy', 'destroy-state-bucket'],
