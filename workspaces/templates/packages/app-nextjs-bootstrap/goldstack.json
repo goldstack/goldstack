@@ -12,8 +12,7 @@
       "configuration": {
         "hostedZoneDomain": "dev.goldstack.party",
         "websiteDomain": "app-nextjs-bootstrap-v3.templates.dev.goldstack.party",
-        "websiteDomainRedirect": "www.app-nextjs-bootstrap-v3.templates.dev.goldstack.party",
-        "defaultCacheDuration": 10
+        "websiteDomainRedirect": "www.app-nextjs-bootstrap-v3.templates.dev.goldstack.party"
       },
       "tfVersion": "1.14.7",
       "tfStateKey": "app-nextjs-bootstrap-prod-29681a140678b488eb62.tfstate"

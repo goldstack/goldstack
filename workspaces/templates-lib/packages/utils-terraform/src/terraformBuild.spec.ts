@@ -1,3 +1,4 @@
+import { validateConfig } from '@goldstack/utils-config';
 import { cd, mkdir, pwd, write } from '@goldstack/utils-sh';
 import fs from 'fs';
 import path from 'path';
@@ -406,5 +407,39 @@ variable "undefined_var" {
     expect(vars).toHaveLength(0);
 
     cd(oldDir);
+  });
+});
+
+describe('Legacy defaultCacheDuration configuration', () => {
+  it('is ignored by validation and Terraform variable generation', () => {
+    const repoRoot = path.resolve(__dirname, '../../../../..');
+    const fixturePath = path.join(
+      __dirname,
+      '__fixtures__/goldstack-with-default-cache-duration.json',
+    );
+    const schemaPath = path.join(
+      repoRoot,
+      'workspaces/templates/packages/static-website-aws/schemas/package.schema.json',
+    );
+    const packageConfig = JSON.parse(fs.readFileSync(fixturePath, 'utf8'));
+
+    expect(() =>
+      validateConfig(packageConfig, JSON.parse(fs.readFileSync(schemaPath, 'utf8'))),
+    ).not.toThrow();
+
+    const deployment = packageConfig.deployments[0];
+    const oldDir = pwd();
+    cd(path.join(repoRoot, 'workspaces/templates/packages/static-website-aws/infra/aws'));
+    try {
+      const vars = getVariablesFromHCL({
+        ...deployment.configuration,
+        awsRegion: deployment.awsRegion,
+      });
+
+      expect(vars.map(([name]) => name)).not.toContain('default_cache_duration');
+      expect(vars.map(([name]) => name)).toContain('hosted_zone_domain');
+    } finally {
+      cd(oldDir);
+    }
   });
 });

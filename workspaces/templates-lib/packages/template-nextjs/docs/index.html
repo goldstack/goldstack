@@ -157,16 +157,11 @@
           that the <em>Redirect Website Domain</em> must be configured, even if
           you do not need this functionality.
         </li>
-        <li>
-          <strong>Default Cache Duration</strong>: The number of seconds that
-          files will be cached in the AWS content delivery network. Setting this
-          to <code class="inline">120</code> for instance, would mean that,
-          unless otherwise specified, webpages and other resources will be
-          cached for 120 s. In that case, when a new version of a page is
-          deployed, it can take up to 120 s for changes to appear when accessing
-          the deployed version of the application.
-        </li>
       </ul>
+      <p>
+        Caching follows the managed CloudFront cache policies, and each deploy
+        invalidates the CDN.
+      </p>
     </div>
     <p></p>
     <ul>
@@ -1347,20 +1342,10 @@ dummy.tsx
     cached_methods   <span class="token punctuation">=</span> <span class="token punctuation">[</span><span class="token string">"GET"</span>, <span class="token string">"HEAD"</span>, <span class="token string">"OPTIONS"</span><span class="token punctuation">]</span>
     target_origin_id <span class="token punctuation">=</span> <span class="token string">"origin-bucket-<span class="token interpolation"><span class="token punctuation">$</span><span class="token punctuation">{</span>aws_s<span class="token number">3</span>_bucket<span class="token punctuation">.</span>website_root<span class="token punctuation">.</span>id<span class="token punctuation">}</span></span>"</span>
 
-    <span class="token keyword">forwarded_values</span> <span class="token punctuation">{</span>
-      query_string <span class="token punctuation">=</span> <span class="token boolean">false</span>
-      headers      <span class="token punctuation">=</span> <span class="token punctuation">[</span><span class="token string">"Origin"</span><span class="token punctuation">]</span>
-
-      cookies <span class="token punctuation">{</span>
-        forward <span class="token punctuation">=</span> <span class="token string">"none"</span>
-      <span class="token punctuation">}</span>
-    <span class="token punctuation">}</span>
-
-    min_ttl                <span class="token punctuation">=</span> <span class="token number">0</span>
-    default_ttl            <span class="token punctuation">=</span> tostring(var.default_cache_duration)
-    max_ttl                <span class="token punctuation">=</span> <span class="token number">1200</span>
-    compress               <span class="token punctuation">=</span> <span class="token boolean">true</span>
-    viewer_protocol_policy <span class="token punctuation">=</span> <span class="token string">"redirect-to-https"</span>
+    <span class="token property">cache_policy_id</span>            <span class="token punctuation">=</span> <span class="token string">"4135ea2d-6df8-44a3-9df3-4b5a84be39ad"</span> <span class="token comment"># CachingDisabled</span>
+    <span class="token property">origin_request_policy_id</span>   <span class="token punctuation">=</span> <span class="token string">"88a5eaf4-2fd4-4709-b370-b4c650ea3fcf"</span> <span class="token comment"># CORS-S3Origin</span>
+    <span class="token property">compress</span>                   <span class="token punctuation">=</span> <span class="token boolean">true</span>
+    <span class="token property">viewer_protocol_policy</span>     <span class="token punctuation">=</span> <span class="token string">"redirect-to-https"</span>
   <span class="token punctuation">}</span>
 </code></pre>
   <h3 class="heading">

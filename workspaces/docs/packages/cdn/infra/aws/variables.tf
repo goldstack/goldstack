@@ -17,8 +17,3 @@ variable "website_domain_redirect" {
   description = "Secondary domain that will redirect to the main domain"
   type        = string
 }
-
-variable "default_cache_duration" {
-  description = "Default duration for which resources will be cached"
-  type        = number
-}

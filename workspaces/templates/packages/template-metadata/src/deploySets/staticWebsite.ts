@@ -45,7 +45,6 @@ export const createStaticWebsiteBuildSetConfig = async (): Promise<DeploySetConf
                   hostedZoneDomain: 'dev.goldstack.party',
                   websiteDomain,
                   websiteDomainRedirect,
-                  defaultCacheDuration: 10,
                 },
               },
             ],

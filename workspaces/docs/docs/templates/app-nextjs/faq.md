@@ -39,20 +39,10 @@ If you would like all files in `/myfolder` provided in the folder `public/myfold
     cached_methods   = ["GET", "HEAD", "OPTIONS"]
     target_origin_id = "origin-bucket-${aws_s3_bucket.website_root.id}"
 
-    forwarded_values {
-      query_string = false
-      headers      = ["Origin"]
-
-      cookies {
-        forward = "none"
-      }
-    }
-
-    min_ttl                = 0
-    default_ttl            = tostring(var.default_cache_duration)
-    max_ttl                = 1200
-    compress               = true
-    viewer_protocol_policy = "redirect-to-https"
+    cache_policy_id            = "4135ea2d-6df8-44a3-9df3-4b5a84be39ad" # CachingDisabled
+    origin_request_policy_id   = "88a5eaf4-2fd4-4709-b370-b4c650ea3fcf" # CORS-S3Origin
+    compress                   = true
+    viewer_protocol_policy     = "redirect-to-https"
   }
 ```
 

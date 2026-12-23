@@ -45,7 +45,6 @@ export const createNextjsBootstrapBuildSetConfig = async (): Promise<DeploySetCo
                   hostedZoneDomain: 'dev.goldstack.party',
                   websiteDomain,
                   websiteDomainRedirect,
-                  defaultCacheDuration: 10,
                 },
               },
             ],

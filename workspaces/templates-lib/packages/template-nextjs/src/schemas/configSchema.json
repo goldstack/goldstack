@@ -34,12 +34,6 @@
       "title": "AWS User Name",
       "type": "string"
     },
-    "DefaultCacheDuration": {
-      "description": "Seconds resources will be cached for by default. For development sites, a good value is around 10 seconds and for production sites 60-100 seconds.",
-      "exclusiveMinimum": 0,
-      "title": "Default Cache Duraction",
-      "type": "number"
-    },
     "DeploymentName": {
       "description": "Identifier for this deployment. No spaces allowed in name.",
       "pattern": "^[^\\s]*$",
@@ -90,9 +84,6 @@
         },
         "awsUser": {
           "$ref": "#/definitions/AWSUserName"
-        },
-        "defaultCacheDuration": {
-          "$ref": "#/definitions/DefaultCacheDuration"
         },
         "environmentVariables": {
           "items": {

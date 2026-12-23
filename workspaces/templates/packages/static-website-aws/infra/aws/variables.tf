@@ -19,8 +19,3 @@ variable "website_domain_redirect" {
   default     = null
 }
 
-variable "default_cache_duration" {
-  description = "Default duration for which resources will be cached"
-  type        = number
-}
-
