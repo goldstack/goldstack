@@ -1,6 +1,6 @@
 {
   "name": "@goldstack/template-lambda-api-cli",
-  "version": "0.6.130",
+  "version": "0.6.131",
   "description": "Companion for project templates for deploying Lambdas as a REST API",
   "keywords": [
     "goldstack",
@@ -46,7 +46,7 @@
   "dependencies": {
     "@goldstack/infra": "0.4.54",
     "@goldstack/infra-aws": "0.4.84",
-    "@goldstack/template-lambda-api": "0.6.119",
+    "@goldstack/template-lambda-api": "0.6.120",
     "@goldstack/utils-aws-lambda": "0.3.99",
     "@goldstack/utils-cli": "0.3.41",
     "@goldstack/utils-config": "0.4.54",
@@ -57,8 +57,8 @@
     "@goldstack/utils-s3-deployment": "0.5.90",
     "@goldstack/utils-sh": "0.5.52",
     "@goldstack/utils-template": "0.4.55",
-    "@goldstack/utils-terraform": "0.4.106",
-    "@goldstack/utils-terraform-aws": "0.4.111",
+    "@goldstack/utils-terraform": "0.4.107",
+    "@goldstack/utils-terraform-aws": "0.4.112",
     "outmatch": "^1.0.0",
     "source-map-support": "^0.5.21",
     "yargs": "^17"

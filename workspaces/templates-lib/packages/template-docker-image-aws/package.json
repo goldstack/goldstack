@@ -1,6 +1,6 @@
 {
   "name": "@goldstack/template-docker-image-aws",
-  "version": "0.5.116",
+  "version": "0.5.117",
   "description": "Utilities for packages that are deployed as Docker Images using AWS Fargate",
   "keywords": [
     "goldstack",
@@ -57,8 +57,8 @@
     "@goldstack/utils-s3-deployment": "0.5.90",
     "@goldstack/utils-sh": "0.5.52",
     "@goldstack/utils-template": "0.4.55",
-    "@goldstack/utils-terraform": "0.4.106",
-    "@goldstack/utils-terraform-aws": "0.4.111",
+    "@goldstack/utils-terraform": "0.4.107",
+    "@goldstack/utils-terraform-aws": "0.4.112",
     "aws-sdk": "2.1693.0",
     "source-map-support": "^0.5.21",
     "yargs": "^17"

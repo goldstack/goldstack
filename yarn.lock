@@ -1872,7 +1872,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "@goldstack/app-nextjs-bootstrap@workspace:workspaces/templates/packages/app-nextjs-bootstrap"
   dependencies:
-    "@goldstack/template-nextjs": "npm:0.5.135"
+    "@goldstack/template-nextjs": "npm:0.5.136"
     "@goldstack/utils-sh": "npm:0.5.52"
     "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
@@ -1907,7 +1907,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "@goldstack/app-nextjs-tailwind@workspace:workspaces/templates/packages/app-nextjs-tailwind"
   dependencies:
-    "@goldstack/template-nextjs": "npm:0.5.135"
+    "@goldstack/template-nextjs": "npm:0.5.136"
     "@goldstack/utils-sh": "npm:0.5.52"
     "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
@@ -1943,7 +1943,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "@goldstack/app-nextjs@workspace:workspaces/templates/packages/app-nextjs"
   dependencies:
-    "@goldstack/template-nextjs": "npm:0.5.135"
+    "@goldstack/template-nextjs": "npm:0.5.136"
     "@goldstack/utils-sh": "npm:0.5.52"
     "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
@@ -2001,8 +2001,8 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "@goldstack/backup-central@workspace:workspaces/templates/packages/backup-central"
   dependencies:
-    "@goldstack/template-backup-central": "npm:0.1.30"
-    "@goldstack/template-backup-central-cli": "npm:0.1.30"
+    "@goldstack/template-backup-central": "npm:0.1.31"
+    "@goldstack/template-backup-central-cli": "npm:0.1.31"
     "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
     "@types/jest": "npm:^30.0.0"
@@ -2020,8 +2020,8 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "@goldstack/backup@workspace:workspaces/templates/packages/backup"
   dependencies:
-    "@goldstack/template-backup": "npm:0.1.29"
-    "@goldstack/template-backup-cli": "npm:0.1.29"
+    "@goldstack/template-backup": "npm:0.1.30"
+    "@goldstack/template-backup-cli": "npm:0.1.30"
     "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
     "@types/jest": "npm:^30.0.0"
@@ -2037,7 +2037,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "@goldstack/cdn@workspace:workspaces/docs/packages/cdn"
   dependencies:
-    "@goldstack/template-static-website-aws": "npm:0.5.119"
+    "@goldstack/template-static-website-aws": "npm:0.5.120"
     "@goldstack/utils-sh": "npm:0.5.52"
     "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
@@ -2057,7 +2057,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "@goldstack/docker-image-aws@workspace:workspaces/templates/packages/docker-image-aws"
   dependencies:
-    "@goldstack/template-docker-image-aws": "npm:0.5.116"
+    "@goldstack/template-docker-image-aws": "npm:0.5.117"
     "@goldstack/utils-git": "npm:0.2.33"
     "@goldstack/utils-sh": "npm:0.5.52"
     "@swc/core": "npm:^1.16.30"
@@ -2079,7 +2079,7 @@ __metadata:
   dependencies:
     "@fullstory/browser": "npm:^1.4.5"
     "@goldstack/markdown-docs": "npm:0.1.2"
-    "@goldstack/template-nextjs": "npm:0.5.135"
+    "@goldstack/template-nextjs": "npm:0.5.136"
     "@goldstack/toc-generator": "npm:0.1.2"
     "@goldstack/utils-sh": "npm:0.5.52"
     "@goldstack/utils-track": "npm:0.2.42"
@@ -2124,8 +2124,8 @@ __metadata:
   dependencies:
     "@aws-sdk/client-dynamodb": "npm:^3.1175.0"
     "@aws-sdk/lib-dynamodb": "npm:^3.1175.0"
-    "@goldstack/template-dynamodb": "npm:0.4.41"
-    "@goldstack/template-dynamodb-cli": "npm:0.6.115"
+    "@goldstack/template-dynamodb": "npm:0.4.42"
+    "@goldstack/template-dynamodb-cli": "npm:0.6.116"
     "@goldstack/utils-log": "npm:0.3.44"
     "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
@@ -2150,8 +2150,8 @@ __metadata:
   resolution: "@goldstack/email-send@workspace:workspaces/templates/packages/email-send"
   dependencies:
     "@aws-sdk/client-ses": "npm:^3.1175.0"
-    "@goldstack/template-email-send": "npm:0.4.117"
-    "@goldstack/template-email-send-cli": "npm:0.5.117"
+    "@goldstack/template-email-send": "npm:0.4.118"
+    "@goldstack/template-email-send-cli": "npm:0.5.118"
     "@goldstack/utils-sh": "npm:0.5.52"
     "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
@@ -2180,10 +2180,10 @@ __metadata:
     "@goldstack/project-repository": "npm:0.1.2"
     "@goldstack/session-repository": "npm:0.1.2"
     "@goldstack/template-build": "npm:0.1.2"
-    "@goldstack/template-lambda-http-cli": "npm:0.5.127"
+    "@goldstack/template-lambda-http-cli": "npm:0.5.128"
     "@goldstack/template-repository": "npm:0.1.2"
     "@goldstack/template-repository-bucket": "npm:0.1.2"
-    "@goldstack/template-s3": "npm:0.5.102"
+    "@goldstack/template-s3": "npm:0.5.103"
     "@goldstack/utils-log": "npm:0.3.44"
     "@goldstack/utils-package": "npm:0.4.56"
     "@goldstack/utils-project": "npm:0.4.55"
@@ -2234,8 +2234,8 @@ __metadata:
   resolution: "@goldstack/goldstack-email-send@workspace:workspaces/apps/packages/goldstack-email-send"
   dependencies:
     "@aws-sdk/client-ses": "npm:^3.1175.0"
-    "@goldstack/template-email-send": "npm:0.4.117"
-    "@goldstack/template-email-send-cli": "npm:0.5.117"
+    "@goldstack/template-email-send": "npm:0.4.118"
+    "@goldstack/template-email-send-cli": "npm:0.5.118"
     "@goldstack/utils-sh": "npm:0.5.52"
     "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
@@ -2258,8 +2258,8 @@ __metadata:
     "@goldstack/infra-aws": "npm:0.4.84"
     "@goldstack/project-config": "npm:0.1.2"
     "@goldstack/project-repository": "npm:0.1.2"
-    "@goldstack/template-metadata": "npm:0.1.23"
-    "@goldstack/template-nextjs": "npm:0.5.135"
+    "@goldstack/template-metadata": "npm:0.1.24"
+    "@goldstack/template-nextjs": "npm:0.5.136"
     "@goldstack/utils-docs-cli": "npm:0.3.28"
     "@goldstack/utils-package": "npm:0.4.56"
     "@goldstack/utils-project": "npm:0.4.55"
@@ -2307,8 +2307,8 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "@goldstack/hetzner-vps@workspace:workspaces/templates/packages/hetzner-vps"
   dependencies:
-    "@goldstack/template-hetzner-vps": "npm:0.1.93"
-    "@goldstack/template-hetzner-vps-cli": "npm:0.1.102"
+    "@goldstack/template-hetzner-vps": "npm:0.1.94"
+    "@goldstack/template-hetzner-vps-cli": "npm:0.1.103"
     "@goldstack/utils-sh": "npm:0.5.52"
     "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
@@ -2393,7 +2393,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "@goldstack/lambda-express@workspace:workspaces/templates/packages/lambda-express"
   dependencies:
-    "@goldstack/template-lambda-http-cli": "npm:0.5.127"
+    "@goldstack/template-lambda-http-cli": "npm:0.5.128"
     "@goldstack/utils-esbuild": "npm:0.5.34"
     "@jest-mock/express": "npm:^1.4.5"
     "@swc/core": "npm:^1.16.30"
@@ -2427,8 +2427,8 @@ __metadata:
   resolution: "@goldstack/lambda-node-trigger@workspace:workspaces/templates/packages/lambda-node-trigger"
   dependencies:
     "@aws-sdk/client-sqs": "npm:^3.1175.0"
-    "@goldstack/template-lambda-trigger-cli": "npm:0.1.102"
-    "@goldstack/template-sqs": "npm:0.1.89"
+    "@goldstack/template-lambda-trigger-cli": "npm:0.1.103"
+    "@goldstack/template-sqs": "npm:0.1.90"
     "@goldstack/utils-log": "npm:0.3.44"
     "@goldstack/utils-sh": "npm:0.5.52"
     "@swc/core": "npm:^1.16.30"
@@ -2451,7 +2451,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "@goldstack/lambda-python-job@workspace:workspaces/templates/packages/lambda-python-job"
   dependencies:
-    "@goldstack/template-lambda-trigger-cli": "npm:0.1.102"
+    "@goldstack/template-lambda-trigger-cli": "npm:0.1.103"
     "@goldstack/utils-log": "npm:0.3.44"
     "@goldstack/utils-sh": "npm:0.5.52"
     "@swc/core": "npm:^1.16.30"
@@ -2676,8 +2676,8 @@ __metadata:
   resolution: "@goldstack/project-package-bucket@workspace:workspaces/templates-management/packages/project-package-bucket"
   dependencies:
     "@aws-sdk/client-s3": "npm:^3.1175.0"
-    "@goldstack/template-s3": "npm:0.5.102"
-    "@goldstack/template-s3-cli": "npm:0.6.127"
+    "@goldstack/template-s3": "npm:0.5.103"
+    "@goldstack/template-s3-cli": "npm:0.6.128"
     "@goldstack/utils-sh": "npm:0.5.52"
     "@smithy/smithy-client": "npm:^4.15.2"
     "@smithy/types": "npm:^4.20.0"
@@ -2698,8 +2698,8 @@ __metadata:
   resolution: "@goldstack/project-repository-bucket@workspace:workspaces/templates-management/packages/project-repository-bucket"
   dependencies:
     "@aws-sdk/client-s3": "npm:^3.1175.0"
-    "@goldstack/template-s3": "npm:0.5.102"
-    "@goldstack/template-s3-cli": "npm:0.6.127"
+    "@goldstack/template-s3": "npm:0.5.103"
+    "@goldstack/template-s3-cli": "npm:0.6.128"
     "@goldstack/utils-sh": "npm:0.5.52"
     "@smithy/smithy-client": "npm:^4.15.2"
     "@smithy/types": "npm:^4.20.0"
@@ -2750,8 +2750,8 @@ __metadata:
   resolution: "@goldstack/s3@workspace:workspaces/templates/packages/s3"
   dependencies:
     "@aws-sdk/client-s3": "npm:^3.1175.0"
-    "@goldstack/template-s3": "npm:0.5.102"
-    "@goldstack/template-s3-cli": "npm:0.6.127"
+    "@goldstack/template-s3": "npm:0.5.103"
+    "@goldstack/template-s3-cli": "npm:0.6.128"
     "@smithy/smithy-client": "npm:^4.15.2"
     "@smithy/types": "npm:^4.20.0"
     "@swc/core": "npm:^1.16.30"
@@ -2769,7 +2769,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "@goldstack/server-go@workspace:workspaces/templates/packages/lambda-go-gin"
   dependencies:
-    "@goldstack/template-lambda-http-cli": "npm:0.5.127"
+    "@goldstack/template-lambda-http-cli": "npm:0.5.128"
     "@swc/core": "npm:^1.16.30"
     "@types/jest": "npm:^30.0.0"
     "@types/node": "npm:^25.0.3"
@@ -2783,8 +2783,8 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "@goldstack/server-side-rendering@workspace:workspaces/templates/packages/server-side-rendering"
   dependencies:
-    "@goldstack/template-ssr": "npm:0.3.135"
-    "@goldstack/template-ssr-cli": "npm:0.3.146"
+    "@goldstack/template-ssr": "npm:0.3.136"
+    "@goldstack/template-ssr-cli": "npm:0.3.147"
     "@goldstack/utils-aws-http-api-local": "npm:0.3.109"
     "@goldstack/utils-esbuild": "npm:0.5.34"
     "@jest-mock/express": "npm:^1.4.5"
@@ -2831,7 +2831,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "@goldstack/serverless-api@workspace:workspaces/templates/packages/serverless-api"
   dependencies:
-    "@goldstack/template-lambda-api-cli": "npm:0.6.130"
+    "@goldstack/template-lambda-api-cli": "npm:0.6.131"
     "@goldstack/utils-aws-http-api-local": "npm:0.3.109"
     "@goldstack/utils-esbuild": "npm:0.5.34"
     "@jest-mock/express": "npm:^1.4.5"
@@ -2862,8 +2862,8 @@ __metadata:
   resolution: "@goldstack/session-repository-bucket@workspace:workspaces/templates-management/packages/session-repository-bucket"
   dependencies:
     "@aws-sdk/client-s3": "npm:^3.1175.0"
-    "@goldstack/template-s3": "npm:0.5.102"
-    "@goldstack/template-s3-cli": "npm:0.6.127"
+    "@goldstack/template-s3": "npm:0.5.103"
+    "@goldstack/template-s3-cli": "npm:0.6.128"
     "@goldstack/utils-sh": "npm:0.5.52"
     "@smithy/smithy-client": "npm:^4.15.2"
     "@smithy/types": "npm:^4.20.0"
@@ -2909,7 +2909,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "@goldstack/static-website-aws@workspace:workspaces/templates/packages/static-website-aws"
   dependencies:
-    "@goldstack/template-static-website-aws": "npm:0.5.119"
+    "@goldstack/template-static-website-aws": "npm:0.5.120"
     "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
     "@types/gulp": "npm:^4.0.17"
@@ -2930,20 +2930,20 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@goldstack/template-backup-central-cli@npm:0.1.30, @goldstack/template-backup-central-cli@workspace:workspaces/templates-lib/packages/template-backup-central-cli":
+"@goldstack/template-backup-central-cli@npm:0.1.31, @goldstack/template-backup-central-cli@workspace:workspaces/templates-lib/packages/template-backup-central-cli":
   version: 0.0.0-use.local
   resolution: "@goldstack/template-backup-central-cli@workspace:workspaces/templates-lib/packages/template-backup-central-cli"
   dependencies:
     "@goldstack/infra": "npm:0.4.54"
-    "@goldstack/template-backup-central": "npm:0.1.30"
-    "@goldstack/template-backup-cli": "npm:0.1.29"
+    "@goldstack/template-backup-central": "npm:0.1.31"
+    "@goldstack/template-backup-cli": "npm:0.1.30"
     "@goldstack/utils-cli": "npm:0.3.41"
     "@goldstack/utils-log": "npm:0.3.44"
     "@goldstack/utils-package": "npm:0.4.56"
     "@goldstack/utils-package-config-generate": "npm:0.3.36"
     "@goldstack/utils-sh": "npm:0.5.52"
-    "@goldstack/utils-terraform": "npm:0.4.106"
-    "@goldstack/utils-terraform-aws": "npm:0.4.111"
+    "@goldstack/utils-terraform": "npm:0.4.107"
+    "@goldstack/utils-terraform-aws": "npm:0.4.112"
     "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
     "@types/jest": "npm:^30.0.0"
@@ -2960,7 +2960,7 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@goldstack/template-backup-central@npm:0.1.30, @goldstack/template-backup-central@workspace:workspaces/templates-lib/packages/template-backup-central":
+"@goldstack/template-backup-central@npm:0.1.31, @goldstack/template-backup-central@workspace:workspaces/templates-lib/packages/template-backup-central":
   version: 0.0.0-use.local
   resolution: "@goldstack/template-backup-central@workspace:workspaces/templates-lib/packages/template-backup-central"
   dependencies:
@@ -2968,7 +2968,7 @@ __metadata:
     "@goldstack/infra-aws": "npm:0.4.84"
     "@goldstack/utils-package": "npm:0.4.56"
     "@goldstack/utils-package-config-generate": "npm:0.3.36"
-    "@goldstack/utils-terraform": "npm:0.4.106"
+    "@goldstack/utils-terraform": "npm:0.4.107"
     "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
     "@types/jest": "npm:^30.0.0"
@@ -2980,21 +2980,21 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@goldstack/template-backup-cli@npm:0.1.29, @goldstack/template-backup-cli@workspace:workspaces/templates-lib/packages/template-backup-cli":
+"@goldstack/template-backup-cli@npm:0.1.30, @goldstack/template-backup-cli@workspace:workspaces/templates-lib/packages/template-backup-cli":
   version: 0.0.0-use.local
   resolution: "@goldstack/template-backup-cli@workspace:workspaces/templates-lib/packages/template-backup-cli"
   dependencies:
     "@aws-sdk/client-backup": "npm:^3.1175.0"
     "@goldstack/infra": "npm:0.4.54"
     "@goldstack/infra-aws": "npm:0.4.84"
-    "@goldstack/template-backup": "npm:0.1.29"
+    "@goldstack/template-backup": "npm:0.1.30"
     "@goldstack/utils-cli": "npm:0.3.41"
     "@goldstack/utils-log": "npm:0.3.44"
     "@goldstack/utils-package": "npm:0.4.56"
     "@goldstack/utils-package-config-generate": "npm:0.3.36"
     "@goldstack/utils-sh": "npm:0.5.52"
-    "@goldstack/utils-terraform": "npm:0.4.106"
-    "@goldstack/utils-terraform-aws": "npm:0.4.111"
+    "@goldstack/utils-terraform": "npm:0.4.107"
+    "@goldstack/utils-terraform-aws": "npm:0.4.112"
     "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
     "@types/jest": "npm:^30.0.0"
@@ -3011,7 +3011,7 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@goldstack/template-backup@npm:0.1.29, @goldstack/template-backup@workspace:workspaces/templates-lib/packages/template-backup":
+"@goldstack/template-backup@npm:0.1.30, @goldstack/template-backup@workspace:workspaces/templates-lib/packages/template-backup":
   version: 0.0.0-use.local
   resolution: "@goldstack/template-backup@workspace:workspaces/templates-lib/packages/template-backup"
   dependencies:
@@ -3019,7 +3019,7 @@ __metadata:
     "@goldstack/infra-aws": "npm:0.4.84"
     "@goldstack/utils-package": "npm:0.4.56"
     "@goldstack/utils-package-config-generate": "npm:0.3.36"
-    "@goldstack/utils-terraform": "npm:0.4.106"
+    "@goldstack/utils-terraform": "npm:0.4.107"
     "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
     "@types/jest": "npm:^30.0.0"
@@ -3083,7 +3083,7 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@goldstack/template-docker-image-aws@npm:0.5.116, @goldstack/template-docker-image-aws@workspace:workspaces/templates-lib/packages/template-docker-image-aws":
+"@goldstack/template-docker-image-aws@npm:0.5.117, @goldstack/template-docker-image-aws@workspace:workspaces/templates-lib/packages/template-docker-image-aws":
   version: 0.0.0-use.local
   resolution: "@goldstack/template-docker-image-aws@workspace:workspaces/templates-lib/packages/template-docker-image-aws"
   dependencies:
@@ -3101,8 +3101,8 @@ __metadata:
     "@goldstack/utils-s3-deployment": "npm:0.5.90"
     "@goldstack/utils-sh": "npm:0.5.52"
     "@goldstack/utils-template": "npm:0.4.55"
-    "@goldstack/utils-terraform": "npm:0.4.106"
-    "@goldstack/utils-terraform-aws": "npm:0.4.111"
+    "@goldstack/utils-terraform": "npm:0.4.107"
+    "@goldstack/utils-terraform-aws": "npm:0.4.112"
     "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
     "@types/jest": "npm:^30.0.0"
@@ -3122,20 +3122,20 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@goldstack/template-dynamodb-cli@npm:0.6.115, @goldstack/template-dynamodb-cli@workspace:workspaces/templates-lib/packages/template-dynamodb-cli":
+"@goldstack/template-dynamodb-cli@npm:0.6.116, @goldstack/template-dynamodb-cli@workspace:workspaces/templates-lib/packages/template-dynamodb-cli":
   version: 0.0.0-use.local
   resolution: "@goldstack/template-dynamodb-cli@workspace:workspaces/templates-lib/packages/template-dynamodb-cli"
   dependencies:
     "@aws-sdk/client-dynamodb": "npm:^3.1175.0"
-    "@goldstack/template-dynamodb": "npm:0.4.41"
+    "@goldstack/template-dynamodb": "npm:0.4.42"
     "@goldstack/utils-cli": "npm:0.3.41"
     "@goldstack/utils-log": "npm:0.3.44"
     "@goldstack/utils-package": "npm:0.4.56"
     "@goldstack/utils-package-config": "npm:0.4.56"
     "@goldstack/utils-package-config-generate": "npm:0.3.36"
     "@goldstack/utils-sh": "npm:0.5.52"
-    "@goldstack/utils-terraform": "npm:0.4.106"
-    "@goldstack/utils-terraform-aws": "npm:0.4.111"
+    "@goldstack/utils-terraform": "npm:0.4.107"
+    "@goldstack/utils-terraform-aws": "npm:0.4.112"
     "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
     "@types/jest": "npm:^30.0.0"
@@ -3154,7 +3154,7 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@goldstack/template-dynamodb@npm:0.4.41, @goldstack/template-dynamodb@workspace:workspaces/templates-lib/packages/template-dynamodb":
+"@goldstack/template-dynamodb@npm:0.4.42, @goldstack/template-dynamodb@workspace:workspaces/templates-lib/packages/template-dynamodb":
   version: 0.0.0-use.local
   resolution: "@goldstack/template-dynamodb@workspace:workspaces/templates-lib/packages/template-dynamodb"
   dependencies:
@@ -3170,7 +3170,7 @@ __metadata:
     "@goldstack/utils-package-config-embedded": "npm:0.5.57"
     "@goldstack/utils-package-config-generate": "npm:0.3.36"
     "@goldstack/utils-sh": "npm:0.5.52"
-    "@goldstack/utils-terraform": "npm:0.4.106"
+    "@goldstack/utils-terraform": "npm:0.4.107"
     "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
     "@types/jest": "npm:^30.0.0"
@@ -3189,17 +3189,17 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@goldstack/template-email-send-cli@npm:0.5.117, @goldstack/template-email-send-cli@workspace:workspaces/templates-lib/packages/template-email-send-cli":
+"@goldstack/template-email-send-cli@npm:0.5.118, @goldstack/template-email-send-cli@workspace:workspaces/templates-lib/packages/template-email-send-cli":
   version: 0.0.0-use.local
   resolution: "@goldstack/template-email-send-cli@workspace:workspaces/templates-lib/packages/template-email-send-cli"
   dependencies:
-    "@goldstack/template-email-send": "npm:0.4.117"
+    "@goldstack/template-email-send": "npm:0.4.118"
     "@goldstack/utils-cli": "npm:0.3.41"
     "@goldstack/utils-package": "npm:0.4.56"
     "@goldstack/utils-package-config": "npm:0.4.56"
     "@goldstack/utils-package-config-generate": "npm:0.3.36"
-    "@goldstack/utils-terraform": "npm:0.4.106"
-    "@goldstack/utils-terraform-aws": "npm:0.4.111"
+    "@goldstack/utils-terraform": "npm:0.4.107"
+    "@goldstack/utils-terraform-aws": "npm:0.4.112"
     "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
     "@types/jest": "npm:^30.0.0"
@@ -3217,7 +3217,7 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@goldstack/template-email-send@npm:0.4.117, @goldstack/template-email-send@workspace:workspaces/templates-lib/packages/template-email-send":
+"@goldstack/template-email-send@npm:0.4.118, @goldstack/template-email-send@workspace:workspaces/templates-lib/packages/template-email-send":
   version: 0.0.0-use.local
   resolution: "@goldstack/template-email-send@workspace:workspaces/templates-lib/packages/template-email-send"
   dependencies:
@@ -3231,8 +3231,8 @@ __metadata:
     "@goldstack/utils-package": "npm:0.4.56"
     "@goldstack/utils-package-config-embedded": "npm:0.5.57"
     "@goldstack/utils-package-config-generate": "npm:0.3.36"
-    "@goldstack/utils-terraform": "npm:0.4.106"
-    "@goldstack/utils-terraform-aws": "npm:0.4.111"
+    "@goldstack/utils-terraform": "npm:0.4.107"
+    "@goldstack/utils-terraform-aws": "npm:0.4.112"
     "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
     "@types/jest": "npm:^30.0.0"
@@ -3248,7 +3248,7 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@goldstack/template-hetzner-vps-cli@npm:0.1.102, @goldstack/template-hetzner-vps-cli@workspace:workspaces/templates-lib/packages/template-hetzner-vps-cli":
+"@goldstack/template-hetzner-vps-cli@npm:0.1.103, @goldstack/template-hetzner-vps-cli@workspace:workspaces/templates-lib/packages/template-hetzner-vps-cli":
   version: 0.0.0-use.local
   resolution: "@goldstack/template-hetzner-vps-cli@workspace:workspaces/templates-lib/packages/template-hetzner-vps-cli"
   dependencies:
@@ -3256,7 +3256,7 @@ __metadata:
     "@aws-sdk/client-s3": "npm:^3.1175.0"
     "@aws-sdk/s3-request-presigner": "npm:^3.1175.0"
     "@goldstack/infra-aws": "npm:0.4.84"
-    "@goldstack/template-hetzner-vps": "npm:0.1.93"
+    "@goldstack/template-hetzner-vps": "npm:0.1.94"
     "@goldstack/utils-cli": "npm:0.3.41"
     "@goldstack/utils-log": "npm:0.3.44"
     "@goldstack/utils-package": "npm:0.4.56"
@@ -3264,9 +3264,9 @@ __metadata:
     "@goldstack/utils-package-config-generate": "npm:0.3.36"
     "@goldstack/utils-s3-deployment": "npm:0.5.90"
     "@goldstack/utils-sh": "npm:0.5.52"
-    "@goldstack/utils-terraform": "npm:0.4.106"
-    "@goldstack/utils-terraform-aws": "npm:0.4.111"
-    "@goldstack/utils-terraform-hetzner": "npm:0.1.90"
+    "@goldstack/utils-terraform": "npm:0.4.107"
+    "@goldstack/utils-terraform-aws": "npm:0.4.112"
+    "@goldstack/utils-terraform-hetzner": "npm:0.1.91"
     "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
     "@types/jest": "npm:^30.0.0"
@@ -3284,7 +3284,7 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@goldstack/template-hetzner-vps@npm:0.1.93, @goldstack/template-hetzner-vps@workspace:workspaces/templates-lib/packages/template-hetzner-vps":
+"@goldstack/template-hetzner-vps@npm:0.1.94, @goldstack/template-hetzner-vps@workspace:workspaces/templates-lib/packages/template-hetzner-vps":
   version: 0.0.0-use.local
   resolution: "@goldstack/template-hetzner-vps@workspace:workspaces/templates-lib/packages/template-hetzner-vps"
   dependencies:
@@ -3298,8 +3298,8 @@ __metadata:
     "@goldstack/utils-package": "npm:0.4.56"
     "@goldstack/utils-package-config-embedded": "npm:0.5.57"
     "@goldstack/utils-package-config-generate": "npm:0.3.36"
-    "@goldstack/utils-terraform": "npm:0.4.106"
-    "@goldstack/utils-terraform-aws": "npm:0.4.111"
+    "@goldstack/utils-terraform": "npm:0.4.107"
+    "@goldstack/utils-terraform-aws": "npm:0.4.112"
     "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
     "@types/jest": "npm:^30.0.0"
@@ -3313,13 +3313,13 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@goldstack/template-lambda-api-cli@npm:0.6.130, @goldstack/template-lambda-api-cli@workspace:workspaces/templates-lib/packages/template-lambda-api-cli":
+"@goldstack/template-lambda-api-cli@npm:0.6.131, @goldstack/template-lambda-api-cli@workspace:workspaces/templates-lib/packages/template-lambda-api-cli":
   version: 0.0.0-use.local
   resolution: "@goldstack/template-lambda-api-cli@workspace:workspaces/templates-lib/packages/template-lambda-api-cli"
   dependencies:
     "@goldstack/infra": "npm:0.4.54"
     "@goldstack/infra-aws": "npm:0.4.84"
-    "@goldstack/template-lambda-api": "npm:0.6.119"
+    "@goldstack/template-lambda-api": "npm:0.6.120"
     "@goldstack/utils-aws-lambda": "npm:0.3.99"
     "@goldstack/utils-cli": "npm:0.3.41"
     "@goldstack/utils-config": "npm:0.4.54"
@@ -3331,8 +3331,8 @@ __metadata:
     "@goldstack/utils-s3-deployment": "npm:0.5.90"
     "@goldstack/utils-sh": "npm:0.5.52"
     "@goldstack/utils-template": "npm:0.4.55"
-    "@goldstack/utils-terraform": "npm:0.4.106"
-    "@goldstack/utils-terraform-aws": "npm:0.4.111"
+    "@goldstack/utils-terraform": "npm:0.4.107"
+    "@goldstack/utils-terraform-aws": "npm:0.4.112"
     "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
     "@types/aws-lambda": "npm:^8.10.159"
@@ -3354,7 +3354,7 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@goldstack/template-lambda-api@npm:0.6.119, @goldstack/template-lambda-api@workspace:workspaces/templates-lib/packages/template-lambda-api":
+"@goldstack/template-lambda-api@npm:0.6.120, @goldstack/template-lambda-api@workspace:workspaces/templates-lib/packages/template-lambda-api":
   version: 0.0.0-use.local
   resolution: "@goldstack/template-lambda-api@workspace:workspaces/templates-lib/packages/template-lambda-api"
   dependencies:
@@ -3363,7 +3363,7 @@ __metadata:
     "@goldstack/utils-aws-lambda": "npm:0.3.99"
     "@goldstack/utils-package": "npm:0.4.56"
     "@goldstack/utils-package-config-generate": "npm:0.3.36"
-    "@goldstack/utils-terraform": "npm:0.4.106"
+    "@goldstack/utils-terraform": "npm:0.4.107"
     "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
     "@types/aws-lambda": "npm:^8.10.159"
@@ -3380,7 +3380,7 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@goldstack/template-lambda-cli@npm:0.1.97, @goldstack/template-lambda-cli@workspace:workspaces/templates-lib/packages/template-lambda-cli":
+"@goldstack/template-lambda-cli@npm:0.1.98, @goldstack/template-lambda-cli@workspace:workspaces/templates-lib/packages/template-lambda-cli":
   version: 0.0.0-use.local
   resolution: "@goldstack/template-lambda-cli@workspace:workspaces/templates-lib/packages/template-lambda-cli"
   dependencies:
@@ -3394,8 +3394,8 @@ __metadata:
     "@goldstack/utils-package-config": "npm:0.4.56"
     "@goldstack/utils-package-config-generate": "npm:0.3.36"
     "@goldstack/utils-template": "npm:0.4.55"
-    "@goldstack/utils-terraform": "npm:0.4.106"
-    "@goldstack/utils-terraform-aws": "npm:0.4.111"
+    "@goldstack/utils-terraform": "npm:0.4.107"
+    "@goldstack/utils-terraform-aws": "npm:0.4.112"
     "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
     "@types/jest": "npm:^30.0.0"
@@ -3414,13 +3414,13 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@goldstack/template-lambda-http-cli@npm:0.5.127, @goldstack/template-lambda-http-cli@workspace:workspaces/templates-lib/packages/template-lambda-http-cli":
+"@goldstack/template-lambda-http-cli@npm:0.5.128, @goldstack/template-lambda-http-cli@workspace:workspaces/templates-lib/packages/template-lambda-http-cli":
   version: 0.0.0-use.local
   resolution: "@goldstack/template-lambda-http-cli@workspace:workspaces/templates-lib/packages/template-lambda-http-cli"
   dependencies:
     "@goldstack/infra": "npm:0.4.54"
     "@goldstack/infra-aws": "npm:0.4.84"
-    "@goldstack/template-lambda-cli": "npm:0.1.97"
+    "@goldstack/template-lambda-cli": "npm:0.1.98"
     "@goldstack/utils-aws-lambda": "npm:0.3.99"
     "@goldstack/utils-cli": "npm:0.3.41"
     "@goldstack/utils-config": "npm:0.4.54"
@@ -3429,8 +3429,8 @@ __metadata:
     "@goldstack/utils-package-config": "npm:0.4.56"
     "@goldstack/utils-package-config-generate": "npm:0.3.36"
     "@goldstack/utils-template": "npm:0.4.55"
-    "@goldstack/utils-terraform": "npm:0.4.106"
-    "@goldstack/utils-terraform-aws": "npm:0.4.111"
+    "@goldstack/utils-terraform": "npm:0.4.107"
+    "@goldstack/utils-terraform-aws": "npm:0.4.112"
     "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
     "@types/jest": "npm:^30.0.0"
@@ -3449,14 +3449,14 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@goldstack/template-lambda-trigger-cli@npm:0.1.102, @goldstack/template-lambda-trigger-cli@workspace:workspaces/templates-lib/packages/template-lambda-trigger-cli":
+"@goldstack/template-lambda-trigger-cli@npm:0.1.103, @goldstack/template-lambda-trigger-cli@workspace:workspaces/templates-lib/packages/template-lambda-trigger-cli":
   version: 0.0.0-use.local
   resolution: "@goldstack/template-lambda-trigger-cli@workspace:workspaces/templates-lib/packages/template-lambda-trigger-cli"
   dependencies:
     "@goldstack/infra": "npm:0.4.54"
     "@goldstack/infra-aws": "npm:0.4.84"
-    "@goldstack/template-lambda-cli": "npm:0.1.97"
-    "@goldstack/template-sqs": "npm:0.1.89"
+    "@goldstack/template-lambda-cli": "npm:0.1.98"
+    "@goldstack/template-sqs": "npm:0.1.90"
     "@goldstack/utils-aws-lambda": "npm:0.3.99"
     "@goldstack/utils-cli": "npm:0.3.41"
     "@goldstack/utils-config": "npm:0.4.54"
@@ -3465,8 +3465,8 @@ __metadata:
     "@goldstack/utils-package-config": "npm:0.4.56"
     "@goldstack/utils-package-config-generate": "npm:0.3.36"
     "@goldstack/utils-template": "npm:0.4.55"
-    "@goldstack/utils-terraform": "npm:0.4.106"
-    "@goldstack/utils-terraform-aws": "npm:0.4.111"
+    "@goldstack/utils-terraform": "npm:0.4.107"
+    "@goldstack/utils-terraform-aws": "npm:0.4.112"
     "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
     "@types/jest": "npm:^30.0.0"
@@ -3495,12 +3495,12 @@ __metadata:
     "@goldstack/project-build": "npm:0.1.2"
     "@goldstack/project-install": "npm:0.1.2"
     "@goldstack/template-build-set": "npm:0.1.2"
-    "@goldstack/template-docker-image-aws": "npm:0.5.116"
-    "@goldstack/template-metadata": "npm:0.1.23"
+    "@goldstack/template-docker-image-aws": "npm:0.5.117"
+    "@goldstack/template-metadata": "npm:0.1.24"
     "@goldstack/template-repository": "npm:0.1.2"
     "@goldstack/template-repository-bucket": "npm:0.1.2"
-    "@goldstack/template-s3": "npm:0.5.102"
-    "@goldstack/template-static-website-aws": "npm:0.5.119"
+    "@goldstack/template-s3": "npm:0.5.103"
+    "@goldstack/template-static-website-aws": "npm:0.5.120"
     "@goldstack/utils-cli": "npm:0.3.41"
     "@goldstack/utils-config": "npm:0.4.54"
     "@goldstack/utils-git": "npm:0.2.33"
@@ -3526,7 +3526,7 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@goldstack/template-metadata@npm:0.1.23, @goldstack/template-metadata@workspace:workspaces/templates/packages/template-metadata":
+"@goldstack/template-metadata@npm:0.1.24, @goldstack/template-metadata@workspace:workspaces/templates/packages/template-metadata":
   version: 0.0.0-use.local
   resolution: "@goldstack/template-metadata@workspace:workspaces/templates/packages/template-metadata"
   dependencies:
@@ -3542,13 +3542,13 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@goldstack/template-nextjs@npm:0.5.135, @goldstack/template-nextjs@workspace:workspaces/templates-lib/packages/template-nextjs":
+"@goldstack/template-nextjs@npm:0.5.136, @goldstack/template-nextjs@workspace:workspaces/templates-lib/packages/template-nextjs":
   version: 0.0.0-use.local
   resolution: "@goldstack/template-nextjs@workspace:workspaces/templates-lib/packages/template-nextjs"
   dependencies:
     "@goldstack/infra": "npm:0.4.54"
     "@goldstack/infra-aws": "npm:0.4.84"
-    "@goldstack/template-static-website-aws": "npm:0.5.119"
+    "@goldstack/template-static-website-aws": "npm:0.5.120"
     "@goldstack/utils-aws-cli": "npm:0.4.86"
     "@goldstack/utils-cli": "npm:0.3.41"
     "@goldstack/utils-config": "npm:0.4.54"
@@ -3559,7 +3559,7 @@ __metadata:
     "@goldstack/utils-s3-deployment": "npm:0.5.90"
     "@goldstack/utils-sh": "npm:0.5.52"
     "@goldstack/utils-template": "npm:0.4.55"
-    "@goldstack/utils-terraform": "npm:0.4.106"
+    "@goldstack/utils-terraform": "npm:0.4.107"
     "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
     "@types/glob": "npm:^8.1.0"
@@ -3586,8 +3586,8 @@ __metadata:
   resolution: "@goldstack/template-repository-bucket@workspace:workspaces/templates-management/packages/template-repository-bucket"
   dependencies:
     "@aws-sdk/client-s3": "npm:^3.1175.0"
-    "@goldstack/template-s3": "npm:0.5.102"
-    "@goldstack/template-s3-cli": "npm:0.6.127"
+    "@goldstack/template-s3": "npm:0.5.103"
+    "@goldstack/template-s3-cli": "npm:0.6.128"
     "@goldstack/utils-sh": "npm:0.5.52"
     "@smithy/smithy-client": "npm:^4.15.2"
     "@smithy/types": "npm:^4.20.0"
@@ -3628,11 +3628,11 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@goldstack/template-s3-cli@npm:0.6.127, @goldstack/template-s3-cli@workspace:workspaces/templates-lib/packages/template-s3-cli":
+"@goldstack/template-s3-cli@npm:0.6.128, @goldstack/template-s3-cli@workspace:workspaces/templates-lib/packages/template-s3-cli":
   version: 0.0.0-use.local
   resolution: "@goldstack/template-s3-cli@workspace:workspaces/templates-lib/packages/template-s3-cli"
   dependencies:
-    "@goldstack/template-s3": "npm:0.5.102"
+    "@goldstack/template-s3": "npm:0.5.103"
     "@goldstack/utils-cli": "npm:0.3.41"
     "@goldstack/utils-docker": "npm:0.4.54"
     "@goldstack/utils-log": "npm:0.3.44"
@@ -3642,8 +3642,8 @@ __metadata:
     "@goldstack/utils-s3-deployment": "npm:0.5.90"
     "@goldstack/utils-sh": "npm:0.5.52"
     "@goldstack/utils-template": "npm:0.4.55"
-    "@goldstack/utils-terraform": "npm:0.4.106"
-    "@goldstack/utils-terraform-aws": "npm:0.4.111"
+    "@goldstack/utils-terraform": "npm:0.4.107"
+    "@goldstack/utils-terraform-aws": "npm:0.4.112"
     "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
     "@types/jest": "npm:^30.0.0"
@@ -3661,7 +3661,7 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@goldstack/template-s3@npm:0.5.102, @goldstack/template-s3@workspace:workspaces/templates-lib/packages/template-s3":
+"@goldstack/template-s3@npm:0.5.103, @goldstack/template-s3@workspace:workspaces/templates-lib/packages/template-s3":
   version: 0.0.0-use.local
   resolution: "@goldstack/template-s3@workspace:workspaces/templates-lib/packages/template-s3"
   dependencies:
@@ -3677,7 +3677,7 @@ __metadata:
     "@goldstack/utils-package-config-embedded": "npm:0.5.57"
     "@goldstack/utils-package-config-generate": "npm:0.3.36"
     "@goldstack/utils-template": "npm:0.4.55"
-    "@goldstack/utils-terraform": "npm:0.4.106"
+    "@goldstack/utils-terraform": "npm:0.4.107"
     "@smithy/smithy-client": "npm:^4.15.2"
     "@smithy/types": "npm:^4.20.0"
     "@swc/core": "npm:^1.16.30"
@@ -3694,7 +3694,7 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@goldstack/template-sqs@npm:0.1.89, @goldstack/template-sqs@workspace:workspaces/templates-lib/packages/template-sqs":
+"@goldstack/template-sqs@npm:0.1.90, @goldstack/template-sqs@workspace:workspaces/templates-lib/packages/template-sqs":
   version: 0.0.0-use.local
   resolution: "@goldstack/template-sqs@workspace:workspaces/templates-lib/packages/template-sqs"
   dependencies:
@@ -3709,8 +3709,8 @@ __metadata:
     "@goldstack/utils-package": "npm:0.4.56"
     "@goldstack/utils-package-config-embedded": "npm:0.5.57"
     "@goldstack/utils-package-config-generate": "npm:0.3.36"
-    "@goldstack/utils-terraform": "npm:0.4.106"
-    "@goldstack/utils-terraform-aws": "npm:0.4.111"
+    "@goldstack/utils-terraform": "npm:0.4.107"
+    "@goldstack/utils-terraform-aws": "npm:0.4.112"
     "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
     "@types/jest": "npm:^30.0.0"
@@ -3726,15 +3726,15 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@goldstack/template-ssr-cli@npm:0.3.146, @goldstack/template-ssr-cli@workspace:workspaces/templates-lib/packages/template-ssr-cli":
+"@goldstack/template-ssr-cli@npm:0.3.147, @goldstack/template-ssr-cli@workspace:workspaces/templates-lib/packages/template-ssr-cli":
   version: 0.0.0-use.local
   resolution: "@goldstack/template-ssr-cli@workspace:workspaces/templates-lib/packages/template-ssr-cli"
   dependencies:
     "@goldstack/infra": "npm:0.4.54"
     "@goldstack/infra-aws": "npm:0.4.84"
-    "@goldstack/template-ssr": "npm:0.3.135"
-    "@goldstack/template-ssr-server": "npm:0.3.133"
-    "@goldstack/template-ssr-server-compile-bundle": "npm:0.3.130"
+    "@goldstack/template-ssr": "npm:0.3.136"
+    "@goldstack/template-ssr-server": "npm:0.3.134"
+    "@goldstack/template-ssr-server-compile-bundle": "npm:0.3.131"
     "@goldstack/utils-aws-cli": "npm:0.4.86"
     "@goldstack/utils-aws-lambda": "npm:0.3.99"
     "@goldstack/utils-cli": "npm:0.3.41"
@@ -3746,8 +3746,8 @@ __metadata:
     "@goldstack/utils-s3-deployment": "npm:0.5.90"
     "@goldstack/utils-sh": "npm:0.5.52"
     "@goldstack/utils-template": "npm:0.4.55"
-    "@goldstack/utils-terraform": "npm:0.4.106"
-    "@goldstack/utils-terraform-aws": "npm:0.4.111"
+    "@goldstack/utils-terraform": "npm:0.4.107"
+    "@goldstack/utils-terraform-aws": "npm:0.4.112"
     "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
     "@types/jest": "npm:^30.0.0"
@@ -3763,7 +3763,7 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@goldstack/template-ssr-server-compile-bundle@npm:0.3.130, @goldstack/template-ssr-server-compile-bundle@workspace:workspaces/templates-lib/packages/template-ssr-server-compile-bundle":
+"@goldstack/template-ssr-server-compile-bundle@npm:0.3.131, @goldstack/template-ssr-server-compile-bundle@workspace:workspaces/templates-lib/packages/template-ssr-server-compile-bundle":
   version: 0.0.0-use.local
   resolution: "@goldstack/template-ssr-server-compile-bundle@workspace:workspaces/templates-lib/packages/template-ssr-server-compile-bundle"
   dependencies:
@@ -3777,7 +3777,7 @@ __metadata:
     "@goldstack/utils-package-config-generate": "npm:0.3.36"
     "@goldstack/utils-sh": "npm:0.5.52"
     "@goldstack/utils-template": "npm:0.4.55"
-    "@goldstack/utils-terraform": "npm:0.4.106"
+    "@goldstack/utils-terraform": "npm:0.4.107"
     "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
     "@types/aws-lambda": "npm:^8.10.159"
@@ -3799,13 +3799,13 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@goldstack/template-ssr-server@npm:0.3.133, @goldstack/template-ssr-server@workspace:workspaces/templates-lib/packages/template-ssr-server":
+"@goldstack/template-ssr-server@npm:0.3.134, @goldstack/template-ssr-server@workspace:workspaces/templates-lib/packages/template-ssr-server":
   version: 0.0.0-use.local
   resolution: "@goldstack/template-ssr-server@workspace:workspaces/templates-lib/packages/template-ssr-server"
   dependencies:
     "@goldstack/infra": "npm:0.4.54"
     "@goldstack/infra-aws": "npm:0.4.84"
-    "@goldstack/template-ssr-server-compile-bundle": "npm:0.3.130"
+    "@goldstack/template-ssr-server-compile-bundle": "npm:0.3.131"
     "@goldstack/utils-aws-lambda": "npm:0.3.99"
     "@goldstack/utils-esbuild": "npm:0.5.34"
     "@goldstack/utils-package": "npm:0.4.56"
@@ -3813,7 +3813,7 @@ __metadata:
     "@goldstack/utils-package-config-generate": "npm:0.3.36"
     "@goldstack/utils-sh": "npm:0.5.52"
     "@goldstack/utils-template": "npm:0.4.55"
-    "@goldstack/utils-terraform": "npm:0.4.106"
+    "@goldstack/utils-terraform": "npm:0.4.107"
     "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
     "@types/aws-lambda": "npm:^8.10.159"
@@ -3834,20 +3834,20 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@goldstack/template-ssr@npm:0.3.135, @goldstack/template-ssr@workspace:workspaces/templates-lib/packages/template-ssr":
+"@goldstack/template-ssr@npm:0.3.136, @goldstack/template-ssr@workspace:workspaces/templates-lib/packages/template-ssr":
   version: 0.0.0-use.local
   resolution: "@goldstack/template-ssr@workspace:workspaces/templates-lib/packages/template-ssr"
   dependencies:
     "@goldstack/infra": "npm:0.4.54"
     "@goldstack/infra-aws": "npm:0.4.84"
-    "@goldstack/template-ssr-server": "npm:0.3.133"
+    "@goldstack/template-ssr-server": "npm:0.3.134"
     "@goldstack/utils-aws-lambda": "npm:0.3.99"
     "@goldstack/utils-esbuild": "npm:0.5.34"
     "@goldstack/utils-package": "npm:0.4.56"
     "@goldstack/utils-package-config-embedded": "npm:0.5.57"
     "@goldstack/utils-package-config-generate": "npm:0.3.36"
     "@goldstack/utils-template": "npm:0.4.55"
-    "@goldstack/utils-terraform": "npm:0.4.106"
+    "@goldstack/utils-terraform": "npm:0.4.107"
     "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
     "@types/aws-lambda": "npm:^8.10.159"
@@ -3866,7 +3866,7 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@goldstack/template-static-website-aws@npm:0.5.119, @goldstack/template-static-website-aws@workspace:workspaces/templates-lib/packages/template-static-website-aws":
+"@goldstack/template-static-website-aws@npm:0.5.120, @goldstack/template-static-website-aws@workspace:workspaces/templates-lib/packages/template-static-website-aws":
   version: 0.0.0-use.local
   resolution: "@goldstack/template-static-website-aws@workspace:workspaces/templates-lib/packages/template-static-website-aws"
   dependencies:
@@ -3882,8 +3882,8 @@ __metadata:
     "@goldstack/utils-s3-deployment": "npm:0.5.90"
     "@goldstack/utils-sh": "npm:0.5.52"
     "@goldstack/utils-template": "npm:0.4.55"
-    "@goldstack/utils-terraform": "npm:0.4.106"
-    "@goldstack/utils-terraform-aws": "npm:0.4.111"
+    "@goldstack/utils-terraform": "npm:0.4.107"
+    "@goldstack/utils-terraform-aws": "npm:0.4.112"
     "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
     "@types/jest": "npm:^30.0.0"
@@ -3909,7 +3909,7 @@ __metadata:
     "@goldstack/module-template-utils": "npm:0.1.10"
     "@goldstack/project-build": "npm:0.1.2"
     "@goldstack/template-build-set": "npm:0.1.2"
-    "@goldstack/template-metadata": "npm:0.1.23"
+    "@goldstack/template-metadata": "npm:0.1.24"
     "@goldstack/template-repository": "npm:0.1.2"
     "@goldstack/utils-config": "npm:0.4.54"
     "@goldstack/utils-project": "npm:0.4.55"
@@ -3925,13 +3925,13 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@goldstack/template-user-management-cli@npm:0.1.132, @goldstack/template-user-management-cli@workspace:workspaces/templates-lib/packages/template-user-management-cli":
+"@goldstack/template-user-management-cli@npm:0.1.133, @goldstack/template-user-management-cli@workspace:workspaces/templates-lib/packages/template-user-management-cli":
   version: 0.0.0-use.local
   resolution: "@goldstack/template-user-management-cli@workspace:workspaces/templates-lib/packages/template-user-management-cli"
   dependencies:
     "@goldstack/infra": "npm:0.4.54"
     "@goldstack/infra-aws": "npm:0.4.84"
-    "@goldstack/template-user-management": "npm:0.2.26"
+    "@goldstack/template-user-management": "npm:0.2.27"
     "@goldstack/utils-aws-lambda": "npm:0.3.99"
     "@goldstack/utils-cli": "npm:0.3.41"
     "@goldstack/utils-docker": "npm:0.4.54"
@@ -3941,8 +3941,8 @@ __metadata:
     "@goldstack/utils-package-config-generate": "npm:0.3.36"
     "@goldstack/utils-sh": "npm:0.5.52"
     "@goldstack/utils-template": "npm:0.4.55"
-    "@goldstack/utils-terraform": "npm:0.4.106"
-    "@goldstack/utils-terraform-aws": "npm:0.4.111"
+    "@goldstack/utils-terraform": "npm:0.4.107"
+    "@goldstack/utils-terraform-aws": "npm:0.4.112"
     "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
     "@types/jest": "npm:^30.0.0"
@@ -3960,7 +3960,7 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@goldstack/template-user-management@npm:0.2.26, @goldstack/template-user-management@workspace:workspaces/templates-lib/packages/template-user-management":
+"@goldstack/template-user-management@npm:0.2.27, @goldstack/template-user-management@workspace:workspaces/templates-lib/packages/template-user-management":
   version: 0.0.0-use.local
   resolution: "@goldstack/template-user-management@workspace:workspaces/templates-lib/packages/template-user-management"
   dependencies:
@@ -3972,7 +3972,7 @@ __metadata:
     "@goldstack/utils-package-config-embedded": "npm:0.5.57"
     "@goldstack/utils-package-config-generate": "npm:0.3.36"
     "@goldstack/utils-template": "npm:0.4.55"
-    "@goldstack/utils-terraform": "npm:0.4.106"
+    "@goldstack/utils-terraform": "npm:0.4.107"
     "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
     "@types/jest": "npm:^30.0.0"
@@ -4008,8 +4008,8 @@ __metadata:
   resolution: "@goldstack/user-management@workspace:workspaces/templates/packages/user-management"
   dependencies:
     "@aws-sdk/client-cognito-identity-provider": "npm:^3.1175.0"
-    "@goldstack/template-user-management": "npm:0.2.26"
-    "@goldstack/template-user-management-cli": "npm:0.1.132"
+    "@goldstack/template-user-management": "npm:0.2.27"
+    "@goldstack/template-user-management-cli": "npm:0.1.133"
     "@goldstack/utils-log": "npm:0.3.44"
     "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
@@ -4486,7 +4486,7 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@goldstack/utils-terraform-aws@npm:0.4.111, @goldstack/utils-terraform-aws@workspace:workspaces/templates-lib/packages/utils-terraform-aws":
+"@goldstack/utils-terraform-aws@npm:0.4.112, @goldstack/utils-terraform-aws@workspace:workspaces/templates-lib/packages/utils-terraform-aws":
   version: 0.0.0-use.local
   resolution: "@goldstack/utils-terraform-aws@workspace:workspaces/templates-lib/packages/utils-terraform-aws"
   dependencies:
@@ -4499,7 +4499,7 @@ __metadata:
     "@goldstack/utils-log": "npm:0.3.44"
     "@goldstack/utils-package": "npm:0.4.56"
     "@goldstack/utils-sh": "npm:0.5.52"
-    "@goldstack/utils-terraform": "npm:0.4.106"
+    "@goldstack/utils-terraform": "npm:0.4.107"
     "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
     "@types/jest": "npm:^30.0.0"
@@ -4510,7 +4510,7 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@goldstack/utils-terraform-hetzner@npm:0.1.90, @goldstack/utils-terraform-hetzner@workspace:workspaces/templates-lib/packages/utils-terraform-hetzner":
+"@goldstack/utils-terraform-hetzner@npm:0.1.91, @goldstack/utils-terraform-hetzner@workspace:workspaces/templates-lib/packages/utils-terraform-hetzner":
   version: 0.0.0-use.local
   resolution: "@goldstack/utils-terraform-hetzner@workspace:workspaces/templates-lib/packages/utils-terraform-hetzner"
   dependencies:
@@ -4519,8 +4519,8 @@ __metadata:
     "@goldstack/utils-log": "npm:0.3.44"
     "@goldstack/utils-package": "npm:0.4.56"
     "@goldstack/utils-sh": "npm:0.5.52"
-    "@goldstack/utils-terraform": "npm:0.4.106"
-    "@goldstack/utils-terraform-aws": "npm:0.4.111"
+    "@goldstack/utils-terraform": "npm:0.4.107"
+    "@goldstack/utils-terraform-aws": "npm:0.4.112"
     "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
     "@types/jest": "npm:^30.0.0"
@@ -4531,7 +4531,7 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@goldstack/utils-terraform@npm:0.4.106, @goldstack/utils-terraform@workspace:workspaces/templates-lib/packages/utils-terraform":
+"@goldstack/utils-terraform@npm:0.4.107, @goldstack/utils-terraform@workspace:workspaces/templates-lib/packages/utils-terraform":
   version: 0.0.0-use.local
   resolution: "@goldstack/utils-terraform@workspace:workspaces/templates-lib/packages/utils-terraform"
   dependencies:

@@ -1,6 +1,6 @@
 {
   "name": "@goldstack/template-user-management",
-  "version": "0.2.26",
+  "version": "0.2.27",
   "description": "Template utilities for user management",
   "keywords": [
     "goldstack",
@@ -44,7 +44,7 @@
     "@goldstack/utils-package": "0.4.56",
     "@goldstack/utils-package-config-embedded": "0.5.57",
     "@goldstack/utils-template": "0.4.55",
-    "@goldstack/utils-terraform": "0.4.106",
+    "@goldstack/utils-terraform": "0.4.107",
     "aws-jwt-verify": "^3.2.0",
     "source-map-support": "^0.5.21"
   },

@@ -23,8 +23,8 @@
   },
   "dependencies": {
     "@aws-sdk/client-sqs": "^3.1175.0",
-    "@goldstack/template-lambda-trigger-cli": "0.1.102",
-    "@goldstack/template-sqs": "0.1.89",
+    "@goldstack/template-lambda-trigger-cli": "0.1.103",
+    "@goldstack/template-sqs": "0.1.90",
     "@goldstack/utils-log": "0.3.44",
     "@goldstack/utils-sh": "0.5.52",
     "source-map-support": "^0.5.21"
