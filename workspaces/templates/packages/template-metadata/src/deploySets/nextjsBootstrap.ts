@@ -59,6 +59,7 @@ export const createNextjsBootstrapBuildSetConfig = async (): Promise<DeploySetCo
               'deploy',
               // 'print-directory-content',
               'assert-website',
+              'assert-not-found',
               'assert-redirect',
             ],
             packageCleanUp: ['infra-destroy', 'destroy-state-bucket'],
