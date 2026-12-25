@@ -17,15 +17,15 @@
   {
     "name": "prod",
     "terraform": {
-      "website_cdn_root_id": {
-        "sensitive": false,
-        "type": "string",
-        "value": "E26SAZ7STCJMKR"
-      },
       "routing_function_name": {
         "sensitive": false,
         "type": "string",
         "value": "goldstack-party-routing"
+      },
+      "website_cdn_root_id": {
+        "sensitive": false,
+        "type": "string",
+        "value": "E26SAZ7STCJMKR"
       }
     }
   }
