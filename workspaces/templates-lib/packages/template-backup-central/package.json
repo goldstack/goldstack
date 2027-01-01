@@ -1,6 +1,6 @@
 {
   "name": "@goldstack/template-backup-central",
-  "version": "0.1.31",
+  "version": "0.1.32",
   "description": "Template utilities for backup central",
   "keywords": [
     "goldstack",
@@ -38,10 +38,10 @@
     "patch-when-changed": "git diff --quiet HEAD^...HEAD -- . && git diff --quiet -- . && git diff --quiet --staged -- .  || yarn version patch"
   },
   "dependencies": {
-    "@goldstack/infra": "0.4.54",
-    "@goldstack/infra-aws": "0.4.84",
-    "@goldstack/utils-package": "0.4.56",
-    "@goldstack/utils-terraform": "0.4.107"
+    "@goldstack/infra": "0.4.55",
+    "@goldstack/infra-aws": "0.4.85",
+    "@goldstack/utils-package": "0.4.57",
+    "@goldstack/utils-terraform": "0.4.108"
   },
   "devDependencies": {
     "@goldstack/utils-package-config-generate": "0.3.36",

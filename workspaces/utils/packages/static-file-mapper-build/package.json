@@ -1,6 +1,6 @@
 {
   "name": "static-file-mapper-build",
-  "version": "0.3.55",
+  "version": "0.3.56",
   "description": "Helps tracking path to generated static files for deployment bundles",
   "keywords": [
     "javascript"
@@ -31,7 +31,7 @@
     "patch-when-changed": "git diff --quiet HEAD^...HEAD -- . && git diff --quiet -- . && git diff --quiet --staged -- .  || yarn version patch"
   },
   "dependencies": {
-    "@goldstack/utils-sh": "0.5.52",
+    "@goldstack/utils-sh": "0.5.53",
     "static-file-mapper": "0.3.36"
   },
   "devDependencies": {

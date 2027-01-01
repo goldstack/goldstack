@@ -29,8 +29,8 @@
     "web:watch": "yarn build-web $@ && nodemon --watch ./../../ --ignore ./webDist -e '*' --exec \"yarn build-web $@\""
   },
   "devDependencies": {
-    "@goldstack/template-static-website-aws": "0.5.120",
-    "@goldstack/utils-sh": "0.5.52",
+    "@goldstack/template-static-website-aws": "0.5.121",
+    "@goldstack/utils-sh": "0.5.53",
     "@swc/core": "^1.16.30",
     "@swc/jest": "^0.2.39",
     "@types/jest": "^30.0.0",

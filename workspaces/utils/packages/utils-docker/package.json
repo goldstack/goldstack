@@ -1,6 +1,6 @@
 {
   "name": "@goldstack/utils-docker",
-  "version": "0.4.54",
+  "version": "0.4.55",
   "description": "Utilities to run commands in local docker containers.",
   "keywords": [
     "goldstack",
@@ -34,7 +34,7 @@
   },
   "dependencies": {
     "@goldstack/utils-log": "0.3.44",
-    "@goldstack/utils-sh": "0.5.52"
+    "@goldstack/utils-sh": "0.5.53"
   },
   "devDependencies": {
     "@swc/core": "^1.16.30",

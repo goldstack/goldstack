@@ -1,6 +1,6 @@
 {
   "name": "@goldstack/utils-s3-deployment",
-  "version": "0.5.90",
+  "version": "0.5.91",
   "description": "Utility for deploying files to S3",
   "keywords": [
     "goldstack",
@@ -35,11 +35,11 @@
     "patch-when-changed": "git diff --quiet HEAD^...HEAD -- . && git diff --quiet -- . && git diff --quiet --staged -- .  || yarn version patch"
   },
   "dependencies": {
-    "@goldstack/infra-aws": "0.4.84",
-    "@goldstack/utils-aws-cli": "0.4.86",
+    "@goldstack/infra-aws": "0.4.85",
+    "@goldstack/utils-aws-cli": "0.4.87",
     "@goldstack/utils-cli": "0.3.41",
-    "@goldstack/utils-docker": "0.4.54",
-    "@goldstack/utils-sh": "0.5.52"
+    "@goldstack/utils-docker": "0.4.55",
+    "@goldstack/utils-sh": "0.5.53"
   },
   "devDependencies": {
     "@swc/core": "^1.16.30",

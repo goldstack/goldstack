@@ -24,7 +24,7 @@
   },
   "devDependencies": {
     "@biomejs/biome": "2.3.5",
-    "@goldstack/nodemonx": "0.4.54",
+    "@goldstack/nodemonx": "0.4.55",
     "@goldstack/utils-typescript-references": "0.3.40",
     "@types/jest": "^30.0.0",
     "@types/node": "^25.0.3",
