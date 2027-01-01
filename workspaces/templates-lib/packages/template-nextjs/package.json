@@ -61,7 +61,7 @@
     "@goldstack/utils-template": "0.4.55",
     "@goldstack/utils-terraform": "0.4.107",
     "esbuild": "^0.25.6",
-    "glob": "^14.0.8",
+    "glob": "^15.0.21",
     "source-map-support": "^0.5.21",
     "yargs": "^17"
   },
